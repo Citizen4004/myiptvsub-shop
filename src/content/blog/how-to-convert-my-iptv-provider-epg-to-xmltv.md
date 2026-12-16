@@ -19,6 +19,13 @@ ctaLabel: "Read Main EPG Guide"
 ctaHref: "/blog/how-to-use-epg-tv-guide"
 ctaNote: "Get quick step-by-step instructions for loading built-in EPGs in Smarters and TiviMate."
 imageAlt: "how to convert my iptv provider epg to xmltv code structure"
+quickSummary: "Most IPTV guides already run on standard XMLTV (`xmltv.php`), so fixing blank 'No Information' TV schedules usually means mapping each M3U channel's `tvg-id` to the exact `<channel id>` inside your XMLTV guide or using gzipped `.xml.gz` files."
+whoThisIsFor: "This guide is for custom M3U, TiviMate, Kodi, and Threadfin users fixing missing channel schedules or slow 80+ MB EPG downloads."
+faqs:
+  - question: "Why do M3U channels show 'No Information' even after loading an XMLTV URL?"
+    answer: "If the `tvg-id` string on an M3U `#EXTINF` line is blank or differs from the `<channel id>` declared in the XMLTV file, the player cannot match them until you assign the EPG channel manually or align the IDs."
+  - question: "Why use `.xml.gz` instead of a plain `.xml` TV guide URL?"
+    answer: "Uncompressed 7-day US XMLTV guides can exceed 80 MB, whereas gzipping into `.xml.gz` shrinks transfer size by roughly 85% across TiviMate, Kodi, and Threadfin."
 ---
 
 Most IPTV providers already expose schedules directly in **XMLTV** (`xmltv.php`) format—so when a guide looks blank, you rarely need file conversion; instead, you either **add the provider's XMLTV URL** into your player or **match each M3U channel's `tvg-id` attribute to the exact `<channel id="...">` inside your XMLTV file**.

@@ -19,6 +19,13 @@ ctaLabel: "Need General IPTV Cancel Steps?"
 ctaHref: "/blog/how-to-cancel-iptv-subscription"
 ctaNote: "Check our main IPTV cancellation guide or explore non-recurring plans on My IPTV Sub."
 imageAlt: "how to cancel tfc iptv subscription on web and mobile app stores"
+quickSummary: "Canceling TFC / iWantTFC in the US requires canceling inside the exact platform that processes your payment—either iwanttfc.com under Upcoming Payments or via Apple, Google Play, Roku, or Amazon subscription settings."
+whoThisIsFor: "This guide is for US subscribers looking to cancel an official TFC or iWantTFC plan without missing hidden App Store or Roku recurring billing."
+faqs:
+  - question: "Why can't I cancel iWantTFC on the website if I subscribed on an Apple or Roku device?"
+    answer: "When you sign up inside Apple, Google Play, Roku, or Amazon Fire TV, those stores manage your billing directly, so you must cancel inside that store's Subscriptions menu."
+  - question: "Do I keep access until the end of the billing cycle after canceling TFC?"
+    answer: "Yes. Canceling stops the next renewal charge while keeping playback active through the remainder of your paid period."
 ---
 
 To cancel an official **TFC (The Filipino Channel) / iWantTFC** streaming subscription in the United States, you must cancel through the **exact billing platform where you originally subscribed**—either on `iwanttfc.com` for direct card/PayPal signups, or inside Apple, Google Play, Roku, or Amazon subscription settings.

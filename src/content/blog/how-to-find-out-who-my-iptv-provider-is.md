@@ -19,6 +19,13 @@ ctaLabel: "Switch to Clear Support & Email Receipts"
 ctaHref: "https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial."
 ctaNote: "Get clearly labeled activation emails and direct live chat support on WhatsApp with My IPTV Sub."
 imageAlt: "how to find out who my iptv provider is inside app settings"
+quickSummary: "Recover a lost IPTV provider's identity by inspecting your saved Xtream Server URL inside TiviMate or Smarters, searching email receipts for `m3u_plus` or `Xtream`, checking PayPal/card billing descriptors, or running an ICANN WHOIS lookup."
+whoThisIsFor: "This guide is for subscribers whose plan is nearing expiration and who misplaced their original activation email or seller website."
+faqs:
+  - question: "Where can I see my IPTV server URL inside TiviMate or Smarters?"
+    answer: "In TiviMate go to Settings > Playlists > Xtream Codes parameters; in IPTV Smarters Pro open Switch User / profile settings to read the saved Server URL and Username."
+  - question: "Will a WHOIS lookup always show the exact storefront I bought from?"
+    answer: "Not always—many white-label resellers point portals at shared upstream hostnames, so cross-checking your PayPal descriptor and email receipts is more reliable."
 ---
 
 If you forgot who sold you an active subscription, you can usually trace your **IPTV provider** by **checking your player's Playlist / Xtream Server URL inside TiviMate or Smarters, searching your email inbox for payment receipts, or running a WHOIS domain lookup on the portal hostname**.

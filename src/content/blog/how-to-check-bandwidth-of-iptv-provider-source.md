@@ -19,6 +19,13 @@ ctaLabel: "Run Full 10-Step Buffering Fix"
 ctaHref: "/blog/how-to-fix-iptv-buffering"
 ctaNote: "Once you isolate the bottleneck, apply our Ethernet, DNS, and buffer tuning checklist."
 imageAlt: "how to check bandwidth of iptv provider source using VLC statistics"
+quickSummary: "Open any stream in VLC and press Ctrl+J (Windows) or Cmd+I (macOS) to watch live Input Bitrate and Lost Frames—if bitrate drops to zero while Fast.com holds 100+ Mbps on your device, the server or route is stalling."
+whoThisIsFor: "This diagnostic guide is for US streamers trying to isolate whether peak-hour freezing comes from their home Wi-Fi/ISP or an overloaded upstream channel feed."
+faqs:
+  - question: "What Input Bitrate should VLC show on a smooth HD or 4K IPTV channel?"
+    answer: "Expect roughly 3,500–8,000 Kbps for clean 1080p60 channels and 15,000–25,000 Kbps for 4K HEVC streams."
+  - question: "What does rising Lost Frames in VLC with normal Input Bitrate mean?"
+    answer: "If bitrate remains steady while Lost Frames climbs, your device CPU or player decoder is struggling with that codec rather than your internet connection dropping."
 ---
 
 To check the real bandwidth and bitrate of an IPTV source—and prove whether freezing comes from **your home internet** or **an overloaded provider feed**—open one live stream inside **VLC Media Player** and press **`Ctrl+J`** (Windows) or **`Cmd+I`** (macOS) to watch live **Input Bitrate, Frame Rate, and Lost Buffers** in real time.

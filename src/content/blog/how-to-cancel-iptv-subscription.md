@@ -19,6 +19,13 @@ ctaLabel: "Switch to Non-Recurring Plans"
 ctaHref: "/pricing"
 ctaNote: "My IPTV Sub never sets up automatic renewals—your prepaid plan simply ends when the term expires."
 imageAlt: "how to cancel iptv subscription billing settings guide"
+quickSummary: "Uninstalling an IPTV app never cancels billing—stop charges where payment originated: revoke automatic billing inside the provider's portal, PayPal Automatic Payments, or Apple/Google Play Subscriptions (or buy non-recurring plans)."
+whoThisIsFor: "This guide is for subscribers trying to stop auto-renewals from recurring IPTV storefronts or app-store player licenses cleanly."
+faqs:
+  - question: "Does deleting an IPTV player app from Firestick or iPhone stop monthly billing?"
+    answer: "No. Deleting an app removes software from your device only; you must cancel inside the vendor portal, PayPal Automatic Payments, Apple ID Subscriptions, or Google Play."
+  - question: "How do non-recurring prepaid IPTV plans avoid cancellation hurdles?"
+    answer: "Non-recurring plans expire automatically at the end of the 1, 3, 6, or 12-month term you paid for, so no future renewal debits occur."
 ---
 
 To cancel an IPTV subscription cleanly, **cancel inside the original payment platform—not just by deleting the app from your TV**: turn off recurring billing inside your provider's customer portal, revoke automatic payments in PayPal or Stripe, or cancel the subscription inside Apple or Google Play settings if you subscribed to a player app.

@@ -19,6 +19,13 @@ ctaLabel: "See US Local & Sports Lineups"
 ctaHref: "/channels"
 ctaNote: "Pair your OTA setup with 17,000+ (Standard) to 33,000+ (Premium) live channels and 100,000+–120,000+ VOD titles on My IPTV Sub."
 imageAlt: "hdhomerun iptv hybrid setup combining antenna locals with streaming"
+quickSummary: "Pairing a SiliconDust HDHomeRun antenna tuner with an IPTV M3U playlist inside Channels DVR or Plex gives US households zero-delay OTA local CBS, NBC, ABC, and FOX alongside cable and sports networks in one TV guide."
+whoThisIsFor: "This guide is for US cord-cutters with an indoor/attic antenna and HDHomeRun tuner who want local NFL broadcasts without internet lag or data-cap usage."
+faqs:
+  - question: "Why combine an HDHomeRun OTA antenna with an IPTV playlist?"
+    answer: "A local antenna via HDHomeRun gives uncompressed, zero-delay local broadcasts for live sports while saving home internet bandwidth, and IPTV fills in cable and national sports channels."
+  - question: "Which apps merge HDHomeRun tuners and M3U IPTV into one EPG?"
+    answer: "Channels DVR natively accepts both HDHomeRun hardware and custom M3U playlists, while Plex Live TV & DVR can pair HDHomeRun with a filtered Threadfin M3U proxy."
 ---
 
 Pairing a **SiliconDust HDHomeRun network tuner** with an **IPTV M3U playlist** inside **Channels DVR** or **Plex** gives US households the best of both worlds: **zero-delay, uncompressed over-the-air (OTA) local CBS, NBC, ABC, and FOX broadcasts** during live sports alongside cable networks and VOD in one unified TV guide.

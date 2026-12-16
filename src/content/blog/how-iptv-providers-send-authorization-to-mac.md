@@ -19,6 +19,13 @@ ctaLabel: "Read MAG Box Setup Guide"
 ctaHref: "/setup-guide/iptv-mag-box"
 ctaNote: "Pair your 00:1A:79 MAG box or pick portable Xtream Codes credentials for any screen."
 imageAlt: "how iptv providers send authorization to mac portal explained"
+quickSummary: "Provider MAC authorization binds a box's hardware `00:1A:79` MAC address to a Stalker Portal so no password is typed on TV, whereas Smart TV app MACs only license the independent player software separately from your playlist."
+whoThisIsFor: "This guide is for Infomir MAG and Samsung/LG Smart TV users trying to understand whether their MAC address binds to the TV service or just the player app."
+faqs:
+  - question: "What is the difference between a MAG box MAC address and an IBO Player Smart TV MAC?"
+    answer: "A MAG box `00:1A:79` MAC binds directly to your provider's Stalker portal slot, while Smart TV apps like IBO Player assign a virtual MAC strictly to verify your player app license before you upload an M3U or Xtream login."
+  - question: "Should new buyers pick Stalker MAC activation or Xtream Codes?"
+    answer: "Pick Xtream Codes API on Firestick, Apple TV, Google TV, and phones because credentials move across devices without contacting support to reset a hardware MAC."
 ---
 
 When an IPTV provider sends authorization to a **MAC address**, they register your set-top box's unique 12-character identifier (such as `00:1A:79:XX:XX:XX` on an Infomir MAG box) inside their **Stalker / Ministra portal** so the device logs in automatically without typing a username or password.

@@ -19,6 +19,13 @@ ctaLabel: "Get a Playlist for Smart TVs"
 ctaHref: "https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial."
 ctaNote: "Pair your activated Smart TV player with a free 24-hour My IPTV Sub test line."
 imageAlt: "how much is smart iptv subscription pricing comparison"
+quickSummary: "Smart IPTV (SIPTV) charges a one-time €5.49 EUR (~$6 USD) per-TV app activation fee after its 7-day trial, and that license unlocks only the player software—never live channels or movies."
+whoThisIsFor: "This guide is for Samsung Tizen and LG webOS Smart TV owners confused about why paying the SIPTV €5.49 app fee still shows an empty screen without a channel playlist."
+faqs:
+  - question: "Does the Smart IPTV €5.49 fee include live TV channels?"
+    answer: "No. Paying €5.49 (~$6 USD) on siptv.app permanently activates the player app on that television's MAC address; you must upload a separate M3U playlist from an IPTV provider."
+  - question: "If I activate SIPTV on one TV, can I transfer it to another TV?"
+    answer: "Each Samsung or LG Smart TV generates its own hardware/app MAC address, so each television requires its own one-time player license."
 ---
 
 The **Smart IPTV (SIPTV) app costs a one-time €5.49 EUR (~$6 USD) activation fee per TV** after its initial 7-day software trial—and **that fee strictly unlocks the Smart TV media player itself, including zero live channels or VOD**, which must come from a separate IPTV subscription.

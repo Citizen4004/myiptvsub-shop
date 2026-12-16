@@ -19,6 +19,13 @@ ctaLabel: "Understand Consumer Reseller Risks"
 ctaHref: "/blog/is-it-bad-to-buy-iptv-subscription-from-a-reseller"
 ctaNote: "See how reseller middlemen impact refunds, uptime, and direct consumer support."
 imageAlt: "how to choose the best iptv reseller panel credit management overview"
+quickSummary: "An IPTV reseller panel lets operators manage prepaid time credits, 24-hour trials, and Xtream/MAG line provisioning from one dashboard—though resellers have no direct control over upstream encoder stability or copyright exposure."
+whoThisIsFor: "This guide is for prospective panel operators reviewing credit provisioning tools, bouquet filtering controls, and upstream operational risks in 2026."
+faqs:
+  - question: "How does credit billing typically work on an IPTV reseller panel?"
+    answer: "Upstream operators sell bulk credits—often equating 1 credit to a 1-month single-screen line—that deduct proportionally for 3, 6, or 12-month and multi-connection accounts."
+  - question: "Can an IPTV reseller fix a channel freeze on their panel?"
+    answer: "No. Because reseller dashboards only provision credentials and manage expiration dates, upstream stream outages require opening a ticket with the server operator."
 ---
 
 An **IPTV reseller panel** is a web-based provisioning dashboard where upstream operators sell bulk time credits (commonly 1 credit per 1-month single-screen line) so sub-resellers can generate 24-hour trials, create Xtream Codes or MAG MAC accounts, and manage customer renewals without managing video servers directly.

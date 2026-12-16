@@ -19,6 +19,13 @@ ctaLabel: "Choose Your Renewal Term"
 ctaHref: "/pricing"
 ctaNote: "Lock in 1, 3, 6, or 12 months in USD without automatic billing surprises."
 imageAlt: "how to renew iptv subscription on smart TV player"
+quickSummary: "Preserve your custom TiviMate groups, favorites, and EPG mappings at renewal by extending your existing username or MAG `00:1A:79` MAC in place before expiration—and exporting a `.tmb` backup first in case credentials change."
+whoThisIsFor: "This guide is for current IPTV subscribers whose 1, 3, 6, or 12-month term is expiring and who want a seamless renewal without rebuilding player folders."
+faqs:
+  - question: "Will extending my current IPTV username wipe my TiviMate Favorites?"
+    answer: "No. Renewing the same username or MAG MAC address simply adds 30, 90, 180, or 365 days to the expiration date, keeping all favorites, hidden groups, and EPG links intact."
+  - question: "How do I save my player layout if I switch to a new account or provider?"
+    answer: "Inside TiviMate Settings > General > Backup data, save a `.tmb` backup file to storage before replacing your playlist."
 ---
 
 To renew an IPTV subscription without losing your custom channel groups, favorites, or EPG layout, **extend your existing username or MAC ID before expiration** rather than creating a brand-new account—and run a local settings backup inside TiviMate first just in case your server hostname changes.

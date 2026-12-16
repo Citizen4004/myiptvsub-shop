@@ -21,6 +21,8 @@ ctaLabel: "Pick 1 to 5 Screens in USD"
 ctaHref: "/pricing"
 ctaNote: "Compare exact USD prices across 1, 2, 3, 4, and 5 simultaneous connections."
 imageAlt: "how many devices one iptv subscription across living room TV and mobile"
+quickSummary: "You can install one IPTV login on multiple TVs and phones, while simultaneous connections strictly limit how many screens stream actively at once (1 to 5 devices) and IP locks restrict multi-room accounts to one home network."
+whoThisIsFor: "This guide is for US couples and multi-TV families sizing a 1-to-5 device subscription or troubleshooting freezes when a second screen opens a stream."
 faqs:
   - question: "What happens if two TVs stream on a 1-connection IPTV plan at the same time?"
     answer: "Playback will freeze, loop every few seconds, kick one viewer off, or return an authorization error because the server rejects concurrent streams beyond your plan limit."

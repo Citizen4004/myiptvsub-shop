@@ -21,6 +21,8 @@ ctaLabel: "Get Your Free 24h Trial"
 ctaHref: "https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial."
 ctaNote: "Ready to paste your login into Firestick? Request a free 24-hour trial line directly via WhatsApp."
 imageAlt: "how to install iptv on firestick using smart TV interface"
+quickSummary: "Set up IPTV on Amazon Fire TV Stick in 10 minutes by unlocking Developer Options (7 clicks under About), installing the AFTVnews Downloader app, installing TiviMate or IPTV Smarters Pro, and logging in with Xtream Codes API."
+whoThisIsFor: "This step-by-step walkthrough is for US Fire TV Stick 4K, 4K Max, HD, and Fire Cube users installing an IPTV player for the first time."
 faqs:
   - question: "Where are Developer Options on newer Firestick 4K models?"
     answer: "On Fire OS 7 and Fire OS 8, Developer Options are hidden by default. Open Settings > My Fire TV > About, highlight your Fire TV device name, and click the center Select button 7 times rapidly."
