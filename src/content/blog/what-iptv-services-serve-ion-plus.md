@@ -33,4 +33,4 @@ Because ION Plus transitioned away from many over-the-air subchannels into a str
 
 ## Paid Live TV Options (When You Also Want Cable & Sports)
 
-If you want ION Plus alongside live local affiliates (CBS/NBC/ABC/FOX), ESPN, TNT, and 220,000+ VOD titles in a single player app rather than hopping between five free apps, verify it inside a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.) or explore [My IPTV Sub's channel categories](/channels) and [free IPTV apps guide](/blog/free-iptv-service).
+If you want ION Plus alongside live local affiliates (CBS/NBC/ABC/FOX), ESPN, TNT, and 100,000+ (Standard) to 120,000+ (Premium) VOD titles in a single player app rather than hopping between five free apps, verify it inside a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.) or explore [My IPTV Sub's channel categories](/channels) and [free IPTV apps guide](/blog/free-iptv-service).

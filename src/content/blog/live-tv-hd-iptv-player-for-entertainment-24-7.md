@@ -17,7 +17,7 @@ dateModified: "2026-12-04"
 readTime: "5 min read"
 ctaLabel: "Explore Channel Categories"
 ctaHref: "/channels"
-ctaNote: "Enjoy live US channels, 24/7 entertainment streams, and 220,000+ VOD titles in one plan."
+ctaNote: "Enjoy live US channels, 24/7 entertainment streams, and 100,000+ (Standard) to 120,000+ (Premium) VOD titles in one plan."
 imageAlt: "live tv hd iptv player for entertainment 24 7 on smart TV"
 ---
 

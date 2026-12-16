@@ -15,7 +15,7 @@ tags:
 datePublished: "2026-11-04"
 dateModified: "2026-12-05"
 readTime: "5 min read"
-ctaLabel: "Explore 220,000+ VOD Titles"
+ctaLabel: "Explore 100K–120K+ VOD Titles"
 ctaHref: "/channels"
 ctaNote: "See what live channels and on-demand movie libraries come bundled with My IPTV Sub."
 imageAlt: "iptv video on demand movie library on living room smart TV"

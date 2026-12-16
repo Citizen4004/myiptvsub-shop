@@ -17,7 +17,7 @@ dateModified: "2026-12-09"
 readTime: "6 min read"
 ctaLabel: "See US Local & Sports Lineups"
 ctaHref: "/channels"
-ctaNote: "Pair your OTA setup with 34,000+ live channels and 220,000+ VOD titles on My IPTV Sub."
+ctaNote: "Pair your OTA setup with 17,000+ (Standard) to 33,000+ (Premium) live channels and 100,000+–120,000+ VOD titles on My IPTV Sub."
 imageAlt: "hdhomerun iptv hybrid setup combining antenna locals with streaming"
 ---
 

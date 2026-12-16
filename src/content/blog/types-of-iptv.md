@@ -17,7 +17,7 @@ dateModified: "2026-12-02"
 readTime: "5 min read"
 ctaLabel: "Explore All 3 Modes in USD Plans"
 ctaHref: "/pricing"
-ctaNote: "Every My IPTV Sub plan includes Live TV, 220,000+ VOD titles, and catch-up support on supported networks."
+ctaNote: "Every My IPTV Sub plan includes Live TV, 100,000+ (Standard) to 120,000+ (Premium) VOD titles, and catch-up support on supported networks."
 imageAlt: "types of iptv displaying Live TV, Movies, and Series on a smart TV"
 ---
 

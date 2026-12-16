@@ -29,6 +29,6 @@ Checking whether a lineup carries both Dhaka news networks and Kolkata entertain
 
 - **[Sling TV Bengali Tiers](https://www.sling.com/) & [YuppTV](https://www.yupptv.com/):** Provide legal, contract-free streaming of popular Bengali channels on Roku, Fire TV, and mobile browsers.
 - **Hoichoi / Chorki:** Dedicated on-demand cinema and web-series apps focused on Bengali originals.
-- **Unified IPTV Playlist:** Bundles Bangla news and drama bouquets alongside US local affiliates, sports, and 220,000+ VOD titles inside a single interface—ideal for households sharing 2–5 screens ([multi-device pricing](/pricing)).
+- **Unified IPTV Playlist:** Bundles Bangla news and drama bouquets alongside US local affiliates, sports, and 100,000+ (Standard) to 120,000+ (Premium) VOD titles inside a single interface—ideal for households sharing 2–5 screens ([multi-device pricing](/pricing)).
 
 For effortless living-room viewing across older family members, set up a custom "Bangla" Favorites folder in TiviMate ([TiviMate guide](/blog/iptv-provider-for-tivimate)) and run a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.) first to confirm every channel you care about loads cleanly.
