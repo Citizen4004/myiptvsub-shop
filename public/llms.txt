@@ -24,7 +24,7 @@
 - [Setup Guides](https://myiptvsub.shop/setup-guide): Walkthroughs for Firestick, Samsung/LG Smart TV, Apple TV, Android TV, iOS, Windows/Mac, and MAG boxes
 - [FAQ](https://myiptvsub.shop/faq): Answers on billing, trials, setup, streaming speeds, and support
 - [About](https://myiptvsub.shop/about): Operations, US routing standards, and support workflow
-- [Contact](https://myiptvsub.shop/contact): Direct WhatsApp live chat support, email, and support ticket form
+- [Contact](https://myiptvsub.shop/contact): Direct WhatsApp live chat support and email
 
 ## Blog & Guides
 - [All IPTV Guides](https://myiptvsub.shop/blog): Paginated index of US IPTV buyer guides, setup tutorials, troubleshooting, and technical explainers
