@@ -19,6 +19,13 @@ ctaLabel: "Tune TiviMate Button Controls"
 ctaHref: "/blog/iptv-provider-for-tivimate"
 ctaNote: "Pair a responsive remote with TiviMate's customizable key mapping on Firestick or Android TV."
 imageAlt: "universal remote for iptv controlling smart TV EPG guide"
+quickSummary: "Give Firestick, NVIDIA Shield, or Google TV IPTV apps real cable-style channel zapping and number keys by turning on TV HDMI-CEC, pairing a Bluetooth/IR universal remote like SofaBaton U2, or remapping long-press keys inside TiviMate."
+whoThisIsFor: "This usability guide is for US families missing physical 0–9 number pads and familiar TV remote ergonomics on minimalist Firestick clickers."
+faqs:
+  - question: "Can I type channel numbers on my existing TV remote inside TiviMate?"
+    answer: "Yes. Turning on HDMI-CEC (Anynet+ on Samsung, SimpLink on LG, BRAVIA Sync on Sony) passes your television remote's 0–9 keys and D-pad straight to TiviMate."
+  - question: "Which aftermarket universal remotes work best with IPTV streaming boxes?"
+    answer: "Bluetooth + IR remotes like SofaBaton U2 / X1S and Formuler GTV-BT1 add backlit keys, number pads, and dedicated EPG/guide shortcuts."
 ---
 
 You can make any **Firestick, NVIDIA Shield, or Google TV IPTV setup feel like a classic cable box** by combining your TV's built-in **HDMI-CEC** (so your normal TV remote navigates TiviMate directly), pairing a programmable **SofaBaton U2** universal remote, or customizing shortcuts in **TiviMate's Remote Control settings**.

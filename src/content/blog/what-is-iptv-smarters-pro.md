@@ -19,6 +19,13 @@ ctaLabel: "Get Your Smarters Login (24h Free)"
 ctaHref: "https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial."
 ctaNote: "Receive Xtream Codes credentials ready to paste into IPTV Smarters Pro or Smarters Player Lite."
 imageAlt: "what is iptv smarters pro dashboard showing Live TV and VOD"
+quickSummary: "IPTV Smarters Pro (Smarters Player Lite on iOS) is an empty cross-platform media player by WHMCS Smarters—not a channel provider—meaning you must enter your own Xtream Codes API or M3U credentials and beware lookalike clone reseller domains."
+whoThisIsFor: "This clarifier is for new US streamers searching for 'IPTV Smarters Pro subscriptions' who want safe download steps and login instructions."
+faqs:
+  - question: "Does downloading IPTV Smarters Pro give you live channels automatically?"
+    answer: "No. IPTV Smarters Pro is solely a video player shell—its Live TV, Movies, and Series tiles remain empty until you log in with Xtream Codes or M3U credentials."
+  - question: "Why are there dozens of different websites using 'IPTV Smarters' in their domain name?"
+    answer: "Unrelated third-party resellers frequently register lookalike domains to sell playlists or modified APKs, so download only from verified store listings or official links."
 ---
 
 **IPTV Smarters Pro is a cross-platform video player app—not an IPTV channel provider.** Downloading the app gives you an empty dashboard until you sign in with Xtream Codes or M3U credentials from a separate streaming service like My IPTV Sub.

@@ -19,6 +19,13 @@ ctaLabel: "Get Compatible Xtream/M3U Login"
 ctaHref: "https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial."
 ctaNote: "Test My IPTV Sub inside IBO Player on your Samsung or LG TV free for 24 hours."
 imageAlt: "what iptv providers are supported in ibplayer Smart TV setup"
+quickSummary: "IBO Player works with virtually any IPTV provider offering a standard M3U URL or Xtream Codes API login—serving strictly as a player app on Samsung Tizen and LG webOS after its 7-day trial, while channels come from your chosen playlist."
+whoThisIsFor: "This guide is for Samsung and LG Smart TV owners checking IBO Player compatibility and activation steps before pairing a subscription."
+faqs:
+  - question: "Is IBO Player locked to one specific IPTV service?"
+    answer: "No. IBO Player is an open player shell supporting any IPTV service that delivers standard M3U/M3U8 links or Xtream Codes API credentials."
+  - question: "Does paying the IBO Player app activation fee unlock channels?"
+    answer: "No. IBO Player's ~€7–€10 one-time developer license activates the player software after its 7-day trial; live channels and VOD require your own playlist login."
 ---
 
 **IBO Player (often searched as IBPlayer) supports virtually any IPTV provider that supplies a standard M3U URL or Xtream Codes API login**—it is not locked to a single vendor—because it operates strictly as a Smart TV media player on Samsung Tizen, LG webOS, and Android TV.

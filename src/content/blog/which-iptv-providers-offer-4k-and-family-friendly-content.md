@@ -19,6 +19,13 @@ ctaLabel: "Browse Family & Kids Categories"
 ctaHref: "/channels"
 ctaNote: "Every My IPTV Sub plan lets you hide unwanted categories or lock them behind a player PIN."
 imageAlt: "which iptv providers offer 4k and family friendly content on living room TV"
+quickSummary: "Any 4K IPTV lineup becomes family-safe when you ask support to disable adult bouquets at the server level before activation and set a 4-digit Parental Control PIN or dedicated Kids Profile inside TiviMate, UHF, Chillio, or M3U4U."
+whoThisIsFor: "This setup guide is for US parents configuring living-room TVs and kids' tablets so children only see Disney, Nickelodeon, PBS Kids, sports, and family movies."
+faqs:
+  - question: "Can I permanently remove mature or adult categories from my IPTV playlist?"
+    answer: "Yes. Ask support when activating your trial or plan to disable adult bouquets at the server level, and optionally filter groups via TiviMate Manage Groups or an M3U editor."
+  - question: "Which IPTV players support PIN locks and separate Kids Profiles?"
+    answer: "TiviMate includes 4-digit Parental Control PINs to hide or lock groups and VOD ratings, while Chillio and UHF support dedicated Kids Profiles on Apple TV and iOS."
 ---
 
 You can make any **4K IPTV lineup completely family-friendly** by **requesting a non-adult playlist at checkout and locking or hiding mature categories inside your player app with a 4-digit Parental Control PIN**—protecting kids on living room TVs while keeping Disney, Nickelodeon, PBS Kids, and 4K family movies front and center.

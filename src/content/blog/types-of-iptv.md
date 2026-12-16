@@ -1,6 +1,6 @@
 ---
 title: "3 Types of IPTV: Live TV, VOD & Catch-Up | My IPTV Sub"
-h1: "The 3 Main Types of IPTV: Live TV, VOD, and Time-Shifted"
+h1: "The 3 Main Types of IPTV: Live TV, VOD, and Catch-Up"
 description: "Understand the three core types of IPTV—Live Television, Video on Demand (VOD), and Time-Shifted Catch-Up TV—and how each works inside your player."
 primaryKeyword: "types of iptv"
 keywords:
@@ -19,6 +19,13 @@ ctaLabel: "Explore All 3 Modes in USD Plans"
 ctaHref: "/pricing"
 ctaNote: "Every My IPTV Sub plan includes Live TV, 100,000+ (Standard) to 120,000+ (Premium) VOD titles, and catch-up support on supported networks."
 imageAlt: "types of iptv displaying Live TV, Movies, and Series on a smart TV"
+quickSummary: "IPTV splits into three delivery modes: real-time Live TV broadcasts (2–5 second buffer), file-based Video on Demand movies and series (30–60 second buffer), and rolling 3-to-7 day Time-Shifted Catch-Up TV replayed straight from your EPG."
+whoThisIsFor: "This foundational explainer is for cord-cutters learning why live sports need tighter home Wi-Fi speeds than paused VOD movies or server Catch-Up."
+faqs:
+  - question: "Why does Video on Demand rarely buffer when live TV channels stutter?"
+    answer: "VOD players pre-buffer 30 to 60 seconds ahead from file storage over HTTPS, whereas live broadcasts keep a tight 2–5 second buffer near real time."
+  - question: "Do I need a local hard drive for Time-Shifted Catch-Up TV?"
+    answer: "No. Server-side Catch-Up keeps a 3-to-7 day rolling archive inside your EPG timeline automatically with no USB storage required."
 ---
 
 IPTV falls into **three functional types**: **Live Television** (real-time broadcast streams), **Video on Demand (VOD)** (on-demand movie and series libraries), and **Time-Shifted / Catch-Up TV** (server-archived broadcasts you can replay hours or days later without a local hard drive).
