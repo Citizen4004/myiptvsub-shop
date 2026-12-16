@@ -86,7 +86,7 @@ const websiteSchema = {
 };
 
 const allSchemas = [orgSchema, websiteSchema, ...schemas];
-const gaId = import.meta.env.PUBLIC_GA_ID;
+const gaId = import.meta.env.PUBLIC_GA_ID || 'G-YT159MDMMN';
 const gscVerification =
   import.meta.env.PUBLIC_GSC_VERIFICATION || 'FmwG5ianFki2gLuraJjGT3V5eaY1SaQO9XNwidNxaPA';
 ---
