@@ -5,21 +5,39 @@ export const prerender = true;
 <DeviceGuideTemplate
   slug="iptv-smart-tv"
   title="IPTV Setup on Samsung & LG Smart TV Guide | My IPTV Sub"
-  h1="How to Set Up IPTV on Samsung and LG Smart TVs"
+  h1="IPTV Setup Guide for Samsung Tizen & LG Smart TVs"
   description="Activate IPTV on Samsung Tizen and LG webOS Smart TVs in 10 minutes using IBO Player or SmartOne IPTV, MAC pairing, M3U playlists, and WhatsApp setup help."
   keywords="iptv samsung smart tv, iptv lg webos, ibo player smart tv, mac activation iptv"
   setupTime="10 minutes"
-  intro="Samsung Smart TVs (Tizen OS) and LG Smart TVs (webOS) support IPTV apps directly from the built-in TV app store without an external box, using your TV's MAC address or Device ID."
+  intro="This guide covers Samsung Tizen and LG webOS Smart TVs, walking you through installing IBO Player or SmartOne IPTV from your TV app store and pairing your Device ID with your M3U or Xtream Codes playlist in 10 minutes."
+  audience="Samsung and LG Smart TV owners in the US who want to stream directly from their built-in television apps without adding a Firestick or set-top box."
   recommendedApps={['IBO Player', 'SmartOne IPTV', 'DuplexPlay / Set IPTV']}
+  specsTitle="Samsung & LG Smart TV Compatibility Specs"
+  specsRows={[
+    { label: 'Supported TV Platforms', value: 'Samsung Tizen (2018+) and LG webOS (4.0+)' },
+    { label: 'App Store Location', value: 'Samsung Smart Hub Apps / LG Content Store' },
+    { label: 'Playlist Upload Method', value: 'Device ID + Device Key web portal with M3U or Xtream URL' },
+    { label: 'Network Recommendation', value: 'Wired Ethernet to TV LAN port or 5 GHz Wi-Fi (25+ Mbps for 4K)' },
+  ]}
   steps={[
     { title: 'Open Your Smart TV App Store', body: 'On Samsung, open Apps from the Smart Hub; on LG, launch the LG Content Store from your home ribbon.' },
     { title: 'Install IBO Player or SmartOne IPTV', body: 'Search for IBO Player or SmartOne IPTV and install it. Note that these independent Smart TV player apps typically include a 7-day app trial before a small one-time developer license fee.' },
     { title: 'Copy Your Device ID & Key', body: 'Open the installed app on your TV screen and write down the displayed Device ID / MAC address and Device Key.' },
-    { title: 'Upload Your Playlist Portal', body: 'On your phone or laptop, open the player app activation portal, enter your Device ID and Key, and paste the M3U or Xtream Codes URL from your My IPTV Sub email.' },
+    { title: 'Upload Your Playlist Portal', body: 'On your phone or laptop, open the player app activation portal, enter your Device ID and Key, and paste the M3U or Xtream Codes URL from your My IPTV Sub credentials.' },
     { title: 'Restart the TV App', body: 'Close and reopen the app on your Samsung or LG TV to load the US channels, VOD library, and EPG schedule.' },
   ]}
   tips={[
     'If your Smart TV runs a pre-2019 OS with slow menus, plugging in a $20–$40 Onn 4K or Firestick 4K will dramatically speed up channel switching.',
     'Use a wired Ethernet cable into the back of the TV whenever possible for 4K playback.',
+  ]}
+  faqs={[
+    {
+      question: 'Why do Samsung and LG Smart TV IPTV apps charge a separate activation fee?',
+      answer: 'Apps like IBO Player and SmartOne IPTV are built by independent software developers and are not affiliated with My IPTV Sub. After their 7-day free app trial, the app developer asks for a small one-time or annual player license tied to your TV MAC address.',
+    },
+    {
+      question: 'Should I use a Firestick instead of my built-in Smart TV app?',
+      answer: 'If your Samsung or LG TV was built before 2019 or feels sluggish scrolling large VOD libraries, adding a Fire TV Stick 4K or Onn 4K box with TiviMate gives noticeably faster channel zapping.',
+    },
   ]}
 />

@@ -5,21 +5,39 @@ export const prerender = true;
 <DeviceGuideTemplate
   slug="iptv-mag-box"
   title="IPTV Setup on MAG Box: 5-Min Portal Guide | My IPTV Sub"
-  h1="How to Set Up IPTV on an Infomir MAG Box"
+  h1="IPTV Setup on Infomir MAG Box: 5-Minute Stalker Portal Guide"
   description="Configure Stalker portal settings on Infomir MAG322, MAG420, and MAG540 boxes in 5 minutes using your 00:1A:79 hardware MAC address and portal URL."
   keywords="mag box iptv setup, infomir mag portal, mag322 iptv, 00:1a:79 mac iptv"
   setupTime="5 minutes"
-  intro="Infomir MAG set-top boxes (MAG322, MAG420, MAG520, MAG540) connect directly through Stalker Portal URLs paired with your hardware MAC address."
+  intro="This guide covers Infomir MAG set-top boxes (MAG322, MAG420, MAG520, and MAG540), walking through finding your 00:1A:79 hardware MAC address, binding it with support, and entering your Stalker Portal URL in about 5 minutes."
+  audience="Users with dedicated Infomir MAG hardware receivers who want traditional remote-first Stalker portal channel surfing without installing third-party player apps."
   recommendedApps={['Built-in Stalker / Ministra Portal']}
+  specsTitle="Infomir MAG Hardware & Portal Summary"
+  specsRows={[
+    { label: 'Supported Models', value: 'MAG322, MAG420, MAG520, MAG540 (Stalker / Ministra OS)' },
+    { label: 'Identifier Format', value: '12-character MAC address starting with 00:1A:79' },
+    { label: 'Portal Entry Path', value: 'Settings > System Settings > Servers > Portals > Portal 1' },
+    { label: 'Connection Type', value: 'MAC-bound slot registered via WhatsApp support' },
+  ]}
   steps={[
     { title: 'Find Your 00:1A:79 MAC Address', body: 'Flip your MAG box over or open Settings > System Settings > Device Info to read the 12-character MAC address starting with 00:1A:79.' },
-    { title: 'Share Your MAC With Support', body: 'Send your MAC address when ordering or email contact@truwavetv.com so your subscription is bound to that portal slot.' },
+    { title: 'Share Your MAC With Support', body: `Send your MAC address on WhatsApp live chat (+1 (209) 755-9199) when ordering so your subscription is bound to that portal slot.` },
     { title: 'Open Portal Settings', body: 'Go to Settings > System Settings > Servers > Portals on your MAG box.' },
-    { title: 'Enter Portal Name & URL', body: 'Set Portal 1 Name to My IPTV Sub and enter the exact Portal URL provided in your activation email, then click OK to save.' },
+    { title: 'Enter Portal Name & URL', body: 'Set Portal 1 Name to My IPTV Sub and enter the exact Portal URL provided after activation, then click OK to save.' },
     { title: 'Restart Portal', body: 'Back out to System Settings and select Restart Portal. Your live TV categories and VOD catalog will load immediately.' },
   ]}
   tips={[
     'Always disable Portal 2 unless you intentionally run a second backup provider.',
     'If you get "Your STB is blocked", double-check that your MAC address matches the one registered on your account.',
+  ]}
+  faqs={[
+    {
+      question: 'Why does a MAG box require sharing my 00:1A:79 MAC address first?',
+      answer: 'Stalker Portals authenticate your Infomir receiver by hardware MAC address rather than typing an Xtream Codes username and password with a remote control.',
+    },
+    {
+      question: 'What causes a "Your STB is blocked" message after entering the Portal URL?',
+      answer: 'That screen appears if the 12-character MAC address registered on the server differs by one digit from Device Info, or if an expired portal slot needs reactivation via WhatsApp support.',
+    },
   ]}
 />

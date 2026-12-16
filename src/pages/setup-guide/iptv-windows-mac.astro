@@ -5,20 +5,38 @@ export const prerender = true;
 <DeviceGuideTemplate
   slug="iptv-windows-mac"
   title="IPTV on Windows & Mac: VLC Setup Guide | My IPTV Sub"
-  h1="How to Watch IPTV on Windows PC and Mac"
+  h1="IPTV on Windows & Mac: VLC Media Player Setup Guide"
   description="Stream IPTV playlists on Windows 11 and macOS in 6 minutes using VLC Media Player, M3U Plus URLs, Chillio, or native Xtream Codes desktop player apps."
   keywords="iptv windows pc, iptv macbook, vlc iptv m3u setup, iptv desktop player"
   setupTime="6 minutes"
-  intro="Watching live channels on a Windows laptop or MacBook takes less than six minutes with free open-source VLC Media Player or dedicated desktop apps."
+  intro="This guide covers Windows PCs (Windows 10/11) and MacBooks/iMacs, showing how to install official VLC Media Player, load your M3U Plus stream URL, and search channels in under 6 minutes—plus desktop player options for Apple Silicon Macs."
+  audience="US remote workers, students, and desktop viewers watching live TV, sports, or news on a Windows laptop, PC monitor, or Mac."
   recommendedApps={['VLC Media Player (Windows & Mac)', 'Chillio (macOS Apple Silicon)', 'IPTV Smarters Desktop']}
+  specsTitle="Windows & macOS Desktop Player Summary"
+  specsRows={[
+    { label: 'Operating Systems', value: 'Windows 10 / 11 and macOS (Intel & Apple Silicon M1–M4)' },
+    { label: 'Free Universal Client', value: 'VLC Media Player from videolan.org (Ctrl+N / Cmd+N)' },
+    { label: 'Apple Silicon EPG Option', value: 'Chillio or UHF for full grid EPG on M-series Macs' },
+    { label: 'Buffer Setting', value: 'Tools > Preferences > Input/Codecs > 1500 ms Network Caching' },
+  ]}
   steps={[
     { title: 'Download VLC Media Player', body: 'Install the official VLC client from videolan.org on Windows 10/11 or macOS.' },
     { title: 'Open Network Stream', body: 'In VLC, click Media > Open Network Stream (Windows: Ctrl+N, Mac: Cmd+N).' },
-    { title: 'Paste Your M3U Plus URL', body: 'Paste the M3U Plus URL from your My IPTV Sub email and click Play.' },
+    { title: 'Paste Your M3U Plus URL', body: 'Paste the M3U Plus URL from your My IPTV Sub credentials and click Play.' },
     { title: 'Browse Channels via Playlist View', body: 'Press Ctrl+L (Windows) or Cmd+Shift+L (Mac) to open the full channel playlist window and search by network name.' },
   ]}
   tips={[
     'If you are on an Apple Silicon Mac (M1/M2/M3/M4), Chillio and UHF offer full EPG grids and native macOS performance.',
     'In VLC Tools > Preferences > Input/Codecs, raise Network Caching to 1500 ms if your Wi-Fi fluctuates.',
+  ]}
+  faqs={[
+    {
+      question: 'Should I use VLC or a dedicated desktop app on my Windows PC or Mac?',
+      answer: 'VLC Media Player is free, open-source, and fastest for loading a quick M3U Plus playlist URL. If you prefer a visual cable-style EPG grid on an Apple Silicon Mac (M1–M4), Chillio or UHF works better.',
+    },
+    {
+      question: 'How do I fix micro-stuttering inside VLC on Wi-Fi?',
+      answer: 'Open VLC Preferences, expand Input/Codecs, and increase the Network Caching value to 1500 ms so VLC keeps a slightly larger buffer during brief Wi-Fi drops.',
+    },
   ]}
 />

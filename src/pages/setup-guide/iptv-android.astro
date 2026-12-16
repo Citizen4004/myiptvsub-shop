@@ -5,12 +5,20 @@ export const prerender = true;
 <DeviceGuideTemplate
   slug="iptv-android"
   title="IPTV on Android TV, Google TV & Phones | My IPTV Sub"
-  h1="How to Set Up IPTV on Android TV, Google TV, and Android Phones"
+  h1="IPTV Setup on Android TV, Google TV & Android Phones"
   description="Install TiviMate, Sparkle TV, or Televizo from Google Play on NVIDIA Shield, Onn 4K Pro, Google TV, and Android phones in 8 minutes with Xtream Codes."
   keywords="iptv android tv, google tv iptv setup, tivimate google play, onn 4k iptv"
   setupTime="8 minutes"
-  intro="Devices running Android TV or Google TV — including NVIDIA Shield TV Pro, Walmart Onn 4K Pro, Google TV Streamer, and Sony Bravia — let you install top IPTV players straight from Google Play."
+  intro="This guide covers Android TV, Google TV, and Android mobile devices—including NVIDIA Shield TV Pro, Walmart Onn 4K Pro, Google TV Streamer, and Sony Bravia—showing how to install TiviMate, Sparkle TV, or Televizo from Google Play and add Xtream Codes in 8 minutes."
+  audience="US households running Android TV boxes, Google TV televisions, or Android phones and tablets who want direct Google Play player installs."
   recommendedApps={['TiviMate IPTV Player', 'Sparkle TV', 'Televizo (Great for Phones)']}
+  specsTitle="Android TV & Google TV Setup Checklist"
+  specsRows={[
+    { label: 'Tested Devices', value: 'NVIDIA Shield TV Pro, Onn 4K Pro, Google TV Streamer, Sony Bravia, Android phones' },
+    { label: 'App Store', value: 'Google Play Store (no Downloader sideloading needed)' },
+    { label: 'Login Method', value: 'Xtream Codes API (Server URL, Username, Password)' },
+    { label: 'Multi-TV Tip', value: 'Use TiviMate Backup/Restore to clone favorites across boxes' },
+  ]}
   steps={[
     { title: 'Open Google Play Store', body: 'Navigate to Apps > Search on your Android TV or Google TV home screen (or launch Play Store on your Android phone).' },
     { title: 'Install TiviMate or Televizo', body: 'Download TiviMate for TVs/boxes or Televizo for phones and tablets. Both support clean Xtream Codes logins.' },
@@ -20,5 +28,15 @@ export const prerender = true;
   tips={[
     'On NVIDIA Shield or Onn 4K Pro, Gigabit Ethernet or 5 GHz Wi-Fi keeps 4K streams rock steady.',
     'Use TiviMate Backup/Restore to clone your favorite channel groups across multiple Android TVs in your house.',
+  ]}
+  faqs={[
+    {
+      question: 'Which player is best on an NVIDIA Shield vs. an Android phone?',
+      answer: 'Use TiviMate or Sparkle TV on living-room TVs with a remote control, and Televizo on Android smartphones and tablets for touch-friendly navigation.',
+    },
+    {
+      question: 'Can I copy my TiviMate layout to a second TV in my home?',
+      answer: 'Yes. Create a backup file inside TiviMate Settings > General > Backup data, move it to your second Android TV or Onn box, and restore it so favorites and custom groups match.',
+    },
   ]}
 />
