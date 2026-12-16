@@ -26,6 +26,16 @@ export async function getStaticPaths() {
 }
 
 const { tagLabel, tagSlug, posts } = Astro.props;
+const tagTitleCandidates = [
+  `${tagLabel} IPTV Guides, Tutorials & US Setup Tips | My IPTV Sub`,
+  `${tagLabel} IPTV Guides, Apps & US Setup Tips | My IPTV Sub`,
+  `${tagLabel} IPTV Guides, Apps & Tips | My IPTV Sub`,
+  `${tagLabel} IPTV Guides & Tutorials | My IPTV Sub`,
+  `${tagLabel} IPTV Guides & Tips | My IPTV Sub`,
+];
+const tagTitle =
+  tagTitleCandidates.find((t) => t.length >= 50 && t.length <= 60) ??
+  `${tagLabel} IPTV Guides | My IPTV Sub`;
 const crumbs = [
   { name: 'Home', href: '/' },
   { name: 'Blog', href: '/blog' },
@@ -34,7 +44,7 @@ const crumbs = [
 ---
 
 <BaseLayout
-  title={`${tagLabel} IPTV Guides & Tutorials | My IPTV Sub`}
+  title={tagTitle}
   description={`Explore all My IPTV Sub articles tagged ${tagLabel}, written for US cord-cutters and streaming households.`}
   keywords={`${tagLabel} iptv, my iptv sub ${tagLabel}`}
   canonicalPath={`/blog/tag/${tagSlug}`}

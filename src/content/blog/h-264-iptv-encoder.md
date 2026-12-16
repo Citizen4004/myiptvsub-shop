@@ -1,5 +1,5 @@
 ---
-title: "H.264 & HEVC Hardware IPTV Encoders | My IPTV Sub"
+title: "H.264 & HEVC Hardware IPTV Encoder Guide | My IPTV Sub"
 h1: "H.264 vs. H.265 (HEVC) Hardware IPTV Encoders: Protocols & Bitrates"
 description: "Compare H.264 and H.265 hardware HDMI-to-IPTV encoders: recommended 1080p60/4K bitrates, SRT vs HLS vs RTMP transport, and CBR GOP settings."
 primaryKeyword: "h 264 iptv encoder"

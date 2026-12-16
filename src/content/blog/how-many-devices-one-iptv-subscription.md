@@ -1,5 +1,5 @@
 ---
-title: "How Many Devices on One IPTV Plan? | My IPTV Sub"
+title: "How Many Devices Can Use One IPTV Plan? | My IPTV Sub"
 h1: "How Many Devices Can Use One IPTV Subscription at Once?"
 description: "Learn the difference between installed IPTV devices and simultaneous connections, how IP locks work, and how to size a 1 to 5 screen US plan."
 primaryKeyword: "how many devices one iptv subscription"

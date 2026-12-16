@@ -1,5 +1,5 @@
 ---
-title: "M3U vs Xtream Codes Explained | My IPTV Sub"
+title: "M3U vs Xtream Codes API Login Explained | My IPTV Sub"
 h1: "M3U vs. Xtream Codes: Technical Differences & Which to Use"
 description: "Compare M3U playlist URLs vs Xtream Codes API logins: learn how each handles channel lists, EPG guide syncing, VOD metadata, and app speed."
 primaryKeyword: "m3u vs xtream codes"

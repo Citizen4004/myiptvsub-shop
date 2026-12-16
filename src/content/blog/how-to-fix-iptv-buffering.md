@@ -1,5 +1,5 @@
 ---
-title: "How to Fix IPTV Buffering: 10 Tips | My IPTV Sub"
+title: "How to Fix IPTV Buffering: 10 Proven Tips | My IPTV Sub"
 h1: "How to Fix IPTV Buffering: 10 Proven Network & App Fixes"
 description: "Stop IPTV buffering and freezing with 10 proven fixes: test real download speed, switch to 5 GHz Wi-Fi or Ethernet, tune player buffers, and check DNS."
 primaryKeyword: "how to fix iptv buffering"

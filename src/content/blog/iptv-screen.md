@@ -1,5 +1,5 @@
 ---
-title: "IPTV Multi-Screen & Multiview Guide | My IPTV Sub"
+title: "IPTV Multi-Screen & Multiview Setup Guide | My IPTV Sub"
 h1: "IPTV Multiview & Multi-Screen Setup: Watch 2–4 Games at Once"
 description: "Set up 2-screen and 4-screen IPTV Multiview for NFL Sundays and March Madness using TiviMate or Apple TV UHF/Chillio, plus connection and Mbps math."
 primaryKeyword: "iptv screen"

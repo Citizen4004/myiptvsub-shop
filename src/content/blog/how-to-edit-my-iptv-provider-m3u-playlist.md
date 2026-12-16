@@ -1,5 +1,5 @@
 ---
-title: "How to Edit Your IPTV M3U Playlist | My IPTV Sub"
+title: "How to Edit Your IPTV M3U Playlist Guide | My IPTV Sub"
 h1: "How to Edit and Trim an IPTV M3U Playlist (M3U4U & Tools)"
 description: "Learn how to edit an IPTV M3U playlist to remove unused countries, rename channels, speed up Smart TV loading, and fix Plex 480-channel limits."
 primaryKeyword: "how to edit my iptv provider m3u playlist"

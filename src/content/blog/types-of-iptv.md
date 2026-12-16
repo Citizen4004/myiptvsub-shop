@@ -1,5 +1,5 @@
 ---
-title: "3 Types of IPTV Explained: Live, VOD & Catch-Up | My IPTV Sub"
+title: "3 Types of IPTV: Live TV, VOD & Catch-Up | My IPTV Sub"
 h1: "The 3 Main Types of IPTV: Live TV, VOD, and Time-Shifted"
 description: "Understand the three core types of IPTV—Live Television, Video on Demand (VOD), and Time-Shifted Catch-Up TV—and how each works inside your player."
 primaryKeyword: "types of iptv"

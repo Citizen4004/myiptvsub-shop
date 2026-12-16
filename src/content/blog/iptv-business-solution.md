@@ -1,5 +1,5 @@
 ---
-title: "Commercial & Enterprise IPTV Business Solutions | My IPTV Sub"
+title: "Commercial & Enterprise IPTV Solutions | My IPTV Sub"
 h1: "Enterprise & Commercial IPTV Solutions for Hotels, Hospitals & Campuses"
 description: "Explore commercial IPTV architecture for US hotels, hospitals, sports bars, and universities: IP multicast LANs, Amino/Exterity/BrightSign hardware, and PMS."
 primaryKeyword: "iptv business solution"

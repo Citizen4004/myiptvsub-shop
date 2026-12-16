@@ -1,5 +1,5 @@
 ---
-title: "What Is Catch-Up TV on IPTV? Guide | My IPTV Sub"
+title: "What Is Catch-Up TV on IPTV? Full Guide | My IPTV Sub"
 h1: "Catch-Up TV on IPTV Explained: How Rolling Replay Works"
 description: "Learn how IPTV Catch-Up TV lets you replay missed broadcasts from the past 3 to 7 days inside your EPG without scheduling a DVR or buying hard drives."
 primaryKeyword: "catchup iptv"

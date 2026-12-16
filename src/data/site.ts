@@ -275,6 +275,7 @@ export const DEVICE_GUIDES = [
 export interface BlogCategoryInfo {
   slug: string;
   name: string;
+  seoTitle: string;
   description: string;
 }
 
@@ -282,41 +283,49 @@ export const BLOG_CATEGORIES: BlogCategoryInfo[] = [
   {
     slug: 'buying',
     name: 'Buying',
+    seoTitle: 'US IPTV Buying Guides, Trials & Advice | My IPTV Sub',
     description: 'Practical US buyer advice on evaluating IPTV services, testing 24-hour trials, avoiding inflated channel claims, and picking reliable support.',
   },
   {
     slug: 'basics',
     name: 'Basics',
+    seoTitle: 'IPTV Basics, Speeds & Streaming Guides | My IPTV Sub',
     description: 'Clear technical explainers on how IPTV works, OTT differences, video on demand, closed captions, 4K vs 8K claims, and bandwidth planning.',
   },
   {
     slug: 'setup',
     name: 'Setup',
+    seoTitle: 'IPTV Device Setup Guides & Walkthroughs | My IPTV Sub',
     description: 'Step-by-step installation guides for Firestick, Smart TVs, Roku workarounds, Android TV boxes, Sony Bravia, HDHomeRun, and MAG hardware.',
   },
   {
     slug: 'apps',
     name: 'Apps',
+    seoTitle: 'Best IPTV Player Apps, EPG & M3U Guides | My IPTV Sub',
     description: 'In-depth guides for TiviMate, IPTV Smarters Pro, Plex, Chillio, GSE, IBO Player, XMLTV EPG mapping, M3U editing, DVR, and catch-up TV.',
   },
   {
     slug: 'fixes',
     name: 'Fixes',
+    seoTitle: 'IPTV Buffering Fixes & ISP Troubleshoot | My IPTV Sub',
     description: 'Troubleshooting guides for stopping buffering, diagnosing ISP throttling and data caps, VPN conflicts, mobile carrier blocks, and source bitrates.',
   },
   {
     slug: 'costs',
     name: 'Costs',
+    seoTitle: 'IPTV Cost Comparisons, Pricing & Billing | My IPTV Sub',
     description: 'Transparent US cost comparisons covering cable TV fees, vMVPD pricing, annual vs monthly IPTV plans, payment methods, and cancellation steps.',
   },
   {
     slug: 'channels-and-sports',
     name: 'Channels & Sports',
+    seoTitle: 'Channels & Sports IPTV Guides & Articles | My IPTV Sub',
     description: 'US channel coverage guides for local broadcast stations, NFL, NBA, PPV live events, ION Plus, and South Asian diaspora channel lineups.',
   },
   {
     slug: 'legal-and-infrastructure',
     name: 'Legal & Infrastructure',
+    seoTitle: 'Legal & Infrastructure IPTV Guides & Articles | My IPTV Sub',
     description: 'US copyright law, APK safety, spotting scams, reseller panels, enterprise and government IPTV architecture, hardware encoders, and hosting.',
   },
 ];

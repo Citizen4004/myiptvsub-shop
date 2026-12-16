@@ -1,5 +1,5 @@
 ---
-title: "How to Renew Your IPTV Subscription | My IPTV Sub"
+title: "How to Renew an IPTV Subscription Safely | My IPTV Sub"
 h1: "How to Renew an IPTV Subscription Without Losing Your Favorites"
 description: "Renew your IPTV subscription smoothly without wiping custom TiviMate groups, favorites, or EPG mappings: when extensions keep your same credentials."
 primaryKeyword: "how to renew iptv subscription"

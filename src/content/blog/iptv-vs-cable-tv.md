@@ -1,5 +1,5 @@
 ---
-title: "IPTV vs Cable TV Cost in 2026 | My IPTV Sub"
+title: "IPTV vs Cable TV: 2026 US Cost Comparison | My IPTV Sub"
 h1: "IPTV vs. Cable TV: Real Cost & Trade-Off Comparison (2026)"
 description: "Compare cable TV IPTV costs in the US: see why Consumer Reports finds $450/yr in hidden cable fees versus $64.99–$129.99/yr prepaid IPTV plans."
 primaryKeyword: "iptv vs cable tv"

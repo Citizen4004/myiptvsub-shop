@@ -1,5 +1,5 @@
 ---
-title: "IPTV on Samsung & LG Smart TV Setup | My IPTV Sub"
+title: "IPTV on Samsung & LG Smart TV Setup Guide | My IPTV Sub"
 h1: "IPTV on Samsung & LG Smart TV: Complete 2026 Walkthrough"
 description: "Set up IPTV on Samsung Tizen and LG webOS Smart TVs using IBO Player or SmartOne IPTV, learn why apps charge a MAC fee, and optimize TV playback."
 primaryKeyword: "iptv on samsung lg smart tv"
