@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { DEVICE_GUIDES, SITE } from '../data/site';
+
+export const prerender = true;
+---
+
+<BaseLayout
+  title="Page Not Found (404) | My IPTV Sub"
+  description="The page you requested could not be found on My IPTV Sub. Browse our USD pricing plans, 24-hour free trial, setup guides, or IPTV blog."
+  keywords="404, page not found, my iptv sub"
+  canonicalPath="/404"
+  noindex={true}
+>
+  <section class="wrap py-16 text-center max-w-2xl">
+    <span class="inline-block rounded-full bg-[var(--color-coral-soft)] px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">
+      Error 404
+    </span>
+    <h1 class="font-display text-4xl md:text-5xl font-extrabold text-[var(--color-ink)] mt-4">
+      We could not find that page
+    </h1>
+    <p class="mt-3 text-base text-[var(--color-muted)]">
+      The URL may have moved or been typed incorrectly. Jump directly to one of our main sections below.
+    </p>
+
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a href="/" class="btn-primary px-6 py-3 text-sm font-bold">Go to Homepage</a>
+      <a href="/pricing" class="rounded-xl border border-[var(--color-edge)] bg-white px-6 py-3 text-sm font-bold text-[var(--color-ink)]">Plans &amp; Pricing</a>
+      <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="btn-coral px-6 py-3 text-sm font-bold">Free 24h Trial</a>
+      <a href="/blog" class="rounded-xl border border-[var(--color-edge)] bg-white px-6 py-3 text-sm font-bold text-[var(--color-ink)]">Browse Blog</a>
+    </div>
+
+    <div class="mt-10 card-surface p-6 bg-white text-left">
+      <h2 class="font-display text-base font-bold text-[var(--color-ink)] mb-3">Popular Setup Guides</h2>
+      <div class="flex flex-wrap gap-2">
+        {DEVICE_GUIDES.map((g) => (
+          <a href={g.href} class="text-sm text-[var(--color-blue)] hover:underline px-2 py-1">{g.name}</a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

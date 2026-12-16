@@ -1,0 +1,106 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from '../../components/Breadcrumbs.astro';
+import BottomCta from '../../components/BottomCta.astro';
+import { SITE } from '../../data/site';
+
+export const prerender = true;
+
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'IPTV vs Cable' },
+];
+---
+
+<BaseLayout
+  title="IPTV vs Cable TV Cost: 12-Month Math | My IPTV Sub"
+  description="Compare 12-month US household costs for cable TV versus a multi-screen IPTV subscription. See box rental fees, sports surcharges, and savings."
+  keywords="iptv vs cable cost, cable tv vs iptv usa, cut the cord savings, cable box fees"
+  canonicalPath="/compare/iptv-vs-cable"
+  schemas={[buildBreadcrumbSchema(crumbs)]}
+>
+  <section class="wrap pt-8 pb-12">
+    <Breadcrumbs items={crumbs} />
+    <div class="max-w-3xl">
+      <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">12-Month Cost Breakdown</span>
+      <h1 class="font-display text-4xl md:text-5xl font-extrabold text-[var(--color-ink)] mt-1">
+        IPTV vs. Cable TV: The Real 12-Month Cost in the US
+      </h1>
+      <p class="mt-3 text-base md:text-lg text-[var(--color-muted)] leading-relaxed">
+        Headline cable promo prices rarely reflect what appears on your monthly statement. Once broadcast TV fees, regional sports surcharges, and two set-top box rentals are added, a standard two-TV US household often pays $125&ndash;$165+ every month.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="/pricing" class="btn-primary px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
+          See Multi-Device USD Prices &rarr;
+        </a>
+        <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="btn-coral px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
+          Try 24h Free First
+        </a>
+      </div>
+    </div>
+
+    <div class="card-surface p-6 md:p-8 bg-white mt-10">
+      <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-4">
+        Itemized 12-Month Comparison (2-TV US Household)
+      </h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-[var(--color-edge)] text-[var(--color-ink)]">
+              <th class="py-3 pr-4 font-display">Expense Line Item</th>
+              <th class="py-3 px-4 font-display text-[var(--color-blue)]">My IPTV Sub (2 Devices)</th>
+              <th class="py-3 pl-4 font-display">Traditional US Cable TV</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--color-edge)] text-[var(--color-muted)]">
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">Base annual TV plan</td>
+              <td class="py-3 px-4 font-semibold text-[var(--color-ink)]">$95/year Standard ($129.99/year Premium)</td>
+              <td class="py-3 pl-4">$960&ndash;$1,260/year ($80&ndash;$105/mo)</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">Broadcast &amp; Regional Sports fees</td>
+              <td class="py-3 px-4">$0</td>
+              <td class="py-3 pl-4">$300&ndash;$450/year ($25&ndash;$38/mo)</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">2nd TV receiver rental</td>
+              <td class="py-3 px-4">$0 (uses existing smart TV/Firestick)</td>
+              <td class="py-3 pl-4">$120&ndash;$180/year ($10&ndash;$15/mo)</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">DVR / HD fee</td>
+              <td class="py-3 px-4">$0 (4K/HD included)</td>
+              <td class="py-3 pl-4">$120/year ($10/mo)</td>
+            </tr>
+            <tr class="bg-[var(--color-surface-2)]">
+              <td class="py-3.5 pr-4 font-bold text-[var(--color-ink)]">Estimated 12-month total</td>
+              <td class="py-3.5 px-4 font-extrabold text-[var(--color-blue)]">$95.00 / $129.99 USD</td>
+              <td class="py-3.5 pl-4 font-bold text-[var(--color-ink)]">$1,500&ndash;$2,010+ USD</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
+      <div class="card-surface p-6 bg-white">
+        <h2 class="font-display text-xl font-bold text-[var(--color-ink)] mb-3">What you gain when switching</h2>
+        <ul class="space-y-2 text-sm text-[var(--color-muted)] list-disc pl-5">
+          <li>Over $1,300/year in average household savings on a 2-screen setup.</li>
+          <li>No annual contract penalties or surprise year-two promotional rate spikes.</li>
+          <li>Watch on Firestick, Apple TV, laptops, or phones while traveling away from home.</li>
+        </ul>
+      </div>
+      <div class="card-surface p-6 bg-white">
+        <h2 class="font-display text-xl font-bold text-[var(--color-ink)] mb-3">Honest trade-offs to consider</h2>
+        <ul class="space-y-2 text-sm text-[var(--color-muted)] list-disc pl-5">
+          <li>IPTV depends on your home broadband speed (10&ndash;25 Mbps per active TV).</li>
+          <li>Live internet streams typically lag 15&ndash;45 seconds behind over-the-air or cable feeds.</li>
+          <li>You pick and install your own player app (such as TiviMate or IPTV Smarters Pro).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <BottomCta />
+</BaseLayout>

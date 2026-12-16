@@ -1,0 +1,26 @@
+---
+import DeviceGuideTemplate from '../../components/DeviceGuideTemplate.astro';
+export const prerender = true;
+---
+<DeviceGuideTemplate
+  slug="iptv-firestick"
+  title="IPTV for Firestick: 10-Minute Setup | My IPTV Sub"
+  h1="How to Set Up IPTV on Amazon Firestick and Fire TV"
+  description="Install TiviMate or IPTV Smarters Pro on Firestick 4K and Fire TV in 10 minutes using the Downloader app, Developer Options, and Xtream Codes."
+  keywords="iptv on firestick, install iptv fire tv, downloader app firestick, tivimate firestick"
+  setupTime="10 minutes"
+  intro="Amazon Fire TV Stick 4K, 4K Max, and Fire TV Cube devices run Android under the hood, making them the fastest, easiest US streaming sticks for TiviMate or IPTV Smarters Pro."
+  recommendedApps={['TiviMate (Best EPG)', 'IPTV Smarters Pro', 'Sparkle TV']}
+  steps={[
+    { title: 'Install the Downloader App', body: 'On your Firestick home screen, open Find > Search, type Downloader, and install the official orange Downloader app by AFTVnews.' },
+    { title: 'Enable Developer Options', body: 'Open Settings > My Fire TV > About, highlight your Fire TV device name, and press the center Select button 7 times until "You are already a developer" appears.' },
+    { title: 'Allow Unknown Apps for Downloader', body: 'Go back to My Fire TV > Developer Options > Install Unknown Apps and turn Downloader ON.' },
+    { title: 'Download & Install Your Player', body: 'Launch Downloader, enter the official TiviMate or IPTV Smarters Pro APK URL or short code, tap Go, install the app, and delete the APK installer to save storage.' },
+    { title: 'Sign In With Xtream Codes', body: 'Open your installed player, choose Xtream Codes API login, and enter the Server URL, Username, and Password from your My IPTV Sub email.' },
+  ]}
+  tips={[
+    'Connect your Firestick to 5 GHz Wi-Fi or an Ethernet OTG adapter for 4K sports stability.',
+    'If channels buffer after a Fire OS update, clear the player app cache (never Clear Data unless you want to re-enter credentials).',
+    'Read our detailed Firestick sideloading security guide in the blog for APK verification tips.',
+  ]}
+/>

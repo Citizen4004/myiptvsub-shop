@@ -1,0 +1,147 @@
+---
+import { DEVICE_GUIDES, NAV_LINKS, SITE } from '../data/site';
+
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+---
+
+<header class="sticky top-0 z-40 border-b border-[var(--color-edge)] bg-[var(--color-surface)]/95 backdrop-blur">
+  <div class="wrap flex h-18 items-center justify-between gap-4">
+    <a href="/" class="flex items-center gap-2.5 shrink-0" aria-label="My IPTV Sub Home">
+      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="brandGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#3b5bf0" />
+            <stop offset="100%" stop-color="#1d39b5" />
+          </linearGradient>
+        </defs>
+        <rect width="40" height="40" rx="11" fill="url(#brandGrad)" />
+        <path d="M16 13.5L26.5 20L16 26.5V13.5Z" fill="#ffffff" />
+        <path
+          d="M27.5 9.5C30.2 10.7 31.8 12.8 32.3 15.5"
+          stroke="#ff8a8e"
+          stroke-width="2.4"
+          stroke-linecap="round"
+        />
+      </svg>
+      <span class="font-display text-xl font-extrabold tracking-tight text-[var(--color-ink)]">
+        My <span class="text-[var(--color-blue)]">IPTV Sub</span>
+      </span>
+    </a>
+
+    <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-6 text-[15px] font-medium">
+      {NAV_LINKS.map((item) =>
+        item.hasDropdown ? (
+          <div class="relative group">
+            <a
+              href={item.href}
+              class:list={[
+                'inline-flex items-center gap-1 py-2 transition-colors hover:text-[var(--color-blue)]',
+                currentPath.startsWith('/setup-guide') ? 'text-[var(--color-blue)] font-semibold' : 'text-[var(--color-fg)]',
+              ]}
+            >
+              {item.label}
+              <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path
+                  fill-rule="evenodd"
+                  d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+            </a>
+            <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all absolute left-0 top-full pt-2 w-64">
+              <div class="card-surface p-2 shadow-xl">
+                {DEVICE_GUIDES.map((guide) => (
+                  <a
+                    href={guide.href}
+                    class="block rounded-xl px-3 py-2 text-sm text-[var(--color-fg)] hover:bg-[var(--color-blue-soft)] hover:text-[var(--color-blue)]"
+                  >
+                    <span class="font-semibold block">{guide.name}</span>
+                    <span class="text-xs text-[var(--color-muted)]">Setup in {guide.time}</span>
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+        ) : (
+          <a
+            href={item.href}
+            class:list={[
+              'py-2 transition-colors hover:text-[var(--color-blue)]',
+              currentPath === item.href ? 'text-[var(--color-blue)] font-semibold' : 'text-[var(--color-fg)]',
+            ]}
+          >
+            {item.label}
+          </a>
+        )
+      )}
+    </nav>
+
+    <div class="flex items-center gap-2.5">
+      <a
+        href={SITE.freeTrialHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-coral px-4 py-2.5 text-sm inline-flex items-center justify-center min-h-[42px]"
+      >
+        Free Trial
+      </a>
+      <a
+        href="/pricing"
+        class="btn-primary hidden sm:inline-flex items-center justify-center px-4 py-2.5 text-sm min-h-[42px]"
+      >
+        Subscribe Now
+      </a>
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+        class="lg:hidden inline-flex items-center justify-center rounded-xl border border-[var(--color-edge)] bg-white p-2.5 text-[var(--color-ink)] min-h-[42px] min-w-[42px]"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-[var(--color-edge)] bg-[var(--color-surface)] px-4 py-4">
+    <nav aria-label="Mobile navigation" class="flex flex-col gap-2">
+      {NAV_LINKS.map((item) => (
+        <a
+          href={item.href}
+          class:list={[
+            'rounded-xl px-3 py-2.5 text-base font-medium',
+            currentPath === item.href ? 'bg-[var(--color-blue-soft)] text-[var(--color-blue)] font-semibold' : 'text-[var(--color-fg)]',
+          ]}
+        >
+          {item.label}
+        </a>
+      ))}
+      <a href="/blog" class="rounded-xl px-3 py-2.5 text-base font-medium text-[var(--color-fg)]">
+        Blog & Guides
+      </a>
+      <div class="pt-2 grid grid-cols-2 gap-2">
+        <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="btn-coral py-3 text-center text-sm">Free Trial</a>
+        <a href="/pricing" class="btn-primary py-3 text-center text-sm">Subscribe Now</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<script is:inline>
+  const btn = document.getElementById('mobile-menu-btn');
+  const drawer = document.getElementById('mobile-nav-drawer');
+  if (btn && drawer) {
+    btn.addEventListener('click', () => {
+      const open = drawer.classList.toggle('hidden') === false;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+</script>

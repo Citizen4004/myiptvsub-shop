@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from '../../../components/Breadcrumbs.astro';
+import BlogPostCard from '../../../components/BlogPostCard.astro';
+import BottomCta from '../../../components/BottomCta.astro';
+import { getSortedPosts, slugifyTerm } from '../../../lib/blog';
+
+export const prerender = true;
+
+export async function getStaticPaths() {
+  const allPosts = await getSortedPosts();
+  const tagMap = new Map<string, { label: string; posts: typeof allPosts }>();
+  for (const post of allPosts) {
+    for (const tag of post.data.tags) {
+      const slug = slugifyTerm(tag);
+      if (!slug) continue;
+      const entry = tagMap.get(slug) ?? { label: tag, posts: [] };
+      entry.posts.push(post);
+      tagMap.set(slug, entry);
+    }
+  }
+  return Array.from(tagMap.entries()).map(([tagSlug, data]) => ({
+    params: { tag: tagSlug },
+    props: { tagLabel: data.label, tagSlug, posts: data.posts },
+  }));
+}
+
+const { tagLabel, tagSlug, posts } = Astro.props;
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Blog', href: '/blog' },
+  { name: `Tag: ${tagLabel}` },
+];
+---
+
+<BaseLayout
+  title={`${tagLabel} IPTV Guides & Tutorials | My IPTV Sub`}
+  description={`Explore all My IPTV Sub articles tagged ${tagLabel}, written for US cord-cutters and streaming households.`}
+  keywords={`${tagLabel} iptv, my iptv sub ${tagLabel}`}
+  canonicalPath={`/blog/tag/${tagSlug}`}
+  noindex={posts.length < 2}
+  schemas={[buildBreadcrumbSchema(crumbs)]}
+>
+  <section class="wrap pt-8 pb-12">
+    <Breadcrumbs items={crumbs} />
+    <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Tag Archive</span>
+    <h1 class="font-display text-4xl font-extrabold text-[var(--color-ink)] mt-1">
+      Articles Tagged: {tagLabel}
+    </h1>
+    <p class="mt-2 text-sm text-[var(--color-muted)]">
+      {posts.length} {posts.length === 1 ? 'article' : 'articles'} in this tag cluster. <a href="/blog" class="text-[var(--color-blue)] font-semibold hover:underline">Browse all categories</a>.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-8">
+      {posts.map((post) => (
+        <BlogPostCard post={post} />
+      ))}
+    </div>
+  </section>
+  <BottomCta />
+</BaseLayout>

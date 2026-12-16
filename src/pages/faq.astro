@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from '../components/Breadcrumbs.astro';
+import FaqAccordion from '../components/FaqAccordion.astro';
+import BottomCta from '../components/BottomCta.astro';
+import { SITE } from '../data/site';
+
+export const prerender = true;
+
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'FAQ' }];
+
+const sections = [
+  {
+    title: 'Plans and payment',
+    id: 'plans',
+    items: [
+      {
+        question: 'How much do My IPTV Sub plans cost in USD?',
+        answer: 'Standard 1-device plans are $13.99 (1 month), $28.99 (3 months), $44.99 (6 months), or $64.99 (12 months). Premium 4K 1-device plans are $16.99 (1 month), $34.99 (3 months), $54.99 (6 months), or $79.99 (12 months). Multi-device plans support 2 to 5 simultaneous devices (up to $200/year Standard or $224.99/year Premium for 5 devices).',
+      },
+      {
+        question: 'Do subscriptions renew automatically?',
+        answer: 'No. All orders are one-time prepaid terms. When your plan expires, you decide whether to renew.',
+      },
+      {
+        question: 'What is covered by the 7-day refund policy?',
+        answer: 'If stream reliability or app compatibility does not work as expected within 7 days of purchase, contact contact@truwavetv.com or live chat on WhatsApp at +1 (209) 755-9199 for refund assistance.',
+      },
+    ],
+  },
+  {
+    title: 'Free trial',
+    id: 'trial',
+    items: [
+      {
+        question: 'How long is the free trial and how many screens does it allow?',
+        answer: 'The free trial runs for 24 continuous hours on 1 active screen with full access to live channels, EPG, and VOD.',
+      },
+      {
+        question: 'Is a credit card required to request a trial?',
+        answer: `No. Message us on WhatsApp at ${SITE.phoneDisplay} for 24-hour test credentials with zero payment details required.`,
+      },
+    ],
+  },
+  {
+    title: 'Getting started & devices',
+    id: 'setup',
+    items: [
+      {
+        question: 'Can I install my login on multiple TVs if I buy a 1-device plan?',
+        answer: 'Yes. You can install the player app on multiple devices around your home, provided only 1 screen streams actively at any given moment.',
+      },
+      {
+        question: 'Which IPTV player apps do you recommend?',
+        answer: 'We recommend TiviMate or Sparkle TV on Firestick and Android TV, UHF or Chillio on Apple TV and iOS, IBO Player on Samsung and LG Smart TVs, and VLC on Windows or Mac.',
+      },
+    ],
+  },
+  {
+    title: 'Streaming quality & speed',
+    id: 'quality',
+    items: [
+      {
+        question: 'What internet speed is needed for 4K and HD channels?',
+        answer: 'Allow 25 Mbps of steady throughput per 4K stream, 10 Mbps per Full HD 1080p stream, and 5 Mbps for 720p HD.',
+      },
+      {
+        question: 'What should I do if live sports buffer during peak evening hours?',
+        answer: 'Connect via Ethernet or 5 GHz Wi-Fi, increase the playback buffer size in your player settings, and run a speed test to check if your ISP is throttling video streams.',
+      },
+    ],
+  },
+  {
+    title: 'Account and support',
+    id: 'support',
+    items: [
+      {
+        question: 'How do I reach customer support?',
+        answer: `You can call or text ${SITE.phoneDisplay}, email ${SITE.email}, or open a ticket on our Contact page 24 hours a day.`,
+      },
+    ],
+  },
+];
+
+const allFaqEntities = sections.flatMap((s) =>
+  s.items.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer,
+    },
+  }))
+);
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: allFaqEntities,
+};
+---
+
+<BaseLayout
+  title="IPTV USA FAQ: Plans, Setup & Support | My IPTV Sub"
+  description="Find clear answers on My IPTV Sub USD pricing, 24-hour free trials, supported devices, 4K internet speeds, billing, and the 7-day refund policy."
+  keywords="iptv usa faq, iptv questions, iptv setup help, my iptv sub faq"
+  canonicalPath="/faq"
+  schemas={[buildBreadcrumbSchema(crumbs), faqSchema]}
+>
+  <section class="wrap pt-8 pb-12 max-w-4xl">
+    <Breadcrumbs items={crumbs} />
+    <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Help Center</span>
+    <h1 class="font-display text-4xl md:text-5xl font-extrabold text-[var(--color-ink)] mt-1">
+      IPTV USA Frequently Asked Questions
+    </h1>
+    <p class="mt-3 text-base md:text-lg text-[var(--color-muted)]">
+      Straight answers about pricing in USD, our 24-hour trial, device compatibility, and troubleshooting. Still need a hand? <a href="/contact" class="text-[var(--color-blue)] font-semibold hover:underline">Contact our team</a> or live chat on WhatsApp at <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] font-semibold hover:underline">{SITE.phoneDisplay}</a>.
+    </p>
+
+    <div class="mt-6 flex flex-wrap gap-2">
+      <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="btn-coral px-5 py-3 text-sm font-bold">Request Free 24h Trial</a>
+      <a href="/pricing" class="btn-primary px-5 py-3 text-sm font-bold">View Plans &amp; Prices</a>
+    </div>
+
+    <div class="mt-10 space-y-10">
+      {sections.map((section) => (
+        <section id={section.id}>
+          <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-4">{section.title}</h2>
+          <FaqAccordion items={section.items} idPrefix={section.id} />
+        </section>
+      ))}
+    </div>
+  </section>
+  <BottomCta />
+</BaseLayout>

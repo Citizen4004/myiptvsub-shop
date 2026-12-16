@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from '../components/Breadcrumbs.astro';
+import { SITE } from '../data/site';
+
+export const prerender = true;
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Refund Policy' }];
+---
+
+<BaseLayout
+  title="7-Day Refund Policy & Guarantee | My IPTV Sub"
+  description="Read My IPTV Sub's straightforward 7-day refund policy in USD. Request a refund within 7 days if streaming quality or compatibility falls short."
+  keywords="iptv refund policy, 7 day money back guarantee, my iptv sub refund"
+  canonicalPath="/refund-policy"
+  schemas={[buildBreadcrumbSchema(crumbs)]}
+>
+  <article class="wrap pt-8 pb-12 max-w-3xl">
+    <Breadcrumbs items={crumbs} />
+    <h1 class="font-display text-4xl font-extrabold text-[var(--color-ink)]">7-Day Refund Policy</h1>
+    <p class="mt-2 text-sm text-[var(--color-muted)]">Last updated: December 11, 2026</p>
+
+    <div class="mt-6 space-y-5 text-[var(--color-muted)] leading-relaxed">
+      <p>
+        At {SITE.brandName} ({SITE.host}), we encourage every new customer to test our streams with a <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] font-semibold hover:underline">free 24-hour trial on WhatsApp</a> first. If you purchase a 1, 3, 6, or 12-month subscription and experience unresolved technical issues within 7 calendar days of activation, you may request a full USD refund.
+      </p>
+      <h2 class="font-display text-xl font-bold text-[var(--color-ink)]">How to Request a Refund</h2>
+      <ol class="list-decimal pl-5 space-y-2">
+        <li>Email <a href={`mailto:${SITE.email}`} class="text-[var(--color-blue)] underline">{SITE.email}</a> or live chat on WhatsApp at <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] underline">{SITE.phoneDisplay}</a> within 7 days of your purchase date.</li>
+        <li>Include your order reference ID and the device/app you used so our team can verify the issue.</li>
+        <li>Approved refunds are returned to your original payment method in USD within 3&ndash;5 business days.</li>
+      </ol>
+      <h2 class="font-display text-xl font-bold text-[var(--color-ink)]">Non-Auto-Renewal Billing</h2>
+      <p>
+        We do not store payment cards for automatic renewals, so you will never be billed unexpectedly at the end of your prepaid term. View all plans on our <a href="/pricing" class="text-[var(--color-blue)] underline">pricing page</a>.
+      </p>
+    </div>
+  </article>
+</BaseLayout>

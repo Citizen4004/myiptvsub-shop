@@ -1,0 +1,118 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from '../components/Breadcrumbs.astro';
+import FaqAccordion from '../components/FaqAccordion.astro';
+import BottomCta from '../components/BottomCta.astro';
+import { SITE } from '../data/site';
+
+export const prerender = true;
+
+const crumbs = [{ name: 'Home', href: '/' }, { name: '4K IPTV' }];
+
+const faqs4k = [
+  {
+    question: 'What download speed is required for true 4K IPTV?',
+    answer: 'Plan for at least 25 Mbps of steady throughput per 4K stream. If two TVs stream 4K simultaneously in the same home, allow 50+ Mbps of clean headroom.',
+  },
+  {
+    question: 'Why do some channels stream in 1080p60 instead of 4K?',
+    answer: 'Most US cable and local broadcast networks distribute native feeds at 1080i/1080p60 or 720p60. Native 4K UHD is provided for select live sports broadcasts, major events, and 4K VOD titles.',
+  },
+  {
+    question: 'Does Ethernet really improve 4K live TV stability?',
+    answer: 'Yes. Direct Cat6 Ethernet eliminates wireless packet drops and neighbor Wi-Fi congestion, which is the #1 cause of micro-buffering on high-bitrate 4K HEVC streams.',
+  },
+];
+---
+
+<BaseLayout
+  title="4K IPTV USA: Ultra HD Streaming Specs | My IPTV Sub"
+  description="Watch live sports and on-demand films in 4K Ultra HD across the US. Check 25 Mbps internet speed rules, HEVC devices, and 60fps support."
+  keywords="4k iptv usa, ultra hd iptv, 4k iptv internet speed, 60fps sports iptv"
+  canonicalPath="/4k-iptv"
+  schemas={[buildBreadcrumbSchema(crumbs)]}
+>
+  <section class="wrap pt-8 pb-12">
+    <Breadcrumbs items={crumbs} />
+    <div class="max-w-3xl">
+      <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Ultra HD Streaming</span>
+      <h1 class="font-display text-4xl md:text-5xl font-extrabold text-[var(--color-ink)] mt-1">
+        4K IPTV USA: Live TV and Movies in Ultra HD
+      </h1>
+      <p class="mt-3 text-base md:text-lg text-[var(--color-muted)] leading-relaxed">
+        Get sharp 4K UHD (3840&times;2160) streams for major live events and on-demand cinema alongside high-bitrate 1080p60 channels &mdash; engineered for American fiber and cable broadband connections.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="/pricing" class="btn-primary px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
+          Choose a 4K Plan &rarr;
+        </a>
+        <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="btn-coral px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
+          Test 4K Free for 24h
+        </a>
+      </div>
+    </div>
+
+    <!-- Requirements Checklist -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mt-12">
+      {[
+        { title: '4K UHD Display', body: 'A 4K television supporting HDMI 2.0+ and HDCP 2.2 on the input port you connect.' },
+        { title: 'HEVC Hardware Decoder', body: 'Fire TV Stick 4K Max, Apple TV 4K, NVIDIA Shield, Onn 4K Pro, or a modern Tizen/webOS Smart TV.' },
+        { title: '25+ Mbps Per Screen', body: 'Consistent real-world download throughput per active 4K stream without heavy background downloads.' },
+        { title: 'Ethernet or 5 GHz Wi-Fi', body: 'Wired Cat6 or clean 5 GHz Wi-Fi AC/AX avoids the packet loss common on crowded 2.4 GHz bands.' },
+      ].map((item) => (
+        <div class="card-surface p-6 bg-white">
+          <h2 class="font-display text-lg font-bold text-[var(--color-ink)] mb-2">{item.title}</h2>
+          <p class="text-sm text-[var(--color-muted)] leading-relaxed">{item.body}</p>
+        </div>
+      ))}
+    </div>
+
+    <!-- Bitrate Comparison Table -->
+    <div class="card-surface p-6 md:p-8 bg-white mt-10">
+      <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-4">
+        4K UHD vs. Full HD vs. Standard HD Bitrates
+      </h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-[var(--color-edge)] text-[var(--color-ink)]">
+              <th class="py-3 pr-4 font-display">Quality Tier</th>
+              <th class="py-3 px-4 font-display">Resolution</th>
+              <th class="py-3 px-4 font-display">Recommended Speed</th>
+              <th class="py-3 pl-4 font-display">Best Used For</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--color-edge)] text-[var(--color-muted)]">
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">4K Ultra HD</td>
+              <td class="py-3 px-4">3840 &times; 2160 (HEVC)</td>
+              <td class="py-3 px-4">25+ Mbps</td>
+              <td class="py-3 pl-4">4K movies, marquee sports events, large 55"&ndash;85" TVs</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">Full HD (60fps)</td>
+              <td class="py-3 px-4">1920 &times; 1080</td>
+              <td class="py-3 px-4">10&ndash;15 Mbps</td>
+              <td class="py-3 pl-4">NFL, NBA, MLB, news, and daily prime-time channels</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">Standard HD</td>
+              <td class="py-3 px-4">1280 &times; 720</td>
+              <td class="py-3 px-4">5&ndash;8 Mbps</td>
+              <td class="py-3 pl-4">Older tablets, mobile LTE streaming, hotel Wi-Fi</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4 text-sm text-[var(--color-muted)]">
+        Want the full speed math for multi-TV US households? Read our <a href="/blog/internet-speed-for-4k-iptv" class="text-[var(--color-blue)] font-semibold hover:underline">Internet Speed for 4K IPTV guide</a>.
+      </p>
+    </div>
+
+    <div class="mt-12 max-w-4xl">
+      <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-4">4K Streaming FAQ</h2>
+      <FaqAccordion items={faqs4k} idPrefix="4k-faq" />
+    </div>
+  </section>
+  <BottomCta />
+</BaseLayout>

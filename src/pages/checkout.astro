@@ -1,0 +1,264 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from '../components/Breadcrumbs.astro';
+import {
+  DEVICE_COUNTS,
+  PLAN_DURATIONS,
+  PRICING_BY_SERVICE,
+  SERVICE_TIERS,
+  SITE,
+  buildPlanWhatsAppHref,
+  buildPlanWhatsAppMessage,
+} from '../data/site';
+
+export const prerender = true;
+
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Pricing', href: '/pricing' }, { name: 'Checkout' }];
+const initialHref = buildPlanWhatsAppHref('premium', '12m', 1);
+const initialMessage = buildPlanWhatsAppMessage('premium', '12m', 1);
+---
+
+<BaseLayout
+  title="Choose Your Plan & Subscribe on WhatsApp | My IPTV Sub"
+  description="Select Standard or Premium (4K), 1 to 5 simultaneous devices, and 1, 3, 6, or 12 months in USD. Subscribe directly on WhatsApp for fast activation."
+  keywords="iptv checkout, subscribe iptv whatsapp, standard premium iptv plans"
+  canonicalPath="/checkout"
+  noindex={true}
+  schemas={[buildBreadcrumbSchema(crumbs)]}
+>
+  <section class="wrap pt-8 pb-12">
+    <Breadcrumbs items={crumbs} />
+    <h1 class="font-display text-3xl md:text-4xl font-extrabold text-[var(--color-ink)]">
+      Choose Your Plan &amp; Subscribe on WhatsApp
+    </h1>
+    <p class="mt-2 text-base text-[var(--color-muted)] max-w-2xl">
+      Pick your service tier (Standard or Premium), device count (1 to 5 devices), and billing term below. Click Subscribe to open WhatsApp directly with your exact order message pre-filled.
+    </p>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mt-8 items-start">
+      <div class="lg:col-span-7 card-surface p-6 md:p-8 bg-white space-y-6">
+        <div>
+          <h2 class="font-display text-lg font-bold text-[var(--color-ink)] mb-3">1. Choose Service Tier</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="co-service-group">
+            {(['standard', 'premium'] as const).map((svc) => (
+              <button
+                type="button"
+                data-co-service={svc}
+                class:list={[
+                  'rounded-xl p-4 text-left border cursor-pointer min-h-[44px] transition-colors',
+                  svc === 'premium'
+                    ? 'bg-[var(--color-navy)] text-white border-[var(--color-navy)]'
+                    : 'bg-white text-[var(--color-fg)] border-[var(--color-edge)]',
+                ]}
+              >
+                <div class:list={['font-display font-bold text-base', svc === 'premium' ? 'text-white' : 'text-[var(--color-ink)]']}>{SERVICE_TIERS[svc].name}</div>
+                <div class:list={['text-xs mt-0.5', svc === 'premium' ? 'text-white/80' : 'text-[var(--color-muted)]']}>
+                  {SERVICE_TIERS[svc].channelsSummary} &middot; {SERVICE_TIERS[svc].qualitySummary}
+                </div>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div>
+          <h2 class="font-display text-lg font-bold text-[var(--color-ink)] mb-3">2. Simultaneous Devices (1 to 5)</h2>
+          <div class="grid grid-cols-5 gap-2" id="co-connections-group">
+            {DEVICE_COUNTS.map((c) => (
+              <button
+                type="button"
+                data-co-conn={c}
+                class:list={[
+                  'rounded-xl py-2.5 text-sm font-bold border cursor-pointer min-h-[44px]',
+                  c === 1
+                    ? 'bg-[var(--color-navy)] text-white border-[var(--color-navy)]'
+                    : 'bg-white text-[var(--color-fg)] border-[var(--color-edge)]',
+                ]}
+              >
+                {c} {c === 1 ? 'Device' : 'Devices'}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div>
+          <h2 class="font-display text-lg font-bold text-[var(--color-ink)] mb-3">3. Subscription Term</h2>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2" id="co-plan-group">
+            {PLAN_DURATIONS.map((d) => (
+              <button
+                type="button"
+                data-co-plan={d.id}
+                class:list={[
+                  'rounded-xl py-2.5 px-3 text-sm font-bold border cursor-pointer min-h-[44px]',
+                  d.id === '12m'
+                    ? 'bg-[var(--color-blue)] text-white border-[var(--color-blue)]'
+                    : 'bg-white text-[var(--color-fg)] border-[var(--color-edge)]',
+                ]}
+              >
+                {d.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div class="rounded-xl border border-[var(--color-edge)] bg-[var(--color-canvas)] p-4 text-sm text-[var(--color-ink)]">
+          <p class="text-xs font-bold uppercase tracking-wider text-[var(--color-muted)] mb-1.5">
+            Pre-filled WhatsApp Message
+          </p>
+          <p id="co-wa-preview" class="whitespace-pre-line font-medium">{initialMessage}</p>
+        </div>
+
+        <a
+          id="co-subscribe-cta"
+          href={initialHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-coral w-full py-3.5 px-6 text-base font-bold inline-flex items-center justify-center min-h-[48px]"
+        >
+          Subscribe Now on WhatsApp &rarr;
+        </a>
+      </div>
+
+      <!-- Order Summary -->
+      <aside class="lg:col-span-5 card-surface p-6 bg-white space-y-4">
+        <h2 class="font-display text-xl font-bold text-[var(--color-ink)]">Plan Summary</h2>
+        <dl class="divide-y divide-[var(--color-edge)] text-sm">
+          <div class="py-2.5 flex justify-between">
+            <dt class="text-[var(--color-muted)]">Service</dt>
+            <dd id="summary-service" class="font-semibold text-[var(--color-ink)]">Premium (+33K Channels · 4K UHD)</dd>
+          </div>
+          <div class="py-2.5 flex justify-between">
+            <dt class="text-[var(--color-muted)]">Selected term</dt>
+            <dd id="summary-plan" class="font-semibold text-[var(--color-ink)]">12 Months</dd>
+          </div>
+          <div class="py-2.5 flex justify-between">
+            <dt class="text-[var(--color-muted)]">Simultaneous devices</dt>
+            <dd id="summary-conn" class="font-semibold text-[var(--color-ink)]">1 Device</dd>
+          </div>
+          <div class="py-2.5 flex justify-between">
+            <dt class="text-[var(--color-muted)]">Activation</dt>
+            <dd class="font-semibold text-[var(--color-ink)]">Minutes via WhatsApp</dd>
+          </div>
+          <div class="py-2.5 flex justify-between">
+            <dt class="text-[var(--color-muted)]">Refund coverage</dt>
+            <dd class="font-semibold text-[var(--color-ink)]">7-day refund policy</dd>
+          </div>
+          <div class="py-3 flex justify-between items-baseline">
+            <dt class="font-bold text-[var(--color-ink)]">Total (USD)</dt>
+            <dd id="summary-total" class="font-display text-3xl font-extrabold text-[var(--color-blue)]">$79.99 USD</dd>
+          </div>
+        </dl>
+
+        <div class="rounded-xl bg-[var(--color-surface-2)] p-4 text-xs text-[var(--color-muted)] space-y-1.5">
+          <p class="font-semibold text-[var(--color-ink)]">Need help before subscribing?</p>
+          <p>Live chat on WhatsApp at <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] font-semibold hover:underline">{SITE.phoneDisplay}</a> or email <a href={`mailto:${SITE.email}`} class="text-[var(--color-blue)] font-semibold hover:underline">{SITE.email}</a>.</p>
+          <p>Want to test first? <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-coral-ink)] font-semibold hover:underline">Request a free 24-hour trial on WhatsApp</a>.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline define:vars={{ PRICING_BY_SERVICE }}>
+  const params = new URLSearchParams(window.location.search);
+  let selectedService = ['standard', 'premium'].includes(params.get('service')) ? params.get('service') : 'premium';
+  let selectedPlan = ['1m', '3m', '6m', '12m'].includes(params.get('plan')) ? params.get('plan') : '12m';
+  let selectedConn = [1, 2, 3, 4, 5].includes(Number(params.get('connections'))) ? Number(params.get('connections')) : 1;
+
+  const planLabels = { '1m': '1 Month', '3m': '3 Months', '6m': '6 Months', '12m': '12 Months' };
+  const serviceSummaryLabels = {
+    standard: 'Standard (+17K Channels · FHD & HD)',
+    premium: 'Premium (+33K Channels · 4K UHD)',
+  };
+
+  const sumService = document.getElementById('summary-service');
+  const sumPlan = document.getElementById('summary-plan');
+  const sumConn = document.getElementById('summary-conn');
+  const sumTotal = document.getElementById('summary-total');
+  const waPreview = document.getElementById('co-wa-preview');
+  const subscribeCta = document.getElementById('co-subscribe-cta');
+
+  function buildMessage(service, planId, count) {
+    const serviceName = service === 'premium' ? 'Premium' : 'Standard';
+    const durationPhrase =
+      planId === '1m'
+        ? service === 'standard'
+          ? 'one month'
+          : '1 month'
+        : planId === '3m'
+          ? '3 months'
+          : planId === '6m'
+            ? '6 months'
+            : '12 months';
+    const deviceLabel = count === 1 ? '1 Device' : `${count} Devices`;
+    return `Hello My IPTV Sub👋\nI would like to subscribe to your ${durationPhrase} ${serviceName} plan (${deviceLabel})`;
+  }
+
+  function syncUi() {
+    if (sumService) sumService.textContent = serviceSummaryLabels[selectedService];
+    if (sumPlan) sumPlan.textContent = planLabels[selectedPlan];
+    if (sumConn) sumConn.textContent = `${selectedConn} ${selectedConn === 1 ? 'Device' : 'Devices'}`;
+    const tier = PRICING_BY_SERVICE[selectedService]?.[selectedConn]?.[selectedPlan];
+    if (sumTotal && tier) sumTotal.textContent = `${tier.priceDisplay} USD`;
+
+    const msg = buildMessage(selectedService, selectedPlan, selectedConn);
+    if (waPreview) waPreview.textContent = msg;
+    if (subscribeCta) {
+      subscribeCta.setAttribute('href', `https://wa.me/12097559199?text=${encodeURIComponent(msg)}`);
+    }
+
+    document.querySelectorAll('[data-co-service]').forEach((btn) => {
+      const svc = btn.getAttribute('data-co-service');
+      const active = svc === selectedService;
+      btn.className = active
+        ? 'rounded-xl p-4 text-left border cursor-pointer min-h-[44px] transition-colors bg-[var(--color-navy)] text-white border-[var(--color-navy)]'
+        : 'rounded-xl p-4 text-left border cursor-pointer min-h-[44px] transition-colors bg-white text-[var(--color-fg)] border-[var(--color-edge)]';
+      const titleEl = btn.querySelector('div:first-child');
+      const sub = btn.querySelector('div:last-child');
+      if (titleEl) {
+        titleEl.className = active
+          ? 'font-display font-bold text-base text-white'
+          : 'font-display font-bold text-base text-[var(--color-ink)]';
+      }
+      if (sub) {
+        sub.className = active ? 'text-xs mt-0.5 text-white/80' : 'text-xs mt-0.5 text-[var(--color-muted)]';
+      }
+    });
+
+    document.querySelectorAll('[data-co-conn]').forEach((btn) => {
+      const active = Number(btn.getAttribute('data-co-conn')) === selectedConn;
+      btn.className = active
+        ? 'rounded-xl py-2.5 text-sm font-bold border cursor-pointer min-h-[44px] bg-[var(--color-navy)] text-white border-[var(--color-navy)]'
+        : 'rounded-xl py-2.5 text-sm font-bold border cursor-pointer min-h-[44px] bg-white text-[var(--color-fg)] border-[var(--color-edge)]';
+    });
+
+    document.querySelectorAll('[data-co-plan]').forEach((btn) => {
+      const active = btn.getAttribute('data-co-plan') === selectedPlan;
+      btn.className = active
+        ? 'rounded-xl py-2.5 px-3 text-sm font-bold border cursor-pointer min-h-[44px] bg-[var(--color-blue)] text-white border-[var(--color-blue)]'
+        : 'rounded-xl py-2.5 px-3 text-sm font-bold border cursor-pointer min-h-[44px] bg-white text-[var(--color-fg)] border-[var(--color-edge)]';
+    });
+  }
+
+  document.querySelectorAll('[data-co-service]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      selectedService = btn.getAttribute('data-co-service');
+      syncUi();
+    });
+  });
+
+  document.querySelectorAll('[data-co-conn]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      selectedConn = Number(btn.getAttribute('data-co-conn'));
+      syncUi();
+    });
+  });
+
+  document.querySelectorAll('[data-co-plan]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      selectedPlan = btn.getAttribute('data-co-plan');
+      syncUi();
+    });
+  });
+
+  syncUi();
+</script>

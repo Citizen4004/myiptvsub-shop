@@ -1,0 +1,24 @@
+---
+import DeviceGuideTemplate from '../../components/DeviceGuideTemplate.astro';
+export const prerender = true;
+---
+<DeviceGuideTemplate
+  slug="iptv-windows-mac"
+  title="IPTV on Windows & Mac: VLC Setup Guide | My IPTV Sub"
+  h1="How to Watch IPTV on Windows PC and Mac"
+  description="Stream IPTV playlists on Windows 11 and macOS in 6 minutes using VLC Media Player, M3U URLs, or native Xtream Codes desktop players."
+  keywords="iptv windows pc, iptv macbook, vlc iptv m3u setup, iptv desktop player"
+  setupTime="6 minutes"
+  intro="Watching live channels on a Windows laptop or MacBook takes less than six minutes with free open-source VLC Media Player or dedicated desktop apps."
+  recommendedApps={['VLC Media Player (Windows & Mac)', 'Chillio (macOS Apple Silicon)', 'IPTV Smarters Desktop']}
+  steps={[
+    { title: 'Download VLC Media Player', body: 'Install the official VLC client from videolan.org on Windows 10/11 or macOS.' },
+    { title: 'Open Network Stream', body: 'In VLC, click Media > Open Network Stream (Windows: Ctrl+N, Mac: Cmd+N).' },
+    { title: 'Paste Your M3U Plus URL', body: 'Paste the M3U Plus URL from your My IPTV Sub email and click Play.' },
+    { title: 'Browse Channels via Playlist View', body: 'Press Ctrl+L (Windows) or Cmd+Shift+L (Mac) to open the full channel playlist window and search by network name.' },
+  ]}
+  tips={[
+    'If you are on an Apple Silicon Mac (M1/M2/M3/M4), Chillio and UHF offer full EPG grids and native macOS performance.',
+    'In VLC Tools > Preferences > Input/Codecs, raise Network Caching to 1500 ms if your Wi-Fi fluctuates.',
+  ]}
+/>

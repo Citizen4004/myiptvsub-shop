@@ -1,0 +1,24 @@
+---
+import DeviceGuideTemplate from '../../components/DeviceGuideTemplate.astro';
+export const prerender = true;
+---
+<DeviceGuideTemplate
+  slug="iptv-iphone-ipad"
+  title="IPTV on iPhone & iPad: Best iOS Apps | My IPTV Sub"
+  h1="How to Set Up IPTV on iPhone and iPad"
+  description="Watch live US channels and VOD on iPhone and iPad in 6 minutes using UHF, Smarters Player Lite, or Chillio with Xtream Codes and AirPlay."
+  keywords="iptv iphone, iptv ipad, smarters player lite ios, uhf ios iptv"
+  setupTime="6 minutes"
+  intro="Your iPhone or iPad makes it easy to watch live sports, news, or movies on the road — and cast directly to an AirPlay-compatible TV when you get home."
+  recommendedApps={['UHF', 'Smarters Player Lite', 'Chillio']}
+  steps={[
+    { title: 'Install an iOS Player from the App Store', body: 'Search the Apple App Store for UHF, Smarters Player Lite, or Chillio and install the free app.' },
+    { title: 'Select Login With Xtream Codes API', body: 'Open the app, accept the terms, and select Xtream Codes Login (recommended over raw M3U for faster VOD loading).' },
+    { title: 'Paste Your Subscription Details', body: 'Copy your Username, Password, and Server URL directly from your My IPTV Sub email to avoid typos.' },
+    { title: 'Stream or Cast via AirPlay', body: 'Tap Live TV to browse US channels, or tap the AirPlay icon in the video player to send audio and video to an Apple TV or AirPlay 2 smart TV.' },
+  ]}
+  tips={[
+    'Streaming HD IPTV on cellular 5G/LTE uses roughly 2–3 GB per hour; monitor mobile data if you are on a metered plan.',
+    'Close background downloads while streaming 4K on iPad.',
+  ]}
+/>

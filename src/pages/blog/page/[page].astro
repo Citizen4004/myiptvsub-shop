@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from '../../../components/Breadcrumbs.astro';
+import BlogPostCard from '../../../components/BlogPostCard.astro';
+import BottomCta from '../../../components/BottomCta.astro';
+import { getSortedPosts, POSTS_PER_PAGE } from '../../../lib/blog';
+
+export const prerender = true;
+
+export async function getStaticPaths() {
+  const allPosts = await getSortedPosts();
+  const totalPages = Math.max(1, Math.ceil(allPosts.length / POSTS_PER_PAGE));
+  return Array.from({ length: Math.max(0, totalPages - 1) }, (_, idx) => {
+    const pageNum = idx + 2;
+    const start = (pageNum - 1) * POSTS_PER_PAGE;
+    return {
+      params: { page: String(pageNum) },
+      props: {
+        pagePosts: allPosts.slice(start, start + POSTS_PER_PAGE),
+        pageNum,
+        totalPages,
+      },
+    };
+  });
+}
+
+const { pagePosts, pageNum, totalPages } = Astro.props;
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Blog', href: '/blog' },
+  { name: `Page ${pageNum}` },
+];
+---
+
+<BaseLayout
+  title={`IPTV Blog Guides - Page ${pageNum} | My IPTV Sub`}
+  description={`Browse page ${pageNum} of My IPTV Sub's plain-English US IPTV guides, setup tutorials, player comparisons, and troubleshooting articles.`}
+  keywords={`iptv blog page ${pageNum}, iptv guides usa, iptv tutorials`}
+  canonicalPath={`/blog/page/${pageNum}`}
+  schemas={[buildBreadcrumbSchema(crumbs)]}
+>
+  <section class="wrap pt-8 pb-12">
+    <Breadcrumbs items={crumbs} />
+    <h1 class="font-display text-3xl md:text-4xl font-extrabold text-[var(--color-ink)]">
+      IPTV Guides &amp; Advice &mdash; Page {pageNum}
+    </h1>
+    <p class="mt-2 text-sm text-[var(--color-muted)]">
+      Showing page {pageNum} of {totalPages}. <a href="/blog" class="text-[var(--color-blue)] font-semibold hover:underline">Back to Blog Home</a>
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-8">
+      {pagePosts.map((post) => (
+        <BlogPostCard post={post} />
+      ))}
+    </div>
+
+    <nav aria-label="Blog pagination" class="mt-10 flex flex-wrap items-center justify-center gap-2">
+      <a
+        href="/blog"
+        class="rounded-xl border border-[var(--color-edge)] bg-white px-4 py-2.5 text-sm font-semibold text-[var(--color-fg)] hover:border-[var(--color-blue)]"
+      >
+        1
+      </a>
+      {Array.from({ length: totalPages - 1 }, (_, i) => i + 2).map((num) => (
+        <a
+          href={`/blog/page/${num}`}
+          class:list={[
+            'rounded-xl px-4 py-2.5 text-sm font-semibold',
+            num === pageNum
+              ? 'bg-[var(--color-navy)] text-white font-bold'
+              : 'border border-[var(--color-edge)] bg-white text-[var(--color-fg)] hover:border-[var(--color-blue)]',
+          ]}
+        >
+          {num}
+        </a>
+      ))}
+    </nav>
+  </section>
+  <BottomCta />
+</BaseLayout>

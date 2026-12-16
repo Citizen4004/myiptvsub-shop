@@ -1,0 +1,24 @@
+---
+import DeviceGuideTemplate from '../../components/DeviceGuideTemplate.astro';
+export const prerender = true;
+---
+<DeviceGuideTemplate
+  slug="iptv-android"
+  title="IPTV on Android TV, Google TV & Phones | My IPTV Sub"
+  h1="How to Set Up IPTV on Android TV, Google TV, and Android Phones"
+  description="Install TiviMate, Sparkle TV, or Televizo from Google Play on NVIDIA Shield, Onn 4K Pro, Google TV, and Android phones in 8 minutes."
+  keywords="iptv android tv, google tv iptv setup, tivimate google play, onn 4k iptv"
+  setupTime="8 minutes"
+  intro="Devices running Android TV or Google TV — including NVIDIA Shield TV Pro, Walmart Onn 4K Pro, Google TV Streamer, and Sony Bravia — let you install top IPTV players straight from Google Play."
+  recommendedApps={['TiviMate IPTV Player', 'Sparkle TV', 'Televizo (Great for Phones)']}
+  steps={[
+    { title: 'Open Google Play Store', body: 'Navigate to Apps > Search on your Android TV or Google TV home screen (or launch Play Store on your Android phone).' },
+    { title: 'Install TiviMate or Televizo', body: 'Download TiviMate for TVs/boxes or Televizo for phones and tablets. Both support clean Xtream Codes logins.' },
+    { title: 'Add Playlist via Xtream Codes', body: 'Open the app, tap Add Playlist > Xtream Codes, and enter your Server URL, Username, and Password.' },
+    { title: 'Customize EPG & Buffer', body: 'Wait 30–60 seconds for channels and the EPG grid to populate, then set Buffer Size to Normal or Large in Playback settings.' },
+  ]}
+  tips={[
+    'On NVIDIA Shield or Onn 4K Pro, Gigabit Ethernet or 5 GHz Wi-Fi keeps 4K streams rock steady.',
+    'Use TiviMate Backup/Restore to clone your favorite channel groups across multiple Android TVs in your house.',
+  ]}
+/>

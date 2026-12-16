@@ -1,0 +1,284 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from '../components/Breadcrumbs.astro';
+import PricingGrid from '../components/PricingGrid.astro';
+import FaqAccordion from '../components/FaqAccordion.astro';
+import BottomCta from '../components/BottomCta.astro';
+import {
+  DEVICE_COUNTS,
+  PLAN_DURATIONS,
+  PRICING_BY_SERVICE,
+  SERVICE_TIERS,
+  SITE,
+  buildPlanWhatsAppHref,
+  type ServiceTierId,
+} from '../data/site';
+
+export const prerender = true;
+
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Pricing' }];
+
+const pricingFaqs = [
+  {
+    question: 'What is the difference between Standard and Premium plans?',
+    answer:
+      'Standard plans ($13.99–$64.99 for 1 device) deliver +17K worldwide channels and +100K movies/series in FHD & HD. Premium plans ($16.99–$79.99 for 1 device) unlock +33K worldwide channels and +120K movies/series including 4K UHD streams.',
+  },
+  {
+    question: 'What is the difference between 1 Device and 5 Devices?',
+    answer:
+      'Your device count controls how many screens can stream simultaneously under one account (stopping at 5 devices). A 1-Device plan runs on one TV or phone at a time; a 5-Device plan covers up to five screens simultaneously.',
+  },
+  {
+    question: 'How do Subscribe buttons work?',
+    answer:
+      'Every Subscribe button on our plans redirects directly to WhatsApp live chat (+1 (209) 755-9199) with your exact plan, service tier, and device count pre-filled so we can activate you within minutes.',
+  },
+];
+
+const serviceList: ServiceTierId[] = ['standard', 'premium'];
+
+const productSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: 'My IPTV Sub Standard & Premium Subscription Plans',
+  description:
+    'Prepaid 1 to 5 device Standard (+17K FHD/HD channels) and Premium (+33K 4K UHD channels) IPTV plans in USD for 1, 3, 6, or 12 months.',
+  brand: { '@type': 'Brand', name: SITE.brandName },
+  offers: serviceList.flatMap((serviceId) =>
+    DEVICE_COUNTS.flatMap((conn) =>
+      PLAN_DURATIONS.map((dur) => ({
+        '@type': 'Offer',
+        name: `${SERVICE_TIERS[serviceId].name} ${dur.label} (${conn} ${conn === 1 ? 'Device' : 'Devices'})`,
+        price: String(PRICING_BY_SERVICE[serviceId][conn][dur.id].price),
+        priceCurrency: 'USD',
+        availability: 'https://schema.org/InStock',
+        url: buildPlanWhatsAppHref(serviceId, dur.id, conn),
+      }))
+    )
+  ),
+};
+---
+
+<BaseLayout
+  title="Standard & Premium IPTV Plans (1–5 Devices USD) | My IPTV Sub"
+  description="Compare Standard (from $13.99) and Premium 4K (from $16.99) IPTV plans for 1 to 5 devices in USD. Direct WhatsApp activation, M3U/MAG support, and 7-day refund."
+  keywords="standard iptv plan, premium 4k iptv plan, multi device iptv pricing, my iptv sub pricing"
+  canonicalPath="/pricing"
+  schemas={[buildBreadcrumbSchema(crumbs), productSchema]}
+>
+  <section class="wrap pt-8 pb-4">
+    <Breadcrumbs items={crumbs} />
+    <div class="max-w-3xl">
+      <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Standard &amp; Premium Plans</span>
+      <h1 class="font-display text-4xl md:text-5xl font-extrabold text-[var(--color-ink)] mt-1">
+        Standard &amp; Premium IPTV Plans &amp; Multi-Device USD Prices
+      </h1>
+      <p class="mt-3 text-base md:text-lg text-[var(--color-muted)] leading-relaxed">
+        Pick between our <strong class="font-semibold text-[var(--color-ink)]">Standard</strong> (+17K FHD/HD channels from $13.99) and <strong class="font-semibold text-[var(--color-ink)]">Premium</strong> (+33K 4K UHD channels from $16.99) services across 1 to 5 simultaneous devices. Tap any Subscribe button to launch WhatsApp directly with your selected plan pre-filled.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="#pricing-section" class="btn-primary px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
+          Choose Your Plan &rarr;
+        </a>
+        <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="btn-coral px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
+          Try It Free for 24 Hours
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <PricingGrid heading="Interactive Plan Selector (Standard & Premium · 1 to 5 Devices)" />
+
+  <!-- Single Unified Multi-Device Pricing Table (switches Standard vs Premium in place) -->
+  <section class="wrap py-10">
+    <div class="card-surface p-6 md:p-8 bg-white" data-md-table-section>
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-3">
+        <div>
+          <h2 data-md-title class="font-display text-2xl font-extrabold text-[var(--color-ink)]">
+            Standard Service &mdash; Multi-Device Pricing (1 to 5 Devices)
+          </h2>
+          <span
+            data-md-badge
+            class="inline-block mt-2 rounded-full bg-[var(--color-blue-soft)] px-3 py-1 text-xs font-bold text-[var(--color-blue)]"
+          >
+            {SERVICE_TIERS.standard.channelsSummary} &middot; {SERVICE_TIERS.standard.qualitySummary}
+          </span>
+        </div>
+
+        <div
+          class="flex flex-wrap gap-2"
+          role="radiogroup"
+          aria-label="Multi-device rate table service tier"
+        >
+          <button
+            type="button"
+            role="radio"
+            aria-checked="true"
+            data-md-service-btn="standard"
+            class="rounded-full px-4 py-2 text-xs sm:text-sm font-bold border cursor-pointer min-h-[40px] transition-colors bg-[var(--color-blue)] text-white border-[var(--color-blue)]"
+          >
+            Standard Service
+          </button>
+          <button
+            type="button"
+            role="radio"
+            aria-checked="false"
+            data-md-service-btn="premium"
+            class="rounded-full px-4 py-2 text-xs sm:text-sm font-bold border cursor-pointer min-h-[40px] transition-colors bg-white text-[var(--color-ink)] border-[var(--color-edge)] hover:border-[var(--color-blue)]"
+          >
+            Premium 4K Service
+          </button>
+        </div>
+      </div>
+
+      <p data-md-subtitle class="text-sm text-[var(--color-muted)] mb-6">
+        One subscription, up to 5 screens watching at the same time. Click any plan price below to subscribe directly via WhatsApp with that exact Standard plan pre-filled.
+      </p>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-[var(--color-edge)] bg-[var(--color-navy)] text-white">
+              <th class="py-3.5 px-4 font-display text-white rounded-tl-xl">Duration</th>
+              {DEVICE_COUNTS.map((conn, idx) => (
+                <th class:list={['py-3.5 px-4 font-display text-center text-white whitespace-nowrap', idx === DEVICE_COUNTS.length - 1 ? 'rounded-tr-xl' : '']}>
+                  {conn} {conn === 1 ? 'Device' : 'Devices'}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--color-edge)]">
+            {PLAN_DURATIONS.map((dur) => {
+              const isBest = dur.badgeStyle === 'best';
+              return (
+                <tr class={isBest ? 'bg-[var(--color-blue-soft)]/50' : ''}>
+                  <td class="py-4 px-4 font-semibold text-[var(--color-ink)] whitespace-nowrap">
+                    <div>{dur.label}</div>
+                    {dur.badge && (
+                      <span class="inline-block mt-1 rounded bg-amber-400 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-slate-950">
+                        {dur.badge}
+                      </span>
+                    )}
+                  </td>
+                  {DEVICE_COUNTS.map((conn) => {
+                    const tier = PRICING_BY_SERVICE.standard[conn][dur.id];
+                    return (
+                      <td class="py-4 px-4 text-center">
+                        <a
+                          data-md-cell
+                          data-md-dur={dur.id}
+                          data-md-conn={conn}
+                          href={buildPlanWhatsAppHref('standard', dur.id, conn)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="group inline-flex flex-col items-center rounded-lg px-2.5 py-1.5 hover:bg-white hover:shadow-sm transition-all"
+                        >
+                          <span data-md-price class="font-display text-lg font-extrabold text-[var(--color-blue)] group-hover:underline whitespace-nowrap">
+                            {tier.priceDisplay}
+                          </span>
+                          <span class="text-[11px] font-semibold text-[var(--color-coral-ink)] mt-0.5 whitespace-nowrap">
+                            Subscribe &rarr;
+                          </span>
+                        </a>
+                      </td>
+                    );
+                  })}
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap py-8 max-w-4xl">
+    <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-4">Pricing &amp; Billing FAQ</h2>
+    <FaqAccordion items={pricingFaqs} idPrefix="pricing-faq" />
+  </section>
+
+  <BottomCta />
+</BaseLayout>
+
+<script is:inline define:vars={{ PRICING_BY_SERVICE, SERVICE_TIERS }}>
+  (function () {
+    let tableService = 'standard';
+
+    function buildWaPlanHrefTable(service, durationId, count) {
+      const serviceName = service === 'premium' ? 'Premium' : 'Standard';
+      const durationPhrase =
+        durationId === '1m'
+          ? service === 'standard'
+            ? 'one month'
+            : '1 month'
+          : durationId === '3m'
+            ? '3 months'
+            : durationId === '6m'
+              ? '6 months'
+              : '12 months';
+      const deviceLabel = count === 1 ? '1 Device' : `${count} Devices`;
+      const msg = `Hello My IPTV Sub👋\nI would like to subscribe to your ${durationPhrase} ${serviceName} plan (${deviceLabel})`;
+      return `https://wa.me/12097559199?text=${encodeURIComponent(msg)}`;
+    }
+
+    const mdBtns = document.querySelectorAll('[data-md-service-btn]');
+    const mdTitle = document.querySelector('[data-md-title]');
+    const mdBadge = document.querySelector('[data-md-badge]');
+    const mdSubtitle = document.querySelector('[data-md-subtitle]');
+    const mdCells = document.querySelectorAll('[data-md-cell]');
+
+    function renderTable() {
+      const spec = SERVICE_TIERS[tableService];
+      const matrix = PRICING_BY_SERVICE[tableService];
+      if (!spec || !matrix) return;
+
+      mdBtns.forEach((b) => {
+        const isCurrent = b.getAttribute('data-md-service-btn') === tableService;
+        b.setAttribute('aria-checked', isCurrent ? 'true' : 'false');
+        b.className = isCurrent
+          ? 'rounded-full px-4 py-2 text-xs sm:text-sm font-bold border cursor-pointer min-h-[40px] transition-colors bg-[var(--color-blue)] text-white border-[var(--color-blue)]'
+          : 'rounded-full px-4 py-2 text-xs sm:text-sm font-bold border cursor-pointer min-h-[40px] transition-colors bg-white text-[var(--color-ink)] border-[var(--color-edge)] hover:border-[var(--color-blue)]';
+      });
+
+      if (mdTitle) {
+        mdTitle.textContent = `${spec.name} Service — Multi-Device Pricing (1 to 5 Devices)`;
+      }
+      if (mdBadge) {
+        mdBadge.textContent = `${spec.channelsSummary} · ${spec.qualitySummary}`;
+      }
+      if (mdSubtitle) {
+        mdSubtitle.textContent = `One subscription, up to 5 screens watching at the same time. Click any plan price below to subscribe directly via WhatsApp with that exact ${spec.name} plan pre-filled.`;
+      }
+
+      mdCells.forEach((cell) => {
+        const dur = cell.getAttribute('data-md-dur');
+        const conn = Number(cell.getAttribute('data-md-conn'));
+        const info = matrix[conn]?.[dur];
+        if (!info) return;
+        const priceSpan = cell.querySelector('[data-md-price]');
+        if (priceSpan) priceSpan.textContent = info.priceDisplay;
+        cell.setAttribute('href', buildWaPlanHrefTable(tableService, dur, conn));
+      });
+    }
+
+    mdBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const nextSvc = btn.getAttribute('data-md-service-btn');
+        if (nextSvc && nextSvc !== tableService) {
+          tableService = nextSvc;
+          renderTable();
+          window.dispatchEvent(new CustomEvent('iptv-service-change', { detail: { service: tableService } }));
+        }
+      });
+    });
+
+    window.addEventListener('iptv-service-change', (ev) => {
+      const nextSvc = ev.detail?.service;
+      if (nextSvc && nextSvc !== tableService) {
+        tableService = nextSvc;
+        renderTable();
+      }
+    });
+  })();
+</script>

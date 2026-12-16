@@ -1,0 +1,121 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from './Breadcrumbs.astro';
+import BottomCta from './BottomCta.astro';
+import { DEVICE_GUIDES, SITE } from '../data/site';
+
+interface StepItem {
+  title: string;
+  body: string;
+}
+
+interface Props {
+  slug: string;
+  title: string;
+  h1: string;
+  description: string;
+  keywords: string;
+  setupTime: string;
+  intro: string;
+  recommendedApps: string[];
+  steps: StepItem[];
+  tips: string[];
+}
+
+const { slug, title, h1, description, keywords, setupTime, intro, recommendedApps, steps, tips } = Astro.props;
+const canonicalPath = `/setup-guide/${slug}`;
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Setup Guides', href: '/setup-guide' },
+  { name: DEVICE_GUIDES.find((d) => d.slug === slug)?.shortName || 'Device Guide' },
+];
+const otherGuides = DEVICE_GUIDES.filter((d) => d.slug !== slug);
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  keywords={keywords}
+  canonicalPath={canonicalPath}
+  schemas={[buildBreadcrumbSchema(crumbs)]}
+>
+  <article class="wrap pt-8 pb-12 max-w-4xl">
+    <Breadcrumbs items={crumbs} />
+
+    <div class="flex flex-wrap items-center gap-2 mb-2">
+      <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Device Setup Guide</span>
+      <span class="rounded-full bg-[var(--color-blue-soft)] px-3 py-0.5 text-xs font-bold text-[var(--color-blue)]">
+        Estimated time: {setupTime}
+      </span>
+    </div>
+
+    <h1 class="font-display text-4xl md:text-5xl font-extrabold text-[var(--color-ink)]">
+      {h1}
+    </h1>
+    <p class="mt-4 text-base md:text-lg text-[var(--color-muted)] leading-relaxed">
+      {intro}
+    </p>
+
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="btn-coral px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
+        Start Free 24h Trial
+      </a>
+      <a href="/pricing" class="btn-primary px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
+        View Plans &rarr;
+      </a>
+    </div>
+
+    <div class="card-surface p-6 bg-white mt-8">
+      <h2 class="font-display text-lg font-bold text-[var(--color-ink)] mb-2">Recommended Player Apps</h2>
+      <ul class="flex flex-wrap gap-2">
+        {recommendedApps.map((app) => (
+          <li class="rounded-xl bg-[var(--color-surface-2)] px-3.5 py-2 text-sm font-semibold text-[var(--color-ink)]">
+            {app}
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="mt-10 space-y-5">
+      <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)]">Step-by-Step Setup Instructions</h2>
+      {steps.map((step, idx) => (
+        <section class="card-surface p-6 bg-white">
+          <div class="flex items-center gap-3 mb-2">
+            <span class="font-display text-lg font-extrabold text-[var(--color-blue)]">
+              Step {idx + 1}
+            </span>
+            <h3 class="font-display text-xl font-bold text-[var(--color-ink)]">{step.title}</h3>
+          </div>
+          <p class="text-sm md:text-base text-[var(--color-muted)] leading-relaxed">{step.body}</p>
+        </section>
+      ))}
+    </div>
+
+    <div class="card-surface p-6 bg-white mt-10">
+      <h2 class="font-display text-xl font-bold text-[var(--color-ink)] mb-3">Quick Troubleshooting Tips</h2>
+      <ul class="space-y-2 text-sm text-[var(--color-muted)] list-disc pl-5">
+        {tips.map((tip) => (
+          <li>{tip}</li>
+        ))}
+      </ul>
+      <p class="mt-4 text-sm text-[var(--color-muted)]">
+        Stuck on setup? Live chat on WhatsApp at <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] font-semibold hover:underline">{SITE.phoneDisplay}</a> or email <a href={`mailto:${SITE.email}`} class="text-[var(--color-blue)] font-semibold hover:underline">{SITE.email}</a>.
+      </p>
+    </div>
+
+    <div class="mt-10">
+      <h2 class="font-display text-lg font-bold text-[var(--color-ink)] mb-3">Other Device Guides</h2>
+      <div class="flex flex-wrap gap-2">
+        {otherGuides.map((g) => (
+          <a
+            href={g.href}
+            class="rounded-xl border border-[var(--color-edge)] bg-white px-3.5 py-2 text-xs font-semibold text-[var(--color-fg)] hover:border-[var(--color-blue)] hover:text-[var(--color-blue)]"
+          >
+            {g.name}
+          </a>
+        ))}
+      </div>
+    </div>
+  </article>
+  <BottomCta />
+</BaseLayout>

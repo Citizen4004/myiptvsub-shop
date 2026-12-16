@@ -1,0 +1,24 @@
+---
+import DeviceGuideTemplate from '../../components/DeviceGuideTemplate.astro';
+export const prerender = true;
+---
+<DeviceGuideTemplate
+  slug="iptv-apple-tv"
+  title="IPTV for Apple TV: Apps & Setup | My IPTV Sub"
+  h1="How to Set Up IPTV on Apple TV (tvOS)"
+  description="Stream 4K IPTV on Apple TV HD and Apple TV 4K in 8 minutes using UHF, Chillio, or IPTVX from the App Store with Xtream Codes and iCloud sync."
+  keywords="iptv apple tv, uhf iptv apple tv, chillio apple tv, xtream codes tvos"
+  setupTime="8 minutes"
+  intro="Apple TV 4K pairs fast hardware HEVC decoding with clean tvOS players from the official Apple App Store — no sideloading required."
+  recommendedApps={['UHF (tvOS + iCloud Sync)', 'Chillio IPTV Player', 'IPTVX']}
+  steps={[
+    { title: 'Open the tvOS App Store', body: 'From your Apple TV home screen, launch the App Store and search for UHF, Chillio, or IPTVX.' },
+    { title: 'Install Your Preferred Player', body: 'Download the app using your Apple ID. These apps are pure media players and come empty until you add your playlist.' },
+    { title: 'Choose Xtream Codes Login', body: 'Open the app, select Add Playlist > Xtream Codes API, and enter the Server URL, Username, and Password from your My IPTV Sub confirmation email.' },
+    { title: 'Sync EPG & Enable Frame Rate Matching', body: 'Let the EPG finish syncing, and enable Match Dynamic Range and Match Frame Rate in Apple TV Settings > Video and Audio for smooth 60fps sports.' },
+  ]}
+  tips={[
+    'Sign in with your iPhone nearby so you can paste long server URLs using the Apple TV Remote keyboard on iOS.',
+    'Turn on iCloud Sync inside UHF or Chillio to share favorites between your Apple TV, iPhone, and iPad.',
+  ]}
+/>

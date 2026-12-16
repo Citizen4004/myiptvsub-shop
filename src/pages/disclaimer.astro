@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from '../components/Breadcrumbs.astro';
+import { SITE } from '../data/site';
+
+export const prerender = true;
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Disclaimer' }];
+---
+
+<BaseLayout
+  title="Service Disclaimer & Player Notice | My IPTV Sub"
+  description="Read the official service disclaimer for My IPTV Sub (myiptvsub.shop) regarding third-party player apps, stream availability, and bandwidth."
+  keywords="my iptv sub disclaimer, third party iptv apps disclaimer"
+  canonicalPath="/disclaimer"
+  schemas={[buildBreadcrumbSchema(crumbs)]}
+>
+  <article class="wrap pt-8 pb-12 max-w-3xl">
+    <Breadcrumbs items={crumbs} />
+    <h1 class="font-display text-4xl font-extrabold text-[var(--color-ink)]">Disclaimer</h1>
+    <p class="mt-2 text-sm text-[var(--color-muted)]">Last updated: December 11, 2026</p>
+
+    <div class="mt-6 space-y-5 text-[var(--color-muted)] leading-relaxed">
+      <p>
+        {SITE.brandName} ({SITE.host}) provides informational guides and subscription access compatible with standard media players. We do not own, develop, or affiliate with third-party player apps such as TiviMate, IPTV Smarters Pro, UHF, IBO Player, or VLC Media Player; all trademarks belong to their respective owners.
+      </p>
+      <p>
+        Channel lineups, on-demand titles, and live event streams are subject to broadcast schedules and network availability. Stream quality depends on user internet bandwidth and hardware decoding capability.
+      </p>
+      <p>
+        For questions about this notice, contact <a href={`mailto:${SITE.email}`} class="text-[var(--color-blue)] underline">{SITE.email}</a> or live chat on WhatsApp at <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] underline">{SITE.phoneDisplay}</a>.
+      </p>
+    </div>
+  </article>
+</BaseLayout>

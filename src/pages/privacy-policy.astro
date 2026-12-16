@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from '../components/Breadcrumbs.astro';
+import { SITE } from '../data/site';
+
+export const prerender = true;
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Privacy Policy' }];
+---
+
+<BaseLayout
+  title="Privacy Policy & Data Handling | My IPTV Sub"
+  description="Read how My IPTV Sub (myiptvsub.shop) collects and safeguards contact form submissions and order delivery emails."
+  keywords="my iptv sub privacy policy, iptv data privacy"
+  canonicalPath="/privacy-policy"
+  schemas={[buildBreadcrumbSchema(crumbs)]}
+>
+  <article class="wrap pt-8 pb-12 max-w-3xl">
+    <Breadcrumbs items={crumbs} />
+    <h1 class="font-display text-4xl font-extrabold text-[var(--color-ink)]">Privacy Policy</h1>
+    <p class="mt-2 text-sm text-[var(--color-muted)]">Last updated: December 11, 2026</p>
+
+    <div class="mt-6 space-y-5 text-[var(--color-muted)] leading-relaxed">
+      <p>
+        {SITE.brandName} ({SITE.host}) collects only the information needed to deliver your 24-hour free trial, fulfill your subscription order, and answer support inquiries.
+      </p>
+      <h2 class="font-display text-xl font-bold text-[var(--color-ink)]">Information We Collect</h2>
+      <ul class="list-disc pl-5 space-y-2">
+        <li>Name, email address, and optional US phone number submitted through our <a href="/contact" class="text-[var(--color-blue)] underline">Contact</a> or Checkout forms (24-hour free trials are requested directly via WhatsApp).</li>
+        <li>Device preference (such as Firestick, Apple TV, or Smart TV) to send accurate setup instructions.</li>
+      </ul>
+      <h2 class="font-display text-xl font-bold text-[var(--color-ink)]">How Data Is Used</h2>
+      <p>
+        We do not sell or rent customer emails or phone numbers to third-party marketers. To request deletion of your contact records, email <a href={`mailto:${SITE.email}`} class="text-[var(--color-blue)] underline">{SITE.email}</a> or live chat on WhatsApp at <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] underline">{SITE.phoneDisplay}</a>.
+      </p>
+    </div>
+  </article>
+</BaseLayout>

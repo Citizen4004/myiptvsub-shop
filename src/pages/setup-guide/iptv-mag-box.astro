@@ -1,0 +1,25 @@
+---
+import DeviceGuideTemplate from '../../components/DeviceGuideTemplate.astro';
+export const prerender = true;
+---
+<DeviceGuideTemplate
+  slug="iptv-mag-box"
+  title="IPTV on MAG Box: Portal Setup Guide | My IPTV Sub"
+  h1="How to Set Up IPTV on an Infomir MAG Box"
+  description="Configure Stalker portal settings on Infomir MAG322, MAG420, and MAG540 boxes in 5 minutes using your 00:1A:79 MAC address and portal URL."
+  keywords="mag box iptv setup, infomir mag portal, mag322 iptv, 00:1a:79 mac iptv"
+  setupTime="5 minutes"
+  intro="Infomir MAG set-top boxes (MAG322, MAG420, MAG520, MAG540) connect directly through Stalker Portal URLs paired with your hardware MAC address."
+  recommendedApps={['Built-in Stalker / Ministra Portal']}
+  steps={[
+    { title: 'Find Your 00:1A:79 MAC Address', body: 'Flip your MAG box over or open Settings > System Settings > Device Info to read the 12-character MAC address starting with 00:1A:79.' },
+    { title: 'Share Your MAC With Support', body: 'Send your MAC address when ordering or email contact@truwavetv.com so your subscription is bound to that portal slot.' },
+    { title: 'Open Portal Settings', body: 'Go to Settings > System Settings > Servers > Portals on your MAG box.' },
+    { title: 'Enter Portal Name & URL', body: 'Set Portal 1 Name to My IPTV Sub and enter the exact Portal URL provided in your activation email, then click OK to save.' },
+    { title: 'Restart Portal', body: 'Back out to System Settings and select Restart Portal. Your live TV categories and VOD catalog will load immediately.' },
+  ]}
+  tips={[
+    'Always disable Portal 2 unless you intentionally run a second backup provider.',
+    'If you get "Your STB is blocked", double-check that your MAC address matches the one registered on your account.',
+  ]}
+/>

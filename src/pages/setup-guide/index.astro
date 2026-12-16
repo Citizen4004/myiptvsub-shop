@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from '../../components/Breadcrumbs.astro';
+import BottomCta from '../../components/BottomCta.astro';
+import { DEVICE_GUIDES, SITE } from '../../data/site';
+
+export const prerender = true;
+
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Setup Guides' }];
+---
+
+<BaseLayout
+  title="IPTV Setup Guides for TV & Mobile Apps | My IPTV Sub"
+  description="Step-by-step IPTV setup guides for Amazon Firestick, Samsung and LG Smart TVs, Apple TV, Android TV, iPhone, Windows, Mac, and Infomir MAG boxes."
+  keywords="iptv setup guide, firestick iptv setup, smart tv iptv setup, apple tv iptv"
+  canonicalPath="/setup-guide"
+  schemas={[buildBreadcrumbSchema(crumbs)]}
+>
+  <section class="wrap pt-8 pb-12">
+    <Breadcrumbs items={crumbs} />
+    <div class="max-w-3xl">
+      <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Step-by-Step Walkthroughs</span>
+      <h1 class="font-display text-4xl md:text-5xl font-extrabold text-[var(--color-ink)] mt-1">
+        IPTV Setup Guides for Every Device
+      </h1>
+      <p class="mt-3 text-base md:text-lg text-[var(--color-muted)] leading-relaxed">
+        Most devices take between 5 and 10 minutes from install to live playback. Pick your screen below for exact app recommendations, login steps, and troubleshooting tips.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="btn-coral px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
+          Get Free 24h Test Login
+        </a>
+        <a href="/pricing" class="btn-primary px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
+          Choose a Plan &rarr;
+        </a>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
+      {DEVICE_GUIDES.map((g) => (
+        <a href={g.href} class="card-surface p-6 bg-white hover:border-[var(--color-blue)] transition-colors block">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <h2 class="font-display text-xl font-bold text-[var(--color-ink)]">{g.name}</h2>
+            <span class="rounded-full bg-[var(--color-blue-soft)] px-3 py-1 text-xs font-bold text-[var(--color-blue)]">
+              {g.time}
+            </span>
+          </div>
+          <p class="text-sm text-[var(--color-muted)] leading-relaxed mb-4">{g.summary}</p>
+          <span class="text-sm font-semibold text-[var(--color-blue)]">Read walkthrough &rarr;</span>
+        </a>
+      ))}
+    </div>
+
+    <div class="card-surface p-6 md:p-8 bg-white mt-10">
+      <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-3">What you need before starting on any device</h2>
+      <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-[var(--color-muted)]">
+        <li class="rounded-xl bg-[var(--color-surface-2)] p-4">
+          <strong class="block text-[var(--color-ink)] mb-1">1. Activation email</strong>
+          Your Xtream Codes username, password, and server URL (or M3U / MAC portal).
+        </li>
+        <li class="rounded-xl bg-[var(--color-surface-2)] p-4">
+          <strong class="block text-[var(--color-ink)] mb-1">2. Steady broadband</strong>
+          10 Mbps for Full HD or 25 Mbps for 4K UHD over Ethernet or 5 GHz Wi-Fi.
+        </li>
+        <li class="rounded-xl bg-[var(--color-surface-2)] p-4">
+          <strong class="block text-[var(--color-ink)] mb-1">3. A compatible player app</strong>
+          TiviMate, IPTV Smarters Pro, UHF, IBO Player, or VLC depending on your OS.
+        </li>
+      </ul>
+    </div>
+  </section>
+  <BottomCta />
+</BaseLayout>

@@ -1,0 +1,50 @@
+---
+import { SITE } from '../data/site';
+
+interface Props {
+  title?: string;
+  subtitle?: string;
+}
+
+const {
+  title = 'Ready to cut the cable bill across every TV?',
+  subtitle = 'Start with a free 24-hour trial on your own Firestick, Smart TV, or Apple TV, or lock in a 1 to 5 device plan in USD with our 7-day refund guarantee.',
+} = Astro.props;
+---
+
+<section class="wrap py-10">
+  <div class="rounded-[24px] bg-[var(--color-navy)] px-6 py-12 md:px-12 md:py-14 text-center text-white shadow-xl">
+    <h2 class="font-display text-2xl md:text-4xl font-extrabold text-white max-w-2xl mx-auto">
+      {title}
+    </h2>
+    <p class="mt-3 text-[var(--color-on-navy-muted)] max-w-xl mx-auto text-sm md:text-base">
+      {subtitle}
+    </p>
+
+    <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+      <a
+        href="/pricing"
+        class="rounded-xl bg-white px-6 py-3.5 text-sm font-bold text-[var(--color-ink)] hover:bg-[var(--color-blue-soft)] transition-colors min-h-[46px] inline-flex items-center"
+      >
+        Subscribe Now &rarr;
+      </a>
+      <a
+        href={SITE.freeTrialHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-coral px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center"
+      >
+        Start Free 24h Trial
+      </a>
+    </div>
+
+    <div class="mt-7 flex flex-wrap items-center justify-center gap-6 text-xs text-[var(--color-on-navy-muted)]">
+      <span>Instant delivery</span>
+      <span>7-day refund</span>
+      <span>Secure checkout</span>
+      <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-white hover:underline font-medium">
+        24/7 WhatsApp live chat: {SITE.phoneDisplay}
+      </a>
+    </div>
+  </div>
+</section>

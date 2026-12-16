@@ -1,0 +1,46 @@
+---
+import { SITE } from '../data/site';
+
+export interface BreadcrumbItem {
+  name: string;
+  href?: string;
+}
+
+interface Props {
+  items: BreadcrumbItem[];
+}
+
+const { items } = Astro.props;
+
+export function buildBreadcrumbSchema(items: BreadcrumbItem[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((item, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name: item.name,
+      ...(item.href ? { item: `${SITE.domain}${item.href}` } : {}),
+    })),
+  };
+}
+---
+
+<nav aria-label="Breadcrumb" class="mb-4 text-sm text-[var(--color-muted)]">
+  <ol class="flex flex-wrap items-center gap-1.5">
+    {items.map((item, idx) => (
+      <li class="inline-flex items-center gap-1.5">
+        {idx > 0 && <span aria-hidden="true" class="text-[var(--color-muted)]">&rsaquo;</span>}
+        {item.href && idx < items.length - 1 ? (
+          <a href={item.href} class="hover:text-[var(--color-blue)] hover:underline">
+            {item.name}
+          </a>
+        ) : (
+          <span class="font-semibold text-[var(--color-ink)]" aria-current="page">
+            {item.name}
+          </span>
+        )}
+      </li>
+    ))}
+  </ol>
+</nav>

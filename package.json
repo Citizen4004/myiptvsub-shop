@@ -1,0 +1,29 @@
+{
+  "name": "myiptvsub-shop",
+  "version": "1.0.0",
+  "description": "My IPTV Sub (myiptvsub.shop) - US 4K IPTV Subscription & Guides",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "start": "node ./dist/server/entry.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@astrojs/node": "^11.2.0",
+    "@fontsource/bricolage-grotesque": "^5.3.1",
+    "@fontsource/dm-sans": "^5.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.0",
+    "nodemailer": "^10.6.6",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/nodemailer": "^8.0.2"
+  }
+}

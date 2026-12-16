@@ -1,0 +1,428 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PricingGrid from '../components/PricingGrid.astro';
+import FaqAccordion from '../components/FaqAccordion.astro';
+import BottomCta from '../components/BottomCta.astro';
+import { getCollection } from 'astro:content';
+import { DEVICE_GUIDES, PREMIUM_PRICING_MATRIX, SITE, STANDARD_PRICING_MATRIX } from '../data/site';
+
+export const prerender = true;
+
+const allPosts = (await getCollection('blog'))
+  .sort((a, b) => b.data.dateModified.localeCompare(a.data.dateModified))
+  .slice(0, 4);
+
+const homeFaqs = [
+  {
+    question: 'What is included in a My IPTV Sub subscription?',
+    answer:
+      'Every plan includes 34,000+ live channels across US local networks, sports, news, kids, and international lineups, plus 220,000+ on-demand movies and series, a built-in EPG TV guide, and 24/7 WhatsApp live chat and email support.',
+  },
+  {
+    question: 'How much does an IPTV subscription cost in USD?',
+    answer:
+      'Standard 1-device plans cost $13.99 (1 month), $28.99 (3 months), $44.99 (6 months), or $64.99 (12 months). Premium 4K 1-device plans cost $16.99 (1 month), $34.99 (3 months), $54.99 (6 months), or $79.99 (12 months). Multi-device plans support up to 5 devices simultaneously.',
+  },
+  {
+    question: 'Can I test the service with a free trial before paying?',
+    answer:
+      'Yes. We offer a free 24-hour, single-screen trial with full channel and VOD access. No credit card is required to request test credentials.',
+  },
+  {
+    question: 'Which devices and IPTV player apps work with My IPTV Sub?',
+    answer:
+      'You can stream on Amazon Firestick, Fire TV, Samsung Tizen, LG webOS, Apple TV, Google TV, Android TV, NVIDIA Shield, iPhone, iPad, Windows, Mac, and MAG boxes using standard apps like TiviMate, IPTV Smarters Pro, UHF, Chillio, IBO Player, or VLC.',
+  },
+  {
+    question: 'What internet speed do I need for 4K IPTV without buffering?',
+    answer:
+      'We recommend at least 25 Mbps of steady download speed per 4K stream, 10 Mbps per Full HD (1080p) stream, and 5 Mbps for standard HD. Connecting your TV box via Ethernet or 5 GHz Wi-Fi keeps live sports stable.',
+  },
+  {
+    question: 'Do subscriptions auto-renew automatically?',
+    answer:
+      'No. All plans are prepaid for the exact term you choose (1, 3, 6, or 12 months) with zero automatic billing or hidden cancellation hurdles.',
+  },
+  {
+    question: 'How does the 7-day refund window work?',
+    answer:
+      'If stream quality or device compatibility does not meet your expectations within 7 days of activation, email contact@truwavetv.com or live chat on WhatsApp at +1 (209) 755-9199 for a full refund review.',
+  },
+  {
+    question: 'Can I use one plan on multiple TVs at the same time?',
+    answer:
+      'You can install your credentials on as many devices as you own, and the simultaneous screen limit depends on your tier (1 to 5 active connections at once).',
+  },
+  {
+    question: 'Are US local broadcast channels and live sports included?',
+    answer:
+      'Yes. Lineups include major US East and West network feeds (ABC, CBS, NBC, FOX, CW, PBS) alongside national and regional sports networks in 60fps where broadcast.',
+  },
+  {
+    question: 'How quickly are login details delivered after ordering?',
+    answer:
+      'Xtream Codes and M3U credentials are typically delivered within minutes to your email so you can sign in and start watching right away.',
+  },
+];
+
+const productSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: 'My IPTV Sub USA 4K Subscription',
+  description:
+    'Prepaid 4K IPTV streaming subscription for US households with 34,000+ live channels, 220,000+ VOD titles, EPG guide, and 1 to 5 device options.',
+  brand: {
+    '@type': 'Brand',
+    name: SITE.brandName,
+  },
+  offers: {
+    '@type': 'AggregateOffer',
+    priceCurrency: 'USD',
+    lowPrice: String(STANDARD_PRICING_MATRIX[1]['1m'].price),
+    highPrice: String(PREMIUM_PRICING_MATRIX[5]['12m'].price),
+    offerCount: '40',
+    availability: 'https://schema.org/InStock',
+  },
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: homeFaqs.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer,
+    },
+  })),
+};
+---
+
+<BaseLayout
+  title="IPTV USA Subscription: 4K Live TV & VOD | My IPTV Sub"
+  description="Stream 33,000+ live channels and 120,000+ movies & series across 1 to 5 devices with Standard (from $13.99/mo) and Premium 4K (from $16.99/mo) plans."
+  keywords="iptv usa subscription, 4k iptv usa, iptv service usa, iptv subscription plans"
+  canonicalPath="/"
+  schemas={[productSchema, faqSchema]}
+>
+  <!-- Hero Section -->
+  <section class="wrap pt-8 pb-12 md:pt-12 md:pb-16">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+      <div class="lg:col-span-6 space-y-5">
+        <p class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">
+          <span class="h-2.5 w-2.5 rounded-full bg-[var(--color-coral)]"></span>
+          Live TV, Movies &amp; Series for the USA
+        </p>
+
+        <h1 class="font-display text-4xl sm:text-5xl font-extrabold leading-[1.08] text-[var(--color-ink)]">
+          Stable 4K Streaming for Every Screen in Your Home &ndash;{' '}
+          <span class="text-[var(--color-blue)]">My IPTV Sub</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-[var(--color-muted)] leading-relaxed">
+          Replace inflated cable bills and rented boxes with one plain-English IPTV USA subscription. Pick Standard (+17K FHD/HD channels from $13.99/mo) or Premium (+33K 4K channels from $16.99/mo) across 1 to 5 devices &mdash; or test it free for 24 hours first.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a
+            href={SITE.freeTrialHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-coral px-6 py-3.5 text-sm sm:text-base font-bold min-h-[48px] inline-flex items-center justify-center shadow-sm"
+          >
+            Start Free 24h Trial
+          </a>
+          <a
+            href="/pricing"
+            class="btn-primary px-6 py-3.5 text-sm sm:text-base font-bold min-h-[48px] inline-flex items-center justify-center shadow-sm"
+          >
+            View Plans &amp; Prices &rarr;
+          </a>
+          <a
+            href="#how-it-works"
+            class="px-3 py-2 text-sm font-semibold text-[var(--color-ink)] hover:text-[var(--color-blue)] underline underline-offset-4"
+          >
+            How It Works
+          </a>
+        </div>
+
+        <ul class="flex flex-wrap gap-x-5 gap-y-2 pt-2 text-xs sm:text-sm font-medium text-[var(--color-muted)]">
+          <li>&#9889; Instant setup credentials</li>
+          <li>&#128172; WhatsApp Live Chat: <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-ink)] font-semibold hover:underline">{SITE.phoneDisplay}</a></li>
+          <li>&#128274; Non-recurring USD checkout</li>
+          <li>&#127873; 24h free trial (no card)</li>
+          <li>&#8635; 7-day refund window</li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="card-surface overflow-hidden p-2 bg-white shadow-xl">
+          <picture>
+            <source
+              srcset="/images/hero-living-room-sm.avif 640w, /images/hero-living-room.avif 1280w"
+              sizes="(max-width: 1023px) 92vw, 580px"
+              type="image/avif"
+            />
+            <source
+              srcset="/images/hero-living-room-sm.webp 640w, /images/hero-living-room.webp 1280w"
+              sizes="(max-width: 1023px) 92vw, 580px"
+              type="image/webp"
+            />
+            <img
+              src="/images/hero-living-room.jpg"
+              srcset="/images/hero-living-room-sm.jpg 640w, /images/hero-living-room.jpg 1280w"
+              sizes="(max-width: 1023px) 92vw, 580px"
+              alt="American family watching 4K IPTV USA subscription live TV, movies, and sports on a living room smart TV"
+              width="1280"
+              height="720"
+              fetchpriority="high"
+              class="w-full h-auto rounded-[14px] object-cover aspect-video"
+            />
+          </picture>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About + At a Glance -->
+  <section class="wrap py-10 md:py-14">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 space-y-4">
+        <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">About the Service</span>
+        <h2 class="font-display text-3xl md:text-4xl font-extrabold text-[var(--color-ink)]">
+          What is My IPTV Sub?
+        </h2>
+        <p class="text-[var(--color-muted)] leading-relaxed">
+          My IPTV Sub delivers live television, East and West Coast US broadcast feeds, live sports, and on-demand entertainment straight over your home broadband instead of coax cables or satellite dishes. You use the TVs and streaming sticks you already own &mdash; no hardware lease fees and no two-year lock-ins.
+        </p>
+        <p class="text-[var(--color-muted)] leading-relaxed">
+          Every subscription runs on prepaid USD billing: pick 1 to 5 simultaneous screens for 1, 3, 6, or 12 months, sign in with standard Xtream Codes or M3U credentials, and reach real US-hours technicians whenever you need help tuning a player app.
+        </p>
+        <div class="pt-2 flex flex-wrap gap-4 text-sm font-semibold">
+          <a href="/4k-iptv" class="text-[var(--color-blue)] hover:underline">Check 4K streaming requirements &rarr;</a>
+          <a href="/channels" class="text-[var(--color-blue)] hover:underline">Browse US channel categories &rarr;</a>
+        </div>
+      </div>
+
+      <aside class="lg:col-span-5 card-surface p-6 bg-white">
+        <h3 class="font-display text-lg font-bold text-[var(--color-ink)] mb-4">At a Glance</h3>
+        <dl class="divide-y divide-[var(--color-edge)] text-sm">
+          <div class="py-2.5 flex justify-between gap-4">
+            <dt class="text-[var(--color-muted)]">Price (1 device)</dt>
+            <dd class="font-semibold text-[var(--color-ink)]">Standard $13.99/mo &middot; Premium $16.99/mo</dd>
+          </div>
+          <div class="py-2.5 flex justify-between gap-4">
+            <dt class="text-[var(--color-muted)]">Stream quality</dt>
+            <dd class="font-semibold text-[var(--color-ink)]">4K UHD, Full HD, HD</dd>
+          </div>
+          <div class="py-2.5 flex justify-between gap-4">
+            <dt class="text-[var(--color-muted)]">Simultaneous screens</dt>
+            <dd class="font-semibold text-[var(--color-ink)]">1 to 5 devices</dd>
+          </div>
+          <div class="py-2.5 flex justify-between gap-4">
+            <dt class="text-[var(--color-muted)]">Activation speed</dt>
+            <dd class="font-semibold text-[var(--color-ink)]">Minutes via WhatsApp</dd>
+          </div>
+          <div class="py-2.5 flex justify-between gap-4">
+            <dt class="text-[var(--color-muted)]">Refund window</dt>
+            <dd class="font-semibold text-[var(--color-ink)]">7 days from purchase</dd>
+          </div>
+          <div class="py-2.5 flex justify-between gap-4">
+            <dt class="text-[var(--color-muted)]">WhatsApp live chat</dt>
+            <dd class="font-semibold text-[var(--color-blue)]">
+              <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="hover:underline">
+                {SITE.phoneDisplay}
+              </a>
+            </dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Interactive Pricing Matrix -->
+  <PricingGrid />
+
+  <!-- Features Grid -->
+  <section class="wrap py-12">
+    <div class="max-w-2xl mb-8">
+      <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Built for Daily Viewing</span>
+      <h2 class="font-display text-3xl font-extrabold text-[var(--color-ink)] mt-1">
+        Everything built into one subscription
+      </h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      {[
+        { title: '4K, Full HD and HD', desc: 'Adaptive and crisp feeds tuned for 4K TVs (25 Mbps recommended) plus reliable 1080p60 sports channels.' },
+        { title: 'Anti-freeze CDN routing', desc: 'Redundant US and North American edge routes keep Sunday football, UFC PPVs, and prime-time streams steady.' },
+        { title: 'Complete EPG TV guide', desc: 'Familiar cable-style program grid showing upcoming shows, sports start times, and channel categories.' },
+        { title: 'Catch-up & VOD library', desc: 'Revisit missed broadcasts on supported channels and browse 220,000+ movies and series on demand.' },
+        { title: 'Up to 5 simultaneous screens', desc: 'Pick 1 to 5 active connections on a single account so the living room, bedroom, and tablet run together.' },
+        { title: 'Real human support 24/7', desc: `Live chat on WhatsApp (${SITE.phoneDisplay}) or email ${SITE.email} for setup troubleshooting on your exact TV or Firestick.`, hasWa: true },
+      ].map((feat) => {
+        const parts = 'hasWa' in feat && feat.hasWa ? feat.desc.split(SITE.phoneDisplay) : null;
+        return (
+          <div class="card-surface p-6 bg-white">
+            <h3 class="font-display text-lg font-bold text-[var(--color-ink)] mb-2">{feat.title}</h3>
+            <p class="text-sm text-[var(--color-muted)] leading-relaxed">
+              {parts ? (
+                <>
+                  {parts[0]}
+                  <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] font-semibold hover:underline">
+                    {SITE.phoneDisplay}
+                  </a>
+                  {parts[1]}
+                </>
+              ) : (
+                feat.desc
+              )}
+            </p>
+          </div>
+        );
+      })}
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="wrap py-12">
+    <div class="max-w-2xl mb-8">
+      <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Three Quick Steps</span>
+      <h2 class="font-display text-3xl font-extrabold text-[var(--color-ink)] mt-1">
+        How to start watching in under 10 minutes
+      </h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      {[
+        { num: '01', title: 'Test free or pick a plan', body: 'Request a no-card 24-hour trial or choose a 1 to 5 device plan for 1, 3, 6, or 12 months in USD.' },
+        { num: '02', title: 'Install a trusted player app', body: 'Open TiviMate, IPTV Smarters Pro, UHF, IBO Player, or VLC on your Firestick, Smart TV, Apple TV, or phone.' },
+        { num: '03', title: 'Sign in and load the guide', body: 'Paste your Xtream Codes or M3U credentials from your email, sync the EPG, and start watching.' },
+      ].map((step) => (
+        <div class="card-surface p-6 bg-white">
+          <span class="font-display text-3xl font-extrabold text-[var(--color-blue)]">{step.num}</span>
+          <h3 class="font-display text-xl font-bold text-[var(--color-ink)] mt-2 mb-2">{step.title}</h3>
+          <p class="text-sm text-[var(--color-muted)] leading-relaxed">{step.body}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Supported Devices -->
+  <section class="wrap py-12">
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Device Walkthroughs</span>
+        <h2 class="font-display text-3xl font-extrabold text-[var(--color-ink)] mt-1">
+          Works on the screens you already own
+        </h2>
+      </div>
+      <a href="/setup-guide" class="text-sm font-semibold text-[var(--color-blue)] hover:underline">
+        View all setup guides &rarr;
+      </a>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      {DEVICE_GUIDES.map((g) => (
+        <a href={g.href} class="card-surface p-5 bg-white hover:border-[var(--color-blue)] transition-colors block">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <h3 class="font-display text-base font-bold text-[var(--color-ink)]">{g.name}</h3>
+            <span class="rounded-full bg-[var(--color-blue-soft)] px-2.5 py-0.5 text-[11px] font-bold text-[var(--color-blue)]">
+              {g.time}
+            </span>
+          </div>
+          <p class="text-xs text-[var(--color-muted)] leading-relaxed">{g.summary}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- IPTV vs Cable Summary -->
+  <section class="wrap py-12">
+    <div class="card-surface p-6 md:p-8 bg-white">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Cost &amp; Flexibility</span>
+          <h2 class="font-display text-2xl md:text-3xl font-extrabold text-[var(--color-ink)] mt-1">
+            My IPTV Sub vs. Typical US Cable TV
+          </h2>
+        </div>
+        <a href="/compare/iptv-vs-cable" class="btn-primary px-5 py-2.5 text-sm">
+          Full 12-Month Breakdown &rarr;
+        </a>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-[var(--color-edge)] text-[var(--color-ink)]">
+              <th class="py-3 pr-4 font-display">Feature</th>
+              <th class="py-3 px-4 font-display text-[var(--color-blue)]">My IPTV Sub</th>
+              <th class="py-3 pl-4 font-display text-[var(--color-muted)]">Typical US Cable TV</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--color-edge)] text-[var(--color-muted)]">
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">Annual cost (2 TVs)</td>
+              <td class="py-3 px-4 font-semibold text-[var(--color-ink)]">$95/yr Standard &middot; $129.99/yr Premium</td>
+              <td class="py-3 pl-4">$1,400&ndash;$1,900+/year with box &amp; RSN fees</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">Contract &amp; auto-renewal</td>
+              <td class="py-3 px-4">None &mdash; prepaid term only</td>
+              <td class="py-3 pl-4">12&ndash;24 month promos, steep year-2 jump</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">Hardware boxes required</td>
+              <td class="py-3 px-4">0 (uses Firestick, Smart TV, Apple TV)</td>
+              <td class="py-3 pl-4">$10&ndash;$15/mo per set-top box</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">Free trial</td>
+              <td class="py-3 px-4">24 hours free, no card</td>
+              <td class="py-3 pl-4">Installation fees &amp; credit check</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + Latest Blog Guides -->
+  <section class="wrap py-12">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-4 space-y-5">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Answers &amp; Guides</span>
+          <h2 class="font-display text-3xl font-extrabold text-[var(--color-ink)] mt-1">
+            Common questions before subscribing
+          </h2>
+          <p class="mt-2 text-sm text-[var(--color-muted)]">
+            Need help checking a device or channel? View our <a href="/faq" class="text-[var(--color-blue)] font-semibold hover:underline">full FAQ</a> or <a href="/contact" class="text-[var(--color-blue)] font-semibold hover:underline">contact support</a>.
+          </p>
+        </div>
+
+        <div class="card-surface p-5 bg-white">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-display text-base font-bold text-[var(--color-ink)]">From the blog</h3>
+            <a href="/blog" class="text-xs font-semibold text-[var(--color-blue)] hover:underline">All guides &rarr;</a>
+          </div>
+          <ul class="space-y-3 text-sm">
+            {allPosts.map((post) => (
+              <li>
+                <a href={`/blog/${post.id}`} class="font-semibold text-[var(--color-ink)] hover:text-[var(--color-blue)] block leading-snug">
+                  {post.data.h1}
+                </a>
+                <span class="text-xs text-[var(--color-muted)]">{post.data.category} &middot; {post.data.readTime}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      <div class="lg:col-span-8">
+        <FaqAccordion items={homeFaqs} idPrefix="home-faq" />
+      </div>
+    </div>
+  </section>
+
+  <BottomCta />
+</BaseLayout>

@@ -1,0 +1,242 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from '../../components/Breadcrumbs.astro';
+import FaqAccordion from '../../components/FaqAccordion.astro';
+import { SITE } from '../../data/site';
+import { categoryToSlug, formatReadableDate, getSortedPosts, slugifyTerm } from '../../lib/blog';
+
+export const prerender = true;
+
+export async function getStaticPaths() {
+  const posts = await getSortedPosts();
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post, allPosts: posts },
+  }));
+}
+
+const { post, allPosts } = Astro.props;
+const { Content } = await render(post);
+
+const catSlug = categoryToSlug(post.data.category);
+const canonicalPath = `/blog/${post.id}`;
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Blog', href: '/blog' },
+  { name: post.data.category, href: `/blog/category/${catSlug}` },
+  { name: post.data.h1 },
+];
+
+const relatedPosts = allPosts
+  .filter((p) => p.id !== post.id && p.data.category === post.data.category)
+  .slice(0, 4);
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.data.h1,
+  description: post.data.description,
+  datePublished: post.data.datePublished,
+  dateModified: post.data.dateModified,
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': `${SITE.domain}${canonicalPath}`,
+  },
+  image: SITE.ogImage,
+  inLanguage: SITE.lang,
+  keywords: post.data.keywords.join(', '),
+  author: {
+    '@type': 'Organization',
+    name: SITE.brandName,
+    url: SITE.domain,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE.brandName,
+    logo: {
+      '@type': 'ImageObject',
+      url: SITE.logoUrl,
+    },
+  },
+};
+
+const ctaHrefResolved = post.data.ctaHref === '/free-trial' ? SITE.freeTrialHref : post.data.ctaHref;
+const ctaIsExternal = ctaHrefResolved.startsWith('http');
+
+const schemas: Record<string, unknown>[] = [buildBreadcrumbSchema(crumbs), articleSchema];
+
+if (post.data.faqs && post.data.faqs.length > 0) {
+  schemas.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: post.data.faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: f.answer,
+      },
+    })),
+  });
+}
+---
+
+<BaseLayout
+  title={post.data.title}
+  description={post.data.description}
+  keywords={post.data.keywords.join(', ')}
+  canonicalPath={canonicalPath}
+  ogType="article"
+  datePublished={post.data.datePublished}
+  dateModified={post.data.dateModified}
+  schemas={schemas}
+>
+  <article class="wrap pt-8 pb-12">
+    <div class="max-w-4xl">
+      <Breadcrumbs items={crumbs} />
+
+      <div class="flex flex-wrap items-center gap-3 mb-3">
+        <a
+          href={`/blog/category/${catSlug}`}
+          class="rounded-full bg-[var(--color-blue-soft)] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[var(--color-blue)] hover:underline"
+        >
+          {post.data.category}
+        </a>
+        <span class="text-xs font-medium text-[var(--color-muted)]">{post.data.readTime}</span>
+        <span class="text-xs text-[var(--color-muted)]">
+          Last updated: <time datetime={post.data.dateModified} class="font-semibold text-[var(--color-ink)]">{formatReadableDate(post.data.dateModified)}</time>
+        </span>
+      </div>
+
+      <h1 class="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-[var(--color-ink)] leading-tight">
+        {post.data.h1}
+      </h1>
+
+      <figure class="mt-6 card-surface overflow-hidden p-1.5 bg-white">
+        <picture>
+          <source
+            srcset="/images/hero-living-room-sm.avif 640w, /images/hero-living-room.avif 1280w"
+            sizes="(max-width: 1023px) 92vw, 860px"
+            type="image/avif"
+          />
+          <source
+            srcset="/images/hero-living-room-sm.webp 640w, /images/hero-living-room.webp 1280w"
+            sizes="(max-width: 1023px) 92vw, 860px"
+            type="image/webp"
+          />
+          <img
+            src="/images/hero-living-room.jpg"
+            srcset="/images/hero-living-room-sm.jpg 640w, /images/hero-living-room.jpg 1280w"
+            sizes="(max-width: 1023px) 92vw, 860px"
+            alt={post.data.imageAlt}
+            width="1280"
+            height="720"
+            loading="eager"
+            class="w-full h-auto max-h-72 object-cover rounded-[14px]"
+          />
+        </picture>
+      </figure>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 mt-8 items-start">
+      <!-- Main Article Prose -->
+      <div class="lg:col-span-8 min-w-0">
+        <div class="prose-article card-surface p-6 sm:p-8 bg-white">
+          <Content />
+        </div>
+
+        {post.data.faqs && post.data.faqs.length > 0 && (
+          <section class="mt-10">
+            <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-4">
+              Quick Answers
+            </h2>
+            <FaqAccordion items={post.data.faqs} idPrefix="post-faq" />
+          </section>
+        )}
+
+        <!-- Core-Page CRO CTA Banner (Section 7B #8) -->
+        <aside class="mt-10 rounded-[20px] bg-[var(--color-navy)] p-6 sm:p-8 text-white">
+          <p class="text-xs font-bold uppercase tracking-widest text-[var(--color-sky)]">
+            {SITE.brandName} &middot; United States
+          </p>
+          <h2 class="font-display text-2xl font-extrabold text-white mt-1">
+            Ready to test these settings on a live US lineup?
+          </h2>
+          <p class="mt-2 text-sm text-[var(--color-on-navy-muted)] leading-relaxed">
+            {post.data.ctaNote}
+          </p>
+          <div class="mt-5 flex flex-wrap gap-3">
+            <a
+              href={ctaHrefResolved}
+              target={ctaIsExternal ? '_blank' : undefined}
+              rel={ctaIsExternal ? 'noopener noreferrer' : undefined}
+              class="btn-coral px-5 py-3 text-sm font-bold min-h-[44px] inline-flex items-center"
+            >
+              {post.data.ctaLabel} &rarr;
+            </a>
+            <a href="/pricing" class="rounded-xl bg-white px-5 py-3 text-sm font-bold text-[var(--color-ink)] min-h-[44px] inline-flex items-center">
+              View USD Plans
+            </a>
+          </div>
+        </aside>
+
+        <!-- Tags -->
+        <div class="mt-6 flex flex-wrap items-center gap-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-muted)]">Tags:</span>
+          {post.data.tags.map((t) => (
+            <a
+              href={`/blog/tag/${slugifyTerm(t)}`}
+              class="rounded-full border border-[var(--color-edge)] bg-white px-3 py-1 text-xs font-medium text-[var(--color-fg)] hover:border-[var(--color-blue)] hover:text-[var(--color-blue)]"
+            >
+              #{t}
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <!-- Sidebar: Cluster Hub + Related Guides + Direct Help -->
+      <aside class="lg:col-span-4 space-y-6">
+        <div class="card-surface p-6 bg-white">
+          <h2 class="font-display text-lg font-bold text-[var(--color-ink)] mb-3">
+            More in {post.data.category}
+          </h2>
+          {relatedPosts.length > 0 ? (
+            <ul class="space-y-3 text-sm">
+              {relatedPosts.map((rel) => (
+                <li>
+                  <a href={`/blog/${rel.id}`} class="font-semibold text-[var(--color-ink)] hover:text-[var(--color-blue)] block leading-snug">
+                    {rel.data.h1}
+                  </a>
+                  <span class="text-xs text-[var(--color-muted)]">{rel.data.readTime}</span>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="text-sm text-[var(--color-muted)]">
+              Explore more articles in our <a href={`/blog/category/${catSlug}`} class="text-[var(--color-blue)] font-semibold hover:underline">{post.data.category} hub</a>.
+            </p>
+          )}
+          <div class="mt-4 pt-4 border-t border-[var(--color-edge)]">
+            <a href={`/blog/category/${catSlug}`} class="text-xs font-bold text-[var(--color-blue)] hover:underline">
+              Browse all {post.data.category} guides &rarr;
+            </a>
+          </div>
+        </div>
+
+        <div class="card-surface p-6 bg-white space-y-3">
+          <h2 class="font-display text-lg font-bold text-[var(--color-ink)]">Need Setup Help?</h2>
+          <p class="text-sm text-[var(--color-muted)]">
+            Reach our US-hours support team directly if you want help testing a Firestick, Smart TV, or Apple TV.
+          </p>
+          <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="block text-sm font-bold text-[var(--color-blue)] hover:underline">
+            WhatsApp Live Chat: {SITE.phoneDisplay}
+          </a>
+          <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="btn-coral w-full py-2.5 text-center text-sm font-bold block">
+            Start Free 24h Trial
+          </a>
+        </div>
+      </aside>
+    </div>
+  </article>
+</BaseLayout>

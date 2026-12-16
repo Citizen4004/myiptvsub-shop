@@ -1,0 +1,116 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs, { buildBreadcrumbSchema } from '../components/Breadcrumbs.astro';
+import FaqAccordion from '../components/FaqAccordion.astro';
+import { DEVICE_GUIDES, SITE } from '../data/site';
+
+export const prerender = true;
+
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Free Trial' }];
+
+const trialFaqs = [
+  {
+    question: 'Do I need to enter a credit card for the 24-hour free trial?',
+    answer: 'No. We never ask for payment details to issue a 24-hour trial. You only pay if you decide to order a full plan afterward.',
+  },
+  {
+    question: 'What channels and VOD content are included during the trial?',
+    answer: 'The 24-hour trial unlocks the full live US & global lineup, 4K streams, EPG TV guide, and on-demand library on 1 active screen so you can verify quality on your own Wi-Fi.',
+  },
+  {
+    question: 'How will I receive my free trial login credentials?',
+    answer: `Message us directly on WhatsApp at ${SITE.phoneDisplay} using the button on this page and our team will reply with your 24-hour trial credentials.`,
+  },
+];
+---
+
+<BaseLayout
+  title="IPTV USA Free Trial: 24 Hours, No Card | My IPTV Sub"
+  description="Start a free 24-hour IPTV USA trial on WhatsApp with no credit card needed. Test 4K live channels, sports, and EPG on your own TV or Firestick."
+  keywords="iptv usa free trial, 24 hour iptv trial, whatsapp iptv trial, no credit card iptv trial"
+  canonicalPath="/free-trial"
+  schemas={[buildBreadcrumbSchema(crumbs)]}
+>
+  <section class="wrap pt-8 pb-12">
+    <Breadcrumbs items={crumbs} />
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-6 space-y-5">
+        <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">
+          <span class="h-2 w-2 rounded-full bg-[var(--color-coral)]"></span>
+          24-Hour No-Obligation Test
+        </span>
+        <h1 class="font-display text-4xl md:text-5xl font-extrabold text-[var(--color-ink)]">
+          Try My IPTV Sub Free for 24 Hours
+        </h1>
+        <p class="text-base md:text-lg text-[var(--color-muted)] leading-relaxed">
+          Check stream speed, channel zapping, local US stations, and EPG accuracy on your own TV before spending a dollar. One active screen for 24 hours, sent directly on WhatsApp with zero card details required.
+        </p>
+
+        <div class="card-surface p-5 bg-white space-y-3">
+          <h2 class="font-display text-lg font-bold text-[var(--color-ink)]">What to test during your 24 hours</h2>
+          <ul class="space-y-2 text-sm text-[var(--color-muted)] list-disc pl-5">
+            <li>Watch live US sports or prime-time broadcasts between 7 PM and 11 PM local time.</li>
+            <li>Compare 4K UHD and 1080p60 channels on your Smart TV, Firestick, or Apple TV.</li>
+            <li>Scroll through the EPG TV guide and test catch-up / VOD playback speed.</li>
+          </ul>
+          <p class="text-xs text-[var(--color-muted)] pt-1">
+            WhatsApp Live Chat: <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] font-semibold hover:underline">{SITE.phoneDisplay}</a>
+          </p>
+        </div>
+
+        <div class="pt-2">
+          <h2 class="font-display text-lg font-bold text-[var(--color-ink)] mb-3">Quick Setup Guides</h2>
+          <div class="flex flex-wrap gap-2">
+            {DEVICE_GUIDES.map((g) => (
+              <a
+                href={g.href}
+                class="rounded-xl border border-[var(--color-edge)] bg-white px-3 py-2 text-xs font-semibold text-[var(--color-fg)] hover:border-[var(--color-blue)] hover:text-[var(--color-blue)]"
+              >
+                {g.shortName}
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <!-- Direct WhatsApp Free Trial Card -->
+      <div class="lg:col-span-6 card-surface p-6 md:p-8 bg-white space-y-5">
+        <div>
+          <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-1">
+            Start Your 24h Trial on WhatsApp
+          </h2>
+          <p class="text-sm text-[var(--color-muted)]">
+            Free trials are handled directly on WhatsApp at <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="font-semibold text-[var(--color-blue)] hover:underline">{SITE.phoneDisplay}</a> for fast activation.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-[var(--color-edge)] bg-[var(--color-canvas)] p-4 text-sm text-[var(--color-ink)]">
+          <p class="text-xs font-bold uppercase tracking-wider text-[var(--color-muted)] mb-1.5">
+            Pre-filled WhatsApp message
+          </p>
+          <p class="whitespace-pre-line font-medium">Hello My IPTV Sub,
+I would like to get a free Trial.</p>
+        </div>
+
+        <a
+          href={SITE.freeTrialHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-coral w-full py-3.5 px-6 text-base font-bold min-h-[48px] inline-flex items-center justify-center"
+        >
+          Start Free 24h Trial on WhatsApp &rarr;
+        </a>
+
+        <p class="text-xs text-[var(--color-muted)]">
+          No email form needed &mdash; tapping above opens WhatsApp directly with our prewritten trial request.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-14 max-w-4xl">
+      <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-4">Free Trial FAQ</h2>
+      <FaqAccordion items={trialFaqs} idPrefix="trial-faq" />
+    </div>
+  </section>
+</BaseLayout>

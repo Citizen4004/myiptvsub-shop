@@ -1,0 +1,41 @@
+---
+import { categoryToSlug, formatReadableDate, type BlogPost } from '../lib/blog';
+
+interface Props {
+  post: BlogPost;
+}
+
+const { post } = Astro.props;
+const catSlug = categoryToSlug(post.data.category);
+---
+
+<article class="card-surface p-6 bg-white flex flex-col justify-between hover:border-[var(--color-blue)] transition-colors">
+  <div>
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+      <a
+        href={`/blog/category/${catSlug}`}
+        class="rounded-full bg-[var(--color-blue-soft)] px-3 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[var(--color-blue)] hover:underline"
+      >
+        {post.data.category}
+      </a>
+      <span class="text-xs text-[var(--color-muted)]">{post.data.readTime}</span>
+    </div>
+
+    <h2 class="font-display text-xl font-bold text-[var(--color-ink)] leading-snug mb-2">
+      <a href={`/blog/${post.id}`} class="hover:text-[var(--color-blue)] transition-colors">
+        {post.data.h1}
+      </a>
+    </h2>
+
+    <p class="text-sm text-[var(--color-muted)] leading-relaxed line-clamp-3">
+      {post.data.description}
+    </p>
+  </div>
+
+  <div class="mt-5 pt-4 border-t border-[var(--color-edge)] flex items-center justify-between text-xs text-[var(--color-muted)]">
+    <time datetime={post.data.dateModified}>Updated {formatReadableDate(post.data.dateModified)}</time>
+    <a href={`/blog/${post.id}`} class="font-semibold text-[var(--color-blue)] hover:underline">
+      Read guide &rarr;
+    </a>
+  </div>
+</article>

@@ -1,0 +1,25 @@
+---
+import DeviceGuideTemplate from '../../components/DeviceGuideTemplate.astro';
+export const prerender = true;
+---
+<DeviceGuideTemplate
+  slug="iptv-smart-tv"
+  title="IPTV on Samsung & LG Smart TV Guide | My IPTV Sub"
+  h1="How to Set Up IPTV on Samsung and LG Smart TVs"
+  description="Activate IPTV on Samsung Tizen and LG webOS Smart TVs in 10 minutes with IBO Player or SmartOne IPTV, MAC pairing, and M3U playlist upload."
+  keywords="iptv samsung smart tv, iptv lg webos, ibo player smart tv, mac activation iptv"
+  setupTime="10 minutes"
+  intro="Samsung Smart TVs (Tizen OS) and LG Smart TVs (webOS) support IPTV apps directly from the built-in TV app store without an external box, using your TV's MAC address or Device ID."
+  recommendedApps={['IBO Player', 'SmartOne IPTV', 'DuplexPlay / Set IPTV']}
+  steps={[
+    { title: 'Open Your Smart TV App Store', body: 'On Samsung, open Apps from the Smart Hub; on LG, launch the LG Content Store from your home ribbon.' },
+    { title: 'Install IBO Player or SmartOne IPTV', body: 'Search for IBO Player or SmartOne IPTV and install it. Note that these independent Smart TV player apps typically include a 7-day app trial before a small one-time developer license fee.' },
+    { title: 'Copy Your Device ID & Key', body: 'Open the installed app on your TV screen and write down the displayed Device ID / MAC address and Device Key.' },
+    { title: 'Upload Your Playlist Portal', body: 'On your phone or laptop, open the player app activation portal, enter your Device ID and Key, and paste the M3U or Xtream Codes URL from your My IPTV Sub email.' },
+    { title: 'Restart the TV App', body: 'Close and reopen the app on your Samsung or LG TV to load the US channels, VOD library, and EPG schedule.' },
+  ]}
+  tips={[
+    'If your Smart TV runs a pre-2019 OS with slow menus, plugging in a $20–$40 Onn 4K or Firestick 4K will dramatically speed up channel switching.',
+    'Use a wired Ethernet cable into the back of the TV whenever possible for 4K playback.',
+  ]}
+/>
