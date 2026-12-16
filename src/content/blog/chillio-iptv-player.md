@@ -19,6 +19,13 @@ ctaLabel: "Follow Apple TV Setup Guide"
 ctaHref: "/setup-guide/iptv-apple-tv"
 ctaNote: "Pair Chillio with a free 24-hour My IPTV Sub trial in under 8 minutes."
 imageAlt: "chillio iptv player running on Apple TV 4K interface"
+quickSummary: "Chillio is an Apple App Store media player for Apple TV, iPhone, iPad, and macOS offering Netflix-style VOD rows, live EPG previews, Multiview tiles, and family profiles once paired with an Xtream Codes login."
+whoThisIsFor: "This guide is for Apple TV 4K, iOS, and Mac users comparing Chillio against UHF or IPTVX for organizing live TV and movies."
+faqs:
+  - question: "Does Chillio include channels or movies out of the box?"
+    answer: "No. Like all official App Store media players, Chillio comes empty and requires entering your own Xtream Codes API credentials or playlist URL."
+  - question: "How do I avoid typing long server URLs with the Apple TV remote in Chillio?"
+    answer: "Keep your unlocked iPhone nearby while adding an Xtream Codes account so iOS pops up a paste keyboard directly for your Apple TV."
 ---
 
 **Chillio** (built by Lumos Labs) is one of the cleanest modern media players for **Apple TV (tvOS), iPhone, iPad, and macOS**, pairing a Netflix-style movie and series interface with live EPG channel previews, Multiview split-screen, and cross-device profile syncing.

@@ -19,6 +19,13 @@ ctaLabel: "Read Our Privacy Policy"
 ctaHref: "/privacy-policy"
 ctaNote: "Review what contact data My IPTV Sub collects and how we protect customer information."
 imageAlt: "can iptv provider see what you are watching privacy guide"
+quickSummary: "Because IPTV servers must authenticate your account and fetch each stream ID you request, any provider sees your active channel, VOD title, origin IP, and player app—though standard players do not track other Wi-Fi traffic."
+whoThisIsFor: "This guide is for privacy-conscious US viewers who want clear technical facts on server-side IPTV logs, VPN protection scope, and safe player hygiene."
+faqs:
+  - question: "Does an IPTV provider see what I type before choosing a channel?"
+    answer: "On clean standard players like TiviMate, UHF, or VLC, playlist search happens locally on your device—the server logs only the channel or VOD ID you click to play."
+  - question: "Does a VPN hide my viewing habits from my IPTV provider?"
+    answer: "A VPN masks your real home IP address and hides IPTV traffic from your ISP, but your IPTV provider still sees which stream your account username requests."
 ---
 
 **Yes—any IPTV server operator can technically see which channel or VOD file your account requests in real time, along with your IP address and player user-agent**, because the server must authenticate your login and deliver the exact video chunks you click.

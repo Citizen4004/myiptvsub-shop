@@ -1,6 +1,6 @@
 ---
 title: "Fix IPTV Not Working on Mobile Data Plans | My IPTV Sub"
-h1: "Why IPTV Won't Work on T-Mobile, Sprint, or Cellular Data (Fixes)"
+h1: "How to Fix IPTV Not Working on T-Mobile, Sprint & Mobile Data Plans"
 description: "Fix IPTV not loading or buffering on T-Mobile, legacy Sprint, AT&T, or Verizon mobile data: disable 480p video throttling and check IPv6 DNS issues."
 primaryKeyword: "can not access iptv subscription on sprint data plan"
 keywords:
@@ -19,6 +19,13 @@ ctaLabel: "Check iPhone & Android Setup"
 ctaHref: "/setup-guide/iptv-iphone-ipad"
 ctaNote: "Get clean mobile player settings for iPhone, iPad, and Android phones."
 imageAlt: "can not access iptv subscription on sprint data plan cellular fix"
+quickSummary: "IPTV stalling or failing over T-Mobile, legacy Sprint, AT&T, or Verizon cellular data is usually caused by 1.5–2.5 Mbps carrier video throttling, IPv6-only routing clashing with IPv4 hostnames, or a single-IP lock conflict."
+whoThisIsFor: "This guide is for US mobile viewers whose IPTV plays cleanly on home Wi-Fi yet stalls or refuses to connect over cellular 4G/5G data."
+faqs:
+  - question: "Why does IPTV play on Wi-Fi but stop on T-Mobile or Sprint 5G?"
+    answer: "Many cellular plans apply default 480p video throttling (1.5–2.5 Mbps) or assign IPv6-only routes that older `:8080` hostnames fail to resolve without a dual-stack VPN or carrier HD Video setting enabled."
+  - question: "How do I test if my mobile carrier is throttling IPTV streams?"
+    answer: "Run Fast.com over cellular data and compare it against a standard Speedtest—if Fast.com caps near 2 Mbps while Speedtest reads 50+ Mbps, carrier video shaping is active."
 ---
 
 If your IPTV subscription works on home Wi-Fi yet stalls or refuses to connect on **T-Mobile, legacy Sprint, AT&T, or Verizon cellular data**, the cause is almost always **carrier 480p video throttling (1.5–2.5 Mbps caps), IPv6-only cellular routing clashing with an IPv4 server URL, or an active IP lock**.

@@ -19,6 +19,13 @@ ctaLabel: "Follow MAG Box Setup Steps"
 ctaHref: "/setup-guide/iptv-mag-box"
 ctaNote: "Get step-by-step Stalker portal instructions for MAG322, MAG420, and MAG540 hardware."
 imageAlt: "do new mag boxes work for all iptv providers hardware guide"
+quickSummary: "Linux-based MAG boxes (MAG322, MAG420, MAG540) only work with IPTV providers supporting Stalker/Ministra `00:1A:79` MAC registration, whereas Android TV MAG models (MAG555) support Google Play apps like TiviMate on any Xtream service."
+whoThisIsFor: "This guide is for existing Infomir MAG owners checking portal compatibility and buyers deciding between Linux MAG hardware and Google-certified Android TV boxes."
+faqs:
+  - question: "Do all IPTV services work with classic Linux MAG boxes?"
+    answer: "No. Providers that only distribute M3U URLs or Xtream Codes logins cannot run on Linux Stalker boxes (MAG322, MAG420, MAG540) unless they explicitly register `00:1A:79` MAC portal slots."
+  - question: "What causes 'Your STB is blocked' on a MAG box?"
+    answer: "That error usually means the 12-character MAC address bound on the provider portal differs from your Device Info label or needs activation confirmation from support."
 ---
 
 **No—Infomir MAG boxes do not automatically work with every IPTV provider**, because classic Linux-based MAG models (MAG322, MAG420, MAG520, MAG540) require a provider that explicitly supports **Stalker / Ministra portal MAC activation** (`00:1A:79`), whereas providers offering only Xtream Codes or M3U require a newer Android-powered box like the MAG555 or an Onn/Firestick.

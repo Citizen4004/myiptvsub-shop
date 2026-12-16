@@ -19,6 +19,13 @@ ctaLabel: "See 4K Consumer Speed Specs"
 ctaHref: "/4k-iptv"
 ctaNote: "Learn what broadband speeds viewers need at home to decode these 1080p60 and 4K HEVC bitrates."
 imageAlt: "h 264 iptv encoder hardware unit converting HDMI to SRT and HLS"
+quickSummary: "Hardware HDMI/SDI IPTV encoders reliably convert live feeds 24/7 into H.264 or H.265 (HEVC), with H.265 halving bitrate needs (3–4 Mbps for 1080p60) and SRT handling resilient public-internet contribution before HLS delivery."
+whoThisIsFor: "This technical guide is for broadcast engineers, venues, houses of worship, and IPTV operators configuring encoder bitrates, GOP keys, and transport protocols."
+faqs:
+  - question: "How much bandwidth does H.265 save over H.264 on a hardware IPTV encoder?"
+    answer: "H.265 (HEVC) reduces required video bitrate by 40% to 50%—delivering 1080p60 sports at 3,000–4,000 Kbps compared with 6,000–8,000 Kbps in H.264."
+  - question: "When should an IPTV encoder use SRT instead of HLS?"
+    answer: "Use SRT for reliable, low-latency (<1–2 s) contribution over unpredictable public internet to your origin server, and use HLS (RFC 8216) for scalable last-mile playback across Smart TVs and Apple TV."
 ---
 
 A dedicated **hardware IPTV encoder** converts raw HDMI or SDI video from cameras, satellite receivers, or venue switchers into compressed **H.264 (AVC) or H.265 (HEVC)** IP streams around the clock—with **H.265 cutting required bandwidth by 40% to 50%** compared to H.264 at identical picture sharpness.

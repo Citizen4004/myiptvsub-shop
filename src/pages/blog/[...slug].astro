@@ -113,6 +113,21 @@ if (post.data.faqs && post.data.faqs.length > 0) {
         {post.data.h1}
       </h1>
 
+      {(post.data.quickSummary || post.data.whoThisIsFor) && (
+        <div class="mt-4 rounded-2xl border border-[var(--color-edge)] bg-white p-4 sm:p-5 space-y-2">
+          {post.data.quickSummary && (
+            <p class="text-sm sm:text-base text-[var(--color-muted)] leading-relaxed">
+              <strong class="font-bold text-[var(--color-ink)]">Key Takeaway:</strong> {post.data.quickSummary}
+            </p>
+          )}
+          {post.data.whoThisIsFor && (
+            <p class="text-sm sm:text-base text-[var(--color-ink)] leading-relaxed">
+              <strong class="font-bold text-[var(--color-blue)]">Who this is for:</strong> {post.data.whoThisIsFor}
+            </p>
+          )}
+        </div>
+      )}
+
       <figure class="mt-6 card-surface overflow-hidden p-1.5 bg-white">
         <picture>
           <source

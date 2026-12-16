@@ -19,6 +19,8 @@ ctaLabel: "Run Our Buffering Checklist"
 ctaHref: "/blog/how-to-fix-iptv-buffering"
 ctaNote: "Fix DNS lookups, Wi-Fi interference, and evening throttling in 10 steps."
 imageAlt: "can internet provider block iptv network diagnostic on smart TV"
+quickSummary: "While US ISPs can restrict endpoints via router security DNS filters or shape evening video traffic, testing on a phone hotspot for 60 seconds immediately reveals whether your home broadband route is the cause."
+whoThisIsFor: "This guide is for US subscribers whose IPTV fails to load or buffers every night at 8 PM on Comcast, Spectrum, AT&T, or Cox broadband."
 faqs:
   - question: "Do major US ISPs like Comcast, Spectrum, or AT&T actively block IPTV?"
     answer: "Major US broadband providers rarely execute blanket court-ordered domain blocks like some European ISPs, but they can experience peering congestion or apply video traffic shaping during peak evening hours."

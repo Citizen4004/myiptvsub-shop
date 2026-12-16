@@ -19,6 +19,13 @@ ctaLabel: "Test Live Captions on 24h Trial"
 ctaHref: "https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial."
 ctaNote: "Verify closed caption support on your favorite US channels and movies free for 24 hours."
 imageAlt: "does iptv subscription have closed captioning settings on TV"
+quickSummary: "Most major US live TV channels carry embedded CEA-608/708 closed captions and many VOD films include SRT/ASS tracks, but captions must be toggled inside your player app (TiviMate, UHF, or VLC) rather than with your TV remote's hardware CC button."
+whoThisIsFor: "This guide is for viewers who rely on closed captions or multi-language subtitles on live US broadcasts and on-demand VOD movies."
+faqs:
+  - question: "Why doesn't my television remote's CC button turn on IPTV captions?"
+    answer: "Because IPTV video is decoded by software inside apps like TiviMate, UHF, or VLC over HDMI, you need to tap the player's own on-screen CC or Subtitles toggle."
+  - question: "What can I do if an on-demand movie has no embedded subtitle track?"
+    answer: "Set your player to open that VOD stream in an external client like VLC or Kodi, which can load matching SRT subtitle tracks."
 ---
 
 **Yes—most major US live channels and on-demand movies on IPTV include closed captions or subtitle tracks**, though caption availability varies by broadcast source and requires turning on caption rendering inside your player app (such as **TiviMate**, **VLC**, or **UHF**) rather than relying solely on your television's hardware closed-caption button.

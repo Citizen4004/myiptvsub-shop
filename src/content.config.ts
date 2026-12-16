@@ -29,6 +29,8 @@ const blog = defineCollection({
     ctaHref: z.string().default('https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.'),
     ctaNote: z.string().default('Test 4K live US channels and EPG stability on your own TV before paying a dime.'),
     imageAlt: z.string(),
+    quickSummary: z.string().optional(),
+    whoThisIsFor: z.string().optional(),
     faqs: z
       .array(
         z.object({
