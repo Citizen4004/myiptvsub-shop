@@ -87,7 +87,8 @@ const websiteSchema = {
 
 const allSchemas = [orgSchema, websiteSchema, ...schemas];
 const gaId = import.meta.env.PUBLIC_GA_ID;
-const gscVerification = import.meta.env.PUBLIC_GSC_VERIFICATION;
+const gscVerification =
+  import.meta.env.PUBLIC_GSC_VERIFICATION || 'FmwG5ianFki2gLuraJjGT3V5eaY1SaQO9XNwidNxaPA';
 ---
 
 <!doctype html>
