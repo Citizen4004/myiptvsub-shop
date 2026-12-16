@@ -28,22 +28,47 @@ faqs:
     answer: "Keep your unlocked iPhone nearby while adding an Xtream Codes account so iOS pops up a paste keyboard directly for your Apple TV."
 ---
 
-**Chillio** (built by Lumos Labs) is one of the cleanest modern media players for **Apple TV (tvOS), iPhone, iPad, and macOS**, pairing a Netflix-style movie and series interface with live EPG channel previews, Multiview split-screen, and cross-device profile syncing.
+**Chillio** is one of the cleanest modern media players for **Apple TV (tvOS), iPhone, iPad, and macOS**, transforming standard Xtream Codes and M3U playlists into a Netflix-style movie, series, and live-TV interface with EPG live previews, Multiview split-screen, and seamless cross-device progress syncing.
 
-Like UHF and IPTVX, Chillio is strictly a client application listed on the official [Apple App Store](https://apps.apple.com/) and [chillio.app](https://chillio.app/)—it includes zero built-in channels until you sign in with your own playlist.
+Like UHF and IPTVX, Chillio is a legitimate media-player client listed natively on the [Apple App Store](https://apps.apple.com/) and [chillio.app](https://chillio.app/)—it includes zero built-in TV channels until you sign in with your own provider credentials.
 
-## Standout Features on Apple TV & iOS
+## Standout Features on Apple TV, iOS & macOS
 
-- **Cinema-Style VOD Organization:** Automatically enriches movies and TV seasons with clean artwork, descriptions, cast metadata, and *Continue Watching* rows.
-- **EPG With Live Channel Preview:** Scroll through your US schedule grid while previewing the live stream before switching full-screen.
-- **Multiview & Profiles:** Watch multiple sports games side by side (using 1 connection per active tile) and separate kids' profiles from adults'.
-- **Ad-Free Free Tier:** Clean playback without intrusive banner ads or watermarks on core streaming features.
+- **Cinema-Style VOD Discovery:** Automatically enriches your playlist's VOD movies and TV series with TMDB artwork, descriptions, cast metadata, ratings, and *Continue Watching* carousels across screens.
+- **Live EPG With Split-Screen Preview:** Browse upcoming schedules in your US guide grid while keeping audio/video running in a corner preview window before committing full-screen.
+- **Cross-Device Account & History Sync:** Pause a film or save a live channel favorite on your living-room Apple TV 4K and resume immediately on an iPhone or MacBook via Chillio's native account synchronization.
+- **Multiview & Family Profiles:** Stream multiple sports matchups side by side on Apple TV (using 1 connection slot per simultaneous open tile) and keep kids' animation profiles neatly separated from mature VOD sections.
+- **Native Apple Video Pipeline:** Built atop Apple's [AVFoundation hardware playback stack](https://developer.apple.com/documentation/avfoundation), delivering smooth Picture-in-Picture on iPad/iPhone and clean 4K HDR/60fps decoding on Apple TV 4K without draining battery life.
 
-## How to Add Your Playlist to Chillio
+## Chillio vs. UHF vs. IPTVX on Apple TV (Quick Comparison)
 
-1. Install **Chillio** from the App Store on your Apple TV or iPhone.
-2. Select **Add Account &rarr; Xtream Codes API**.
-3. Paste your **Server URL, Username, and Password** from your My IPTV Sub activation email (using your iPhone Remote keyboard makes typing URLs on Apple TV effortless).
-4. Let EPG and VOD metadata finish indexing for 30–60 seconds.
+| Feature | Chillio | UHF | IPTVX |
+|---|---|---|---|
+| **Best Known Strength** | Modern Netflix-like discovery + cross-device sync | Power-user live sports EPG, DVR/Catch-Up & clean grid | Classic sleek Apple design + Apple TV integration |
+| **Playlist Inputs** | Xtream Codes API & M3U + XMLTV | Xtream Codes API & M3U + XMLTV | Xtream Codes API & M3U + XMLTV |
+| **Multiview Support** | Built-in live sports Multiview | Multi-screen sports layouts on tvOS | Picture-in-Picture / multi-feed tools |
+| **Apple Ecosystem Reach** | Apple TV, iPhone, iPad, Mac | Apple TV, iPhone, iPad, Mac | Apple TV, iPhone, iPad, Mac |
 
-For full Apple TV video matching settings (60fps sports smoothness), see our [Apple TV setup guide](/setup-guide/iptv-apple-tv), compare [best IPTV player apps](/blog/best-iptv-player-apps), or request a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).
+## How to Add Your Playlist to Chillio (No Remote Typing Needed)
+
+1. Download **Chillio** directly from the official App Store on your Apple TV, iPhone, or iPad.
+2. Select **Add Account &rarr; Xtream Codes API** (prefer Xtream over flat M3U whenever possible so movies, TV seasons, and EPG load automatically into separate tabs).
+3. Enter any recognizable nickname (`My Home TV`), then paste your **Server URL, Username, and Password** from your welcome WhatsApp or email message. *Pro tip: open Chillio on your iPhone first or keep your unlocked iPhone nearby while highlighted inside Apple TV text fields so the iOS Continuity Keyboard lets you paste URLs directly from your phone without tapping letters on the Siri Remote.*
+4. Wait 30–60 seconds while Chillio indexes live channels, EPG schedule grids, and VOD artwork.
+
+## Best Apple TV 4K Picture & Sports Tuning for Chillio
+
+Before kicking off live NBA, NFL, or NHL broadcasts in Chillio, adjust two critical **tvOS Display Settings**:
+
+- **Match Frame Rate ON:** Open Apple TV *Settings &rarr; Video and Audio &rarr; Match Content* and turn **Match Frame Rate** ON ([Apple TV Match Content docs](https://support.apple.com/en-us/102277)). Because US cable and local broadcasts run at native `59.94Hz` while cinema VOD runs at `23.976Hz`, letting tvOS match frame rate stops panning judder on OLED and Mini-LED screens.
+- **Keep Default Format at 4K SDR (`59.94Hz`) + Match Dynamic Range ON:** Avoid forcing *Always-On Dolby Vision* across live broadcast news and sports, which makes studio skin tones look washed out or overly neon—dynamic range matching activates HDR/Dolby Vision strictly when a genuine HDR VOD title plays.
+- **Mind Multi-Connection Limits When Using Multiview:** Opening a 2-screen or 4-screen sports grid inside Chillio opens separate simultaneous sockets back to your provider—check our [multi-device pricing plans (1 to 5 devices)](/pricing) so Multiview games never lock each other out.
+
+## Troubleshooting Sync, EPG Refresh & Stream Output in Chillio
+
+If your initial setup loads channels slowly or misses a few guide descriptions on iPad/tvOS:
+
+- **Prefer Xtream Codes (`HLS` / `.ts`):** Switch stream output preferences only if a specific cellular or home ISP network stutters—standard MPEG-TS zaps slightly faster at home on fiber, while HLS handles mobile 5G handoffs cleanly ([on-the-go streaming tips](/blog/on-the-go-iptv)).
+- **Check Parental Content Locks:** If children share the living-room Apple TV, assign Kids Profiles directly inside Chillio alongside tvOS Screen Time PINs ([family-friendly IPTV controls](/blog/which-iptv-providers-offer-4k-and-family-friendly-content)).
+
+For complete Apple TV setup tips, visit our [Apple TV setup guide](/setup-guide/iptv-apple-tv), compare Android/Smart TV clients in our [best IPTV player apps guide](/blog/best-iptv-player-apps), or request test credentials via a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).

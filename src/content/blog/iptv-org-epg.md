@@ -28,20 +28,54 @@ faqs:
     answer: "Scraping every worldwide site produces 500 MB+ files and triggers rate limits, whereas listing only your watched `xmltv_id` stations keeps `guide.xml` fast and lightweight."
 ---
 
-**`iptv-org/epg`** is a popular open-source Node.js toolkit on GitHub that pulls public broadcast schedules from hundreds of official television websites worldwide and compiles them into standard **XMLTV (`.xml` / `.xml.gz`)** files ready for Kodi, TiviMate, Threadfin, or VLC setups.
+**`iptv-org/epg`** is a popular open-source Node.js toolkit on GitHub that downloads public broadcast program schedules from hundreds of official television network websites worldwide and compiles them into clean **XMLTV (`.xml` / `.xml.gz`)** files ready for Kodi, TiviMate, Threadfin, Jellyfin, or Plex setups.
 
-Unlike a commercial streaming provider, `iptv-org/epg` hosts **schedule metadata only**—no video streams—making it a legal companion to the [iptv-org/iptv public stream index](https://github.com/iptv-org/iptv).
+Unlike a video streaming provider, `iptv-org/epg` hosts **schedule metadata only**—containing zero live channels or pirated video feeds—making it a 100% legitimate companion to the [iptv-org/iptv public broadcast index](https://github.com/iptv-org/iptv).
 
-## How `iptv-org/epg` Generates TV Guides
+## How `iptv-org/epg` Generates Custom TV Guides
 
-Per the [iptv-org/epg GitHub documentation](https://github.com/iptv-org/epg):
-1. **Site Parsers (`/sites`):** Community contributors maintain site-specific scrapers for public US and international broadcast schedule pages.
-2. **Custom Channel Selection (`custom.channels.xml`):** Rather than downloading 500 MB of worldwide listings, you define a small XML file listing only the specific `xmltv_id` stations you watch.
-3. **CLI Grabbing & Local Serving:** Running `npm run grab -- --channels=custom.channels.xml` fetches 2–7 days of program data, and `npm run serve` serves `guide.xml` on your local network (`http://localhost:3000/guide.xml`).
+Per the official [iptv-org/epg GitHub documentation](https://github.com/iptv-org/epg), the workflow avoids forcing users to host giant 500 MB multi-country guide files by letting you scrape only the exact US or international stations you watch (make sure **Node.js 20 or higher** is installed first):
 
-## Linking `iptv-org/epg` Into Your Player
+1. **Install the Repository Locally (or in Docker):**
+```bash
+git clone --depth 1 -b master https://github.com/iptv-org/epg.git
+cd epg
+npm install
+```
+2. **Define a Lean `custom.channels.xml` Target File:** Browse the repo's `/sites` list (`SITES.md`) to pick authoritative guide scrapers and assemble a short XML file declaring strictly your watched channels and their matching `xmltv_id`:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="tvguide.com" lang="en" xmltv_id="PBS.us" site_id="1234">PBS</channel>
+</channels>
+```
+3. **Run the Grabber With Useful CLI Flags:** Notice npm requires triple dashes (`---`) before passing CLI options through scripts:
+```bash
+npm run grab --- --channels=custom.channels.xml --days=3 --maxConnections=3 --output=guide.xml --gzip=true
+```
+- `--days=3`: Pulls 72 hours of schedules without overloading source websites.
+- `--gzip=true`: Generates a compressed **`guide.xml.gz`** (~85% smaller file size) so low-RAM Firesticks and Smart TVs never crash parsing raw XML text.
+- `--maxConnections=3`: Keeps request concurrency polite while avoiding IP rate bans.
 
-- **Check `tvg-id` Matching:** Ensure the `tvg-id` inside your M3U playlist matches the `xmltv_id` in your generated XMLTV file (see our [XMLTV mapping guide](/blog/how-to-convert-my-iptv-provider-epg-to-xmltv)).
-- **Respect Site Rate Limits:** Run your local grabber once per day via cron rather than polling schedule sites every hour.
+## Serving Your Generated XMLTV Over Home Network or Cron
 
-Prefer plug-and-play US television without maintaining Node.js scripts? Test our pre-mapped US EPG with a [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.) or browse our [EPG troubleshooting guide](/blog/how-to-use-epg-tv-guide).
+Once `guide.xml` or `guide.xml.gz` finishes building, you do not have to manually copy files onto USB drives every week:
+
+- **Instant Local HTTP Testing (`npm run serve`):** Running `npm run serve` exposes your newly compiled schedule locally at `http://localhost:3000/guide.xml` (and across your home Wi-Fi via `http://<your-PC-LAN-IP>:3000/guide.xml`) for Plex, Jellyfin, Threadfin, or TiviMate on the same router.
+- **Automated Daily Refresh via Cron / GitHub Actions:** Schedule a single daily cron job (`0 4 * * *`) to rebuild `guide.xml.gz` at 4:00 AM so EPG rows stay fresh automatically without hammering schedule sites every hour.
+
+## Linking `iptv-org/epg` Cleanly Into TiviMate, Plex or Kodi
+
+For any player to match a show description onto the correct live video channel automatically:
+
+1. **Match `tvg-id` Character-for-Character:** Confirm the `tvg-id="..."` tag inside your M3U playlist matches your `xmltv_id="..."` value identically (see exact XML examples in our [XMLTV mapping guide](/blog/how-to-convert-my-iptv-provider-epg-to-xmltv)).
+2. **Attach as Secondary EPG Source (`Source #2`) in TiviMate:** Keep your IPTV provider's built-in Xtream EPG enabled as Primary Source #1, and attach your custom `iptv-org/epg` URL strictly as **Additional EPG Source #2** to backfill any missing niche or local OTA subchannels without disrupting major networks.
+3. **Inspect Timezone Offsets:** Confirm generated `<programme start="... +0000">` UTC timestamps align with your TV device's US timezone setting (`EST/CST/PST`), correcting any 1-hour DST slip inside player settings rather than hacking XML output manually.
+
+## Common Grabber Errors & Quick Troubleshooting Fixes
+
+- **Node.js Runtime Errors (`fetch` or `undici` Crashes):** Older Debian/Ubuntu, Raspberry Pi, or Synology NAS Docker hosts still defaulting to Node 16 or Node 18 routinely fail modern dependency imports inside `iptv-org/epg`—always confirm `node -v` returns **Node 20 LTS or newer** before running `npm install`.
+- **Rate Limits & Timeout Failures on Large Custom XML Files:** Grabbing 500+ channels simultaneously from one regional broadcast guide website triggers `HTTP 429 Too Many Requests` or Cloudflare blocks. Keep `--maxConnections=2` or `--maxConnections=3`, limit output retention with `--days=3`, and space grabs via automated early-morning cron runs ([public M3U ecosystem safety tips](/blog/iptv-filetype-m3u)).
+- **Broken Static URLs on LG webOS / Samsung Smart TVs:** Remember `http://localhost:3000/guide.xml` only resolves on that exact PC—to point a living-room Smart TV or bedroom Firestick at your local grabber, use your server's static LAN IP (`http://192.168.1.50:3000/guide.xml`) and open port `3000` inside your local router/OS firewall.
+
+Prefer plug-and-play US television with pre-mapped schedules across 17,000+ to 33,000+ channels without maintaining Node.js cron scripts? Test our ready-mapped US EPG firsthand with a [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.) or read our complete [EPG TV guide troubleshooting manual](/blog/how-to-use-epg-tv-guide).
