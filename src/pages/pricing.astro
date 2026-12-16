@@ -60,6 +60,19 @@ const serviceSchema = {
     )
   ),
 };
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: pricingFaqs.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer,
+    },
+  })),
+};
 ---
 
 <BaseLayout
@@ -67,7 +80,7 @@ const serviceSchema = {
   description="Compare Standard (from $13.99) and Premium 4K (from $16.99) IPTV plans for 1 to 5 devices in USD. Direct WhatsApp activation, M3U/MAG support, and 7-day refund."
   keywords="standard iptv plan, premium 4k iptv plan, multi device iptv pricing, my iptv sub pricing"
   canonicalPath="/pricing"
-  schemas={[buildBreadcrumbSchema(crumbs), serviceSchema]}
+  schemas={[buildBreadcrumbSchema(crumbs), serviceSchema, faqSchema]}
 >
   <section class="wrap pt-8 pb-4">
     <Breadcrumbs items={crumbs} />
