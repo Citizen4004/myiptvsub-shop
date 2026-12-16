@@ -19,6 +19,13 @@ ctaLabel: "Browse US Channel Categories"
 ctaHref: "/channels"
 ctaNote: "See how My IPTV Sub organizes US locals, sports, news, and VOD cleanly without clutter."
 imageAlt: "iptv 40000 channels organized cleanly by US category"
+quickSummary: "When sellers advertise '40,000+ channels,' roughly 85% consists of multi-resolution mirrors, unwatched foreign bouquets, and 24/7 rerun loops—focus instead on steady US 60fps streams and hide unused groups in TiviMate or an M3U editor."
+whoThisIsFor: "This guide is for US shoppers comparing inflated playlist counts against real daily channel quality and EPG speed."
+faqs:
+  - question: "Why do many IPTV providers list 30,000 or 40,000 channels?"
+    answer: "Each network is often counted three or four times across 4K, 1080p60, 720p, and backup resolutions alongside regional affiliate markets and international country bouquets."
+  - question: "Does a huge playlist slow down Smart TVs or TiviMate?"
+    answer: "Yes. Toggling off unused country categories inside TiviMate's Manage Groups (or trimming M3U groups beforehand) speeds up EPG syncs roughly 3x."
 ---
 
 When an IPTV vendor advertises **"40,000+ live channels,"** roughly 85% of that count consists of **duplicate regional feeds, dozens of international language bouquets you never watch, 24/7 looped playlists, and SD/HD mirrors**—so judging a service by raw channel count instead of US 60fps stream quality is a classic buyer mistake.

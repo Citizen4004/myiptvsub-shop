@@ -21,6 +21,8 @@ ctaLabel: "Start Free 24h Trial"
 ctaHref: "https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial."
 ctaNote: "Try your Samsung or LG Smart TV player with a live 24-hour US test playlist before buying."
 imageAlt: "iptv on samsung lg smart tv living room display"
+quickSummary: "Install IBO Player or SmartOne IPTV directly from the Samsung Smart Hub (2018+ Tizen) or LG Content Store (webOS 4.0+), then upload your M3U or Xtream Codes playlist through the app's web activation portal using its on-screen Device ID."
+whoThisIsFor: "This 2026 walkthrough is for US Samsung and LG Smart TV owners deciding between native TV apps and plugging in an external $20–$40 streaming stick."
 faqs:
   - question: "Why do Samsung and LG IPTV apps ask for a one-time activation fee?"
     answer: "Apps like IBO Player and SmartOne IPTV are built by independent software developers, not TV brands or IPTV services. After a 7 to 14 day app trial, they charge a one-time or yearly app license tied to your TV's MAC ID."

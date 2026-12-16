@@ -21,6 +21,8 @@ ctaLabel: "Check 4K IPTV Specs"
 ctaHref: "/4k-iptv"
 ctaNote: "Confirm HEVC device support and start a 24-hour 4K trial on your home network."
 imageAlt: "internet speed for 4k iptv streaming on smart television"
+quickSummary: "Plan for at least 25 Mbps of steady download speed per 4K UHD IPTV screen, 10–15 Mbps for 1080p60 sports, and 5–8 Mbps for 720p HD—connected over Cat6 Ethernet or 5 GHz Wi-Fi rather than congested 2.4 GHz Wi-Fi."
+whoThisIsFor: "This guide is for US households sizing home fiber/cable broadband tiers across 1 to 5 simultaneous TVs and streaming boxes."
 faqs:
   - question: "Is 25 Mbps total internet enough for two 4K TVs at once?"
     answer: "No. Two simultaneous 4K streams consume roughly 35 to 50 Mbps combined before accounting for phones, video calls, or game downloads. Plan for at least 75 to 100 Mbps total broadband for a multi-TV 4K home."

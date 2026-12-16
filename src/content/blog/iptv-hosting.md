@@ -19,6 +19,13 @@ ctaLabel: "See How Streams Reach Your TV"
 ctaHref: "/blog/how-do-iptv-providers-get-their-content"
 ctaNote: "Follow the full ingest-to-CDN journey from source encoding down to your home Wi-Fi."
 imageAlt: "iptv hosting server rack and 10Gbps CDN load balancer architecture"
+quickSummary: "High-concurrency IPTV hosting separates a lightweight Main Middleware Server (logins, EPG) from unmetered 10G/25G/40G edge load balancers equipped with NVMe storage for VOD/Catch-Up and inline DDoS scrubbing."
+whoThisIsFor: "This infrastructure breakdown is for engineers and operators sizing 10 Gbps network ports, NVMe disk arrays, and GeoDNS/Anycast edge capacity."
+faqs:
+  - question: "How many concurrent 1080p60 or 4K viewers can one 10 Gbps server port handle?"
+    answer: "At ~9,000 Mbps of real usable throughput, a single 10 Gbps port serves roughly 900 concurrent 1080p60 streams (~10 Mbps each) or 360 simultaneous 4K streams (~25 Mbps each)."
+  - question: "Why are unmetered uplinks and NVMe SSDs critical on IPTV load balancers?"
+    answer: "Live streaming exhausts metered 2 TB VPS caps within hours, while NVMe arrays prevent disk bottlenecks when hundreds of viewers seek VOD movies and 7-day Catch-Up archives."
 ---
 
 Running reliable **IPTV hosting** at scale depends on **two separated server tiers**—a lightweight **Main Middleware Server** handling user logins and EPG XMLTV queries, paired with horizontally scaled **10Gbps+ Unmetered Edge Load Balancers** that actually push live video segments to viewers without saturating CPU or network ports.

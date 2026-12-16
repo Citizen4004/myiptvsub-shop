@@ -19,6 +19,13 @@ ctaLabel: "Browse Device Setup Guides"
 ctaHref: "/setup-guide"
 ctaNote: "Once your hardware is plugged in, follow our 5–10 minute walkthroughs for your exact device."
 imageAlt: "iptv equipment checklist showing router, smart TV, and streaming box"
+quickSummary: "A zero-buffer IPTV home setup requires three essentials: a dual-band Wi-Fi 6 router (or wired Cat6 Ethernet / MoCA 2.5 coax adapter), a certified 4K streaming device (Firestick 4K Max, Onn 4K Pro, Apple TV 4K, or Shield), and an HDMI 2.0+ (HDCP 2.2) port."
+whoThisIsFor: "This hardware guide is for US cord-cutters upgrading home Wi-Fi routers, coax-to-Ethernet links, and TV sticks to eliminate living-room buffering."
+faqs:
+  - question: "What is the best upgrade if my bedroom TV is too far from the Wi-Fi router?"
+    answer: "If the room has an unused coaxial wall jack, a pair of MoCA 2.5 adapters turns legacy coax cabling into a steady 2.5 Gbps wired Ethernet link without drilling."
+  - question: "Do I need an HDMI 2.0+ port for 4K IPTV streaming boxes?"
+    answer: "Yes. Connect 4K boxes to an HDMI 2.0 (18 Gbps) / HDCP 2.2 TV input rather than older HDMI 1.4 ports so 4K60 streams play at full frame rate."
 ---
 
 A rock-solid home **IPTV equipment** setup needs just three core pieces: **a dual-band Wi-Fi 6 (or wired Ethernet/MoCA) home network, a certified 4K streaming device (Firestick 4K Max, Onn 4K Pro, Apple TV 4K, or NVIDIA Shield), and an HDMI 2.0+ cable**—no proprietary cable boxes or satellite hardware required.

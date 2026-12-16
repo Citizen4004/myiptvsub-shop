@@ -1,6 +1,6 @@
 ---
 title: "How to Use IPTV EPG TV Guide & Fix It | My IPTV Sub"
-h1: "What Does EPG Mean on TV & How to Use an IPTV Guide"
+h1: "What Does EPG Mean on TV? How to Use & Fix Your IPTV TV Guide"
 description: "Learn what EPG stands for on TV, how IPTV Smarters and TiviMate load XMLTV schedules, how to use catch-up TV, and how to fix blank guides or wrong times."
 primaryKeyword: "how to use epg tv guide"
 keywords:
@@ -22,6 +22,8 @@ ctaLabel: "Test Full EPG on 24h Trial"
 ctaHref: "https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial."
 ctaNote: "Try our built-in US & international Electronic Program Guide on your preferred player app free for 24 hours."
 imageAlt: "iptv smarters epg tv guide schedule displayed on smart TV"
+quickSummary: "An EPG (Electronic Program Guide) displays your live TV schedule grid inside apps like TiviMate, IPTV Smarters Pro, UHF, and Chillio; Xtream Codes loads `xmltv.php` automatically, while wrong times or blank rows are fixed with Time Shift offsets or a manual EPG refresh."
+whoThisIsFor: "This guide is for US subscribers learning how to refresh EPG schedules in Smarters or TiviMate and fix empty rows or DST timezone offsets."
 faqs:
   - question: "What does EPG stand for on TV?"
     answer: "EPG stands for Electronic Program Guide—the on-screen interactive schedule grid showing channel numbers, current program titles, start and end times, and upcoming broadcasts."

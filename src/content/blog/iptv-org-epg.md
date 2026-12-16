@@ -19,6 +19,13 @@ ctaLabel: "Want Ready-Made US EPG?"
 ctaHref: "https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial."
 ctaNote: "My IPTV Sub bundles complete pre-mapped US & global EPG schedules out of the box—test free for 24h."
 imageAlt: "iptv-org epg github repository XMLTV schedule guide"
+quickSummary: "The open-source `iptv-org/epg` Node.js project compiles free XMLTV (`.xml` / `.xml.gz`) broadcast schedules from public websites using a targeted `custom.channels.xml` list—hosting schedule metadata only, with zero video streams."
+whoThisIsFor: "This developer/power-user guide is for Kodi, TiviMate, Threadfin, and VLC users building custom free TV guides alongside public OTA or FAST playlists."
+faqs:
+  - question: "Does iptv-org/epg include live video streams?"
+    answer: "No. `iptv-org/epg` generates TV guide schedule XMLTV files only, serving as a legal companion to public channel indexes like `iptv-org/iptv`."
+  - question: "Why should I use `custom.channels.xml` when running iptv-org/epg?"
+    answer: "Scraping every worldwide site produces 500 MB+ files and triggers rate limits, whereas listing only your watched `xmltv_id` stations keeps `guide.xml` fast and lightweight."
 ---
 
 **`iptv-org/epg`** is a popular open-source Node.js toolkit on GitHub that pulls public broadcast schedules from hundreds of official television websites worldwide and compiles them into standard **XMLTV (`.xml` / `.xml.gz`)** files ready for Kodi, TiviMate, Threadfin, or VLC setups.
