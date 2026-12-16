@@ -1,7 +1,7 @@
 ---
 title: "Best Universal Remotes for IPTV Apps | My IPTV Sub"
 h1: "Universal Remotes for IPTV: Mapping Guide, Number Keys & HDMI-CEC"
-description: "Make Firestick, Android TV, and Formuler IPTV apps feel like cable TV: configure HDMI-CEC, Sofabaton universal remotes, number-pad channel entry, and button mappers."
+description: "Make Firestick, Android TV, and Formuler IPTV apps feel like cable TV with HDMI-CEC, Sofabaton universal remotes, number-pad tuning, and key mappers."
 primaryKeyword: "universal remote for iptv"
 keywords:
   - "universal remote for iptv"

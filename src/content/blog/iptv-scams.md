@@ -1,7 +1,7 @@
 ---
 title: "Common IPTV Scams & How to Spot Them | My IPTV Sub"
 h1: "IPTV Scams in 2026: 7 Red Flags to Check Before Paying"
-description: "Spot common IPTV scams before losing money: fake clone domains, lifetime passes, crypto-only checkout traps, and zero-support ghosting."
+description: "Spot common IPTV scams before losing money: fake clone domains, lifetime subscription traps, crypto-only checkouts, and zero-support ghosting."
 primaryKeyword: "iptv scams"
 keywords:
   - "iptv scams"

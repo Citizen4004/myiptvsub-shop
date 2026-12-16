@@ -36,6 +36,14 @@ const tagTitleCandidates = [
 const tagTitle =
   tagTitleCandidates.find((t) => t.length >= 50 && t.length <= 60) ??
   `${tagLabel} IPTV Guides | My IPTV Sub`;
+const tagDescCandidates = [
+  `Explore My IPTV Sub guides tagged ${tagLabel}, written for US cord-cutters, Firestick streamers, Smart TV owners, and multi-device streaming households.`,
+  `Explore My IPTV Sub guides tagged ${tagLabel}, written for US cord-cutters, Firestick users, and multi-device streaming households.`,
+  `Explore My IPTV Sub articles tagged ${tagLabel}, written for US cord-cutters and streaming households.`,
+];
+const tagDescription =
+  tagDescCandidates.find((d) => d.length >= 140 && d.length <= 160) ??
+  tagDescCandidates[tagDescCandidates.length - 1];
 const crumbs = [
   { name: 'Home', href: '/' },
   { name: 'Blog', href: '/blog' },
@@ -45,7 +53,7 @@ const crumbs = [
 
 <BaseLayout
   title={tagTitle}
-  description={`Explore all My IPTV Sub articles tagged ${tagLabel}, written for US cord-cutters and streaming households.`}
+  description={tagDescription}
   keywords={`${tagLabel} iptv, my iptv sub ${tagLabel}`}
   canonicalPath={`/blog/tag/${tagSlug}`}
   noindex={posts.length < 2}

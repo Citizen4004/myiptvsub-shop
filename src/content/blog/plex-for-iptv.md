@@ -1,7 +1,7 @@
 ---
 title: "Plex for IPTV: Threadfin & Live TV Guide | My IPTV Sub"
 h1: "How to Use Plex for IPTV With Threadfin / xTeVe Live TV & DVR"
-description: "Connect your IPTV M3U playlist and XMLTV EPG to Plex Media Server Live TV & DVR using Threadfin or xTeVe as a virtual HDHomeRun tuner."
+description: "Connect your IPTV M3U playlist and XMLTV EPG guide to Plex Media Server Live TV & DVR using Threadfin or xTeVe acting as a virtual HDHomeRun tuner."
 primaryKeyword: "plex for iptv"
 keywords:
   - "plex for iptv"

@@ -1,7 +1,7 @@
 ---
 title: "How IPTV Providers Authorize MAC Addresses | My IPTV Sub"
 h1: "How IPTV MAC Authorization Works vs. Xtream Codes & M3U"
-description: "Understand how IPTV providers authorize hardware MAC addresses on MAG boxes and Smart TV apps versus portable Xtream Codes logins."
+description: "Understand how IPTV providers authorize hardware MAC addresses on Infomir MAG boxes and Smart TV apps versus portable Xtream Codes API credentials."
 primaryKeyword: "how iptv providers send authorization to mac"
 keywords:
   - "how iptv providers send authorization to mac"

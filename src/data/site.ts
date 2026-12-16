@@ -290,19 +290,19 @@ export const BLOG_CATEGORIES: BlogCategoryInfo[] = [
     slug: 'basics',
     name: 'Basics',
     seoTitle: 'IPTV Basics, Speeds & Streaming Guides | My IPTV Sub',
-    description: 'Clear technical explainers on how IPTV works, OTT differences, video on demand, closed captions, 4K vs 8K claims, and bandwidth planning.',
+    description: 'Clear technical explainers on how IPTV works, OTT vs IPTV differences, video on demand, closed captions, 4K vs 8K claims, and bandwidth speed planning.',
   },
   {
     slug: 'setup',
     name: 'Setup',
     seoTitle: 'IPTV Device Setup Guides & Walkthroughs | My IPTV Sub',
-    description: 'Step-by-step installation guides for Firestick, Smart TVs, Roku workarounds, Android TV boxes, Sony Bravia, HDHomeRun, and MAG hardware.',
+    description: 'Step-by-step IPTV installation guides for Firestick, Samsung and LG Smart TVs, Roku workarounds, Android TV boxes, Sony Bravia, HDHomeRun, and MAG.',
   },
   {
     slug: 'apps',
     name: 'Apps',
     seoTitle: 'Best IPTV Player Apps, EPG & M3U Guides | My IPTV Sub',
-    description: 'In-depth guides for TiviMate, IPTV Smarters Pro, Plex, Chillio, GSE, IBO Player, XMLTV EPG mapping, M3U editing, DVR, and catch-up TV.',
+    description: 'In-depth guides for TiviMate, IPTV Smarters Pro, Plex, Chillio, GSE, IBO Player, XMLTV EPG guide mapping, M3U playlist editing, DVR, and catch-up TV.',
   },
   {
     slug: 'fixes',
@@ -320,13 +320,13 @@ export const BLOG_CATEGORIES: BlogCategoryInfo[] = [
     slug: 'channels-and-sports',
     name: 'Channels & Sports',
     seoTitle: 'Channels & Sports IPTV Guides & Articles | My IPTV Sub',
-    description: 'US channel coverage guides for local broadcast stations, NFL, NBA, PPV live events, ION Plus, and South Asian diaspora channel lineups.',
+    description: 'US channel coverage guides covering local broadcast stations, NFL Sunday Ticket alternatives, NBA, PPV live events, ION Plus, and South Asian channels.',
   },
   {
     slug: 'legal-and-infrastructure',
     name: 'Legal & Infrastructure',
     seoTitle: 'Legal & Infrastructure IPTV Guides & Articles | My IPTV Sub',
-    description: 'US copyright law, APK safety, spotting scams, reseller panels, enterprise and government IPTV architecture, hardware encoders, and hosting.',
+    description: 'Guides on US copyright law, APK safety, spotting IPTV scams, reseller panels, enterprise and government IPTV architecture, hardware encoders, and hosting.',
   },
 ];
 

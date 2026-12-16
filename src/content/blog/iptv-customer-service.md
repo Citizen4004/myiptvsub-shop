@@ -1,7 +1,7 @@
 ---
 title: "IPTV Customer Service: What to Look For | My IPTV Sub"
 h1: "IPTV Customer Service: How to Spot Real Support Before You Subscribe"
-description: "Learn what distinguishes real 24/7 IPTV customer service from automated ghost bots: response times, remote setup guidance, billing transparency, and phone access."
+description: "Learn what distinguishes real 24/7 IPTV customer service from ghost bots: fast response times, live setup guidance, transparent billing, and WhatsApp help."
 primaryKeyword: "iptv customer service"
 keywords:
   - "iptv customer service"

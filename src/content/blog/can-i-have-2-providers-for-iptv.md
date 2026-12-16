@@ -1,7 +1,7 @@
 ---
 title: "Can I Have 2 IPTV Providers at Once? | My IPTV Sub"
 h1: "Can You Use 2 IPTV Providers Together in One App for Failover?"
-description: "Learn how to load multiple IPTV providers inside TiviMate or UHF for live sports backup failover, unified favorites, and zero downtime."
+description: "Learn how to load multiple IPTV providers inside TiviMate or UHF for live sports backup failover, unified favorite channels, and zero event downtime."
 primaryKeyword: "can i have 2 providers for iptv"
 keywords:
   - "can i have 2 providers for iptv"

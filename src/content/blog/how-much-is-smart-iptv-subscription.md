@@ -1,7 +1,7 @@
 ---
 title: "Smart IPTV (SIPTV) Subscription Cost | My IPTV Sub"
 h1: "How Much Is Smart IPTV (SIPTV)? App License vs. Channels Explained"
-description: "Clarify Smart IPTV (siptv.app) pricing in 2026: why the €5.49 (~$6 USD) MAC fee only unlocks the Samsung/LG player software, not channels."
+description: "Clarify Smart IPTV (siptv.app) pricing in 2026: see why the one-time €5.49 (~$6 USD) MAC fee only activates the Samsung/LG player, not channels."
 primaryKeyword: "how much is smart iptv subscription"
 keywords:
   - "how much is smart iptv subscription"

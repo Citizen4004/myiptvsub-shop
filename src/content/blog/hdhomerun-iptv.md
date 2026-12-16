@@ -1,7 +1,7 @@
 ---
 title: "HDHomeRun + IPTV Hybrid Local TV Setup | My IPTV Sub"
 h1: "HDHomeRun + IPTV: Combine OTA Antenna Locals With Streaming in Plex or Channels DVR"
-description: "Merge uncompressed ATSC over-the-air local channels from a SiliconDust HDHomeRun tuner with IPTV M3U playlists inside Channels DVR or Plex."
+description: "Merge uncompressed ATSC over-the-air local channels from a SiliconDust HDHomeRun tuner with IPTV M3U playlists inside Channels DVR or Plex servers."
 primaryKeyword: "hdhomerun iptv"
 keywords:
   - "hdhomerun iptv"
