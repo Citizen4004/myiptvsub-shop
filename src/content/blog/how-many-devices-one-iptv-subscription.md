@@ -30,28 +30,46 @@ faqs:
     answer: "Only if your plan includes 2 or more simultaneous connections and allows multiple IP locations. Always verify connection count before streaming away from home."
 ---
 
-You can **install** one IPTV subscription on as many devices as you own—your living room Firestick, bedroom Smart TV, iPad, and laptop—but **simultaneous connections** strictly cap how many screens can actively play video at the exact same moment (from 1 up to 5 devices depending on your tier).
+You can **install** a single IPTV subscription across as many devices as you own—living room Firestick, bedroom Samsung TV, iPad, iPhone, and Mac—yet **simultaneous connections** strictly cap how many screens can actively stream video at the exact same second (configurable cleanly from **1 up to 5 concurrent devices** depending on your plan).
 
-Confusing *device installations* with *active connections* is the top reason US households run into sudden buffering or login rejections when a second family member turns on a bedroom TV.
+Mixing up *total app installations* with *simultaneous active connections* is the single most common reason couples experience mysterious 15-second looping freezes when a second person turns on a bedroom TV while the living-room game is playing.
 
-## Installations vs. Simultaneous Connections
+## App Installations vs. Simultaneous Connections
 
-- **App Installations (Flexible):** Signing into TiviMate on three TVs and UHF on your iPhone does not violate a 1-device plan, provided only one screen is actively decoding a stream at a time. Remember to back out to the home screen (not just turn off the TV power while a stick keeps playing in the background).
-- **Simultaneous Streams (Metered):** Every active Live TV stream, VOD movie, or TiviMate background recording uses **one connection slot**. If you record Sunday football on a USB drive while watching another channel live, that requires **2 simultaneous connections**.
-
-## Understanding IP Lock Policies
-
-Many providers apply an **IP lock** when issuing multi-room accounts, meaning all 2 to 5 active connections must originate from the same household broadband router IP address. Why? It prevents account resale across unrelated households while letting families stream freely in the living room, den, kitchen, and kids' bedrooms.
-
-If you travel frequently across the US and plan to watch from a hotel or cellular hotspot while family streams at home, check multi-location rules first—or review our [traveling IPTV guide](/blog/on-the-go-iptv) and [home network bandwidth math](/blog/internet-speed-for-4k-iptv). As the [FCC Broadband Guide](https://www.fcc.gov/consumers/guides/broadband-speed-guide) and [Netflix's per-stream bandwidth guidelines](https://help.netflix.com/en/node/306) note, each simultaneous HD/4K stream consumes independent downstream bandwidth on your shared router.
-
-## Sizing Your Plan (My IPTV Sub USD Tiers)
-
-| Household Scenario | Recommended Plan | 12-Month USD Price |
+| Scenario on a 1-Device Plan | Does It Work Smoothly? | Why? |
 |---|---|---|
-| Single person / apartment TV | 1 Device | $64.99/yr Standard · $79.99/yr Premium |
-| Couple (living room + bedroom) | 2 Devices | $95/yr Standard · $129.99/yr Premium |
-| Family home + weekend Multiview | 3 Devices | $130/yr Standard · $159.99/yr Premium |
-| Large household (4–5 active screens) | 4 or 5 Devices | $165–$200/yr Standard · $189.99–$224.99/yr Premium |
+| Installed on Living-Room Firestick + Bedroom Apple TV + iPhone, watching **one at a time** | **Yes** | Only 1 active HTTP video socket stays open at once |
+| Living-room TV plays ESPN while bedroom TV starts HGTV | **No** (freezes / kicks) | Opens **2 concurrent server sockets** against a 1-device ceiling |
+| Watching ABC live while **recording FOX to USB/SMB in TiviMate** | **No** (requires 2+ connections) | Background DVR opens a full active download stream ([DVR slot rule](/blog/iptv-service-with-dvr)) |
+| Streaming **2 games side-by-side in TiviMate / Chillio Multiview** | **No** (requires 2+ connections) | Each visible Multiview tile opens its own independent server socket ([Multiview guide](/blog/iptv-screen)) |
 
-Still unsure whether 1 or 2 screens fits your routine? Start with our [free 24-hour 1-screen trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.) or explore full tiers on the [pricing page](/pricing).
+## Hidden Background Trap: Turning Off the TV Without Exiting the App
+
+Watch out for one tricky hardware quirk on Amazon Fire TV Sticks and Google TV boxes powered directly by wall outlets: hitting the red **TV Power button** on your Samsung/LG remote often turns the display panel off while the Firestick behind the TV **keeps streaming ESPN silently in the background**! Ten minutes later, when you open UHF on your bedroom iPad, the server still sees an active socket upstairs and blocks or loops both screens.
+
+**Quick Habit:** Always tap **Back &rarr; Home** out of live playback cleanly (or configure TiviMate's *Sleep timer / Auto stop playback when TV turns off via HDMI-CEC*) before moving to another room.
+
+## Understanding Home Wi-Fi IP Lock vs. Travel Use
+
+Most reputable multi-device providers protect shared servers with one of two anti-abuse rules when issuing 2-to-5 device credentials:
+
+1. **Same-Household Router IP Rules:** Allows 2 to 5 simultaneous TVs streaming cleanly inside one home broadband Wi-Fi LAN, yet may throttle if four unrelated city IPs try sharing one family password concurrently.
+2. **Concurrent Travel Viewing:** If one partner watches at home on Comcast Wi-Fi while you watch in a hotel room or on 5G cellular across the US ([on-the-go mobile streaming guide](/blog/on-the-go-iptv)), verify multi-location tolerance during checkout or message WhatsApp live support (`+1 (209) 755-9199`) ahead of travel.
+
+Always remember broadband math on shared Wi-Fi too: per the [FCC Broadband Speed Guide](https://www.fcc.gov/consumers/guides/broadband-speed-guide) and [Netflix per-stream bandwidth documentation](https://help.netflix.com/en/node/306), three simultaneous 1080p/4K streams consume roughly **30 to 75 Mbps** combined—so place distant bedrooms on 5 GHz mesh or MoCA 2.5 Ethernet ([home network tips](/blog/internet-speed-for-4k-iptv)).
+
+## Sizing Your Plan Cleanly (My IPTV Sub 1–5 Device USD Pricing)
+
+| Household Viewing Profile | Recommended Tier | Standard FHD/HD (12 Months) | Premium 4K UHD (12 Months) |
+|---|---|---|---|
+| **Single TV / Studio Viewer** | **1 Device** | **$64.99/yr** (`$13.99/mo`) | **$79.99/yr** (`$16.99/mo`) |
+| **Couple / Living Room + Bedroom / 1 DVR Slot** | **2 Devices** | **$95/yr** (`$25/mo`) | **$129.99/yr** (`$27.99/mo`) |
+| **Family Home + Weekend 2-Screen Multiview** | **3 Devices** | **$130/yr** (`$35/mo`) | **$159.99/yr** (`$36.99/mo`) |
+| **Busy 4-Screen Household** | **4 Devices** | **$165/yr** (`$45/mo`) | **$189.99/yr** (`$44.99/mo`) |
+| **Full Whole-Home + Kids Room Setup** | **5 Devices** | **$200/yr** (`$55/mo`) | **$224.99/yr** (`$56.99/mo`) |
+
+## Should You Buy Two Separate 1-Device Plans or One Multi-Device Plan?
+
+Notice one quick budgeting insight if two adults live at **completely separate street addresses** (for example, a parent's apartment and an adult child's house across town): buying **one 2-device plan (`$95/yr`)** triggers IP-lock conflicts if both locations stream at once on different ISPs, whereas ordering **two separate 1-device Standard logins (`$64.99/yr` each)** gives each household completely independent IP freedom and separate Favorites lists without ever locking each other out! Conversely, inside **one household Wi-Fi network**, bundling up to **5 screens** under one login cuts per-TV cost sharply.
+
+Still unsure whether 1 or 2 screens matches your evening habits? Test playback speed cleanly on one screen first using our [free 24-hour 1-screen trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.), or toggle between 1, 2, 3, 4, and 5 devices interactively on our [pricing page](/pricing). Can you upgrade from 1 screen to 2+ later on renewal? Yes—message live support when extending and all your existing TiviMate favorites remain completely intact!

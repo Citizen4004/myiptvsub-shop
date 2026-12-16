@@ -28,17 +28,44 @@ faqs:
     answer: "Inside TiviMate Settings > General > Backup data, save a `.tmb` backup file to storage before replacing your playlist."
 ---
 
-To renew an IPTV subscription without losing your custom channel groups, favorites, or EPG layout, **extend your existing username or MAC ID before expiration** rather than creating a brand-new account—and run a local settings backup inside TiviMate first just in case your server hostname changes.
+To renew an IPTV subscription without losing your custom Favorites, hidden category folders, or clean EPG alignment, **extend your existing Xtream username or MAG MAC ID before expiration** rather than requesting a completely fresh login—and export a quick local player backup first just in case your provider upgrades server hostnames.
 
-Because consumer players store favorites tied strictly to the exact playlist URL or Xtream server address, knowing when you can extend in place saves 20 minutes of re-sorting.
+Because apps like **TiviMate, UHF, Chillio, and IBO Player** tie starred channels and custom group order strictly to a specific Server URL + Username pair, spending two minutes choosing *Extend Existing Account* spares 20 minutes of manual re-sorting.
 
-## Keeping Credentials vs. Starting Fresh
+## Same-Account Extension vs. Fresh Login Credentials
 
-- **Same-Account Extension:** When you renew with the same provider and supply your existing username or MAG MAC (`00:1A:79`), the panel simply adds 30, 90, 180, or 365 days to your expiration timestamp. Your TiviMate, UHF, or IBO Player settings stay untouched.
-- **New Login / Provider Switch:** If your credentials change or you switch services, export a `.tmb` backup in TiviMate (*Settings &rarr; General &rarr; Backup data*) or use an M3U editor before deleting the old playlist.
+| Renewal Method | What Happens on the Server | Impact on Your TV App Favorites & Hidden Groups |
+|---|---|---|
+| **Extend Existing Username / MAG MAC** | Panel adds 30, 90, 180, or 365 days onto your exact credentials | **Preserves 100%** of Favorites, custom numbers, Parental PINs, & SMB DVR schedules |
+| **Brand-New Account (Same Server Host)** | New `user / pass` generated (`server.example` stays identical) | In TiviMate, edit *Xtream Codes Parameters* in-place to keep your exact Favorites |
+| **Brand-New Hostname or Provider Switch** | Completely different URL and upstream channel IDs | Requires a `.tmb` restore or fresh EPG assignment |
 
-## 3 Quick Renewal Safety Checks
+## Step-by-Step: How to Renew Smoothly Without Disruption
 
-1. **Back Up Your Player Locally:** Store your TiviMate or [Kodi PVR IPTV Simple Client](https://kodi.wiki/view/Add-on:IPTV_Simple_Client) backup file on USB or network SMB storage before making changes.
-2. **Never Renew Through Random Pop-Ups:** Always renew directly through the seller's verified billing page or official support channel (`contact@truwavetv.com` or [WhatsApp Live Chat +1 (209) 755-9199](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%0Ai%20would%20like%20to%20enquire%20about%20the%20service)), never third-party phishing links. For consumer payment safety tips, review [FTC online shopping guidance](https://consumer.ftc.gov/articles/how-avoid-scam).
-3. **Verify Expiration & Connection Count:** If you want to step up from 1 screen to 2 or 3 screens during renewal, request the connection upgrade on your order note—see all tiers on our [pricing page](/pricing) or read our [cancellation guide](/blog/how-to-cancel-iptv-subscription) if switching away from an older recurring service.
+1. **Check Your Exact Expiration Timestamp Inside Your App:** On **TiviMate**, open *Settings &rarr; Playlists &rarr; [Your Playlist] &rarr; Xtream Codes parameters* to view the exact expiration date. On **IBO Player** or **IPTV Smarters**, check *Account Info* in the top corner before game day arrives.
+2. **Back Up Your Player Layout Before Making Any Change:** Even on a routine extension, export a local backup so a power blink or typo never erases custom favorites:
+   - **TiviMate:** Open *Settings &rarr; General &rarr; Backup data* and save a `.tmb` backup onto storage or an SMB NAS share ([TiviMate optimization guide](/blog/iptv-provider-for-tivimate)).
+   - **Kodi:** Back up your addon config directory per [Kodi PVR IPTV Simple Client documentation](https://kodi.wiki/view/Add-on:IPTV_Simple_Client).
+3. **Request Renewal Using Your Existing Username or Email:** When placing a 1, 3, 6, or 12-month renewal via WhatsApp ([+1 (209) 755-9199](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%0Ai%20would%20like%20to%20enquire%20about%20the%20service)) or checkout, clearly mention **"Renew existing line [your username or email]"** so the billing desk extends your exact slot instead of spinning up an unrelated secondary profile.
+4. **Update Playlist + EPG Manually After Extending:** Once confirmation arrives, tap *Update playlist* once inside TiviMate or restart IBO Player to sync the refreshed expiration timestamp locally.
+
+## Updating Plans During Renewal (Adding Screens or Switching to 4K)
+
+Renewing is the easiest moment to tailor your plan without resetting devices:
+
+- **Adding More TVs (Upgrading from 1 Device to 2–5 Screens):** Ask support to bump your simultaneous socket quota during extension. All previously signed-in bedrooms stay logged in—they can simply stream concurrently now! Compare rates across **Standard** and **Premium 4K** on our [1-to-5 device pricing page](/pricing).
+- **Switching From Standard FHD to Premium 4K UHD:** If upgrading tiers moves your account to an expanded +33K/+120K VOD cluster with a slightly updated server URL, simply swap the Server URL & credentials cleanly inside *Xtream Codes parameters* (without deleting the old playlist first if channel group IDs align).
+
+## 3 Critical Renewal Security Habits
+
+- **Never Click Random "Expired Subscription" Email Pop-Ups:** Always initiate renewals through your provider's official domain or direct verified support channel (`contact@truwavetv.com` or official WhatsApp). Review [FTC online payment safety advice](https://consumer.ftc.gov/articles/how-avoid-scam) if any third-party site demands urgent gift-card payments.
+- **Avoid Automatic Recurring Contracts If Moving Providers:** Non-recurring prepaid plans give complete flexibility to renew 1 month (`$13.99–$16.99`) or save 60% annually (`$64.99–$79.99`) strictly when *you* decide. Looking to leave an auto-billed legacy app cleanly first? Follow our [general IPTV cancellation guide](/blog/how-to-cancel-iptv-subscription).
+## Troubleshooting "Login Expired" Right After Renewing
+
+Occasionally a viewer sends a renewal payment minutes after expiration and still sees `"Expired"` or `HTTP 403` when opening a channel. Fix that in 60 seconds without panic:
+
+- **Tap Update Playlist Manually (`TiviMate` / `UHF`):** Streaming apps cache old panel expiration responses locally for hours unless forced to re-authenticate—run *Settings &rarr; Playlists &rarr; Update playlist* once cleanly.
+- **Verify New Credentials Only If You Upgraded Clusters:** Wait two minutes after WhatsApp/email confirmation to confirm whether your existing login remained identical or moved onto a dedicated Premium 4K host, then update strictly the changed field without deleting Favorites.
+- **Power-Cycle Firestick or Force-Close App Cache:** Unplugging wall power for 10 seconds clears stubborn cached sockets cleanly.
+
+Review current 1, 3, 6, and 12-month renewal discounts on our [pricing page](/pricing), or message WhatsApp live support ([+1 (209) 755-9199](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%0Ai%20would%20like%20to%20enquire%20about%20the%20service)) whenever you want to extend an active line or add extra rooms.
