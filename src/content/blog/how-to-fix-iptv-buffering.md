@@ -70,6 +70,14 @@ If buffering strikes exclusively between 7 PM and 11 PM while daytime 4K plays f
 
 If someone in another room opens your 1-device subscription while you are watching, both streams will loop, freeze, or drop with an authorization error. Check our [multi-device guide](/blog/how-many-devices-one-iptv-subscription) if you need 2 to 5 concurrent connections.
 
-## 10. Test a Backup Stream or Lower Resolution Feed
+## 10. Test a Backup Stream, Format Switch, or Resolution Step-Down
 
-If one specific live PPV channel buffers while every other HD channel runs cleanly, the bottleneck is at that broadcast feed's origin rather than your home router. Switch to the alternate 1080p or 720p backup feed listed in the same category, or live chat on WhatsApp at [+1 (209) 755-9199](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%0Ai%20would%20like%20to%20enquire%20about%20the%20service) for help.
+If one specific live PPV event buffers while every other HD channel runs smoothly, the congestion sits at that individual broadcast encoder rather than your home router. Immediately apply two rapid tweaks:
+- **Try an Alternate Feed:** Switch to the secondary `1080p60 Backup` or alternate network feed listed inside the same category.
+- **Swap Between `MPEG-TS (.ts)` and `HLS (.m3u8)`:** Inside Xtream settings in **TiviMate**, **UHF**, or **Smarters**, toggling output stream container to **HLS** lets adaptive HTTP segment requests recover smoothly across noisy ISP hops. Still stuck? Reach out on WhatsApp live chat at [+1 (209) 755-9199](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%0Ai%20would%20like%20to%20enquire%20about%20the%20service) for direct help.
+
+## How to Prove Immediately Whether Your Home ISP or the Server Is at Fault
+
+Before tearing apart router cables, spend 90 seconds isolating the culprit cleanly:
+1. Temporarily disconnect your TV box from home Wi-Fi and connect it to your smartphone's **5G / LTE cellular hotspot** (just for three minutes of testing). If the exact frozen channel immediately streams smoothly over cell data, you proved an **ISP route bottleneck, DNS block, or local Wi-Fi interference** inside your living room ([ISP throttling diagnostic](/blog/can-internet-provider-block-iptv)).
+2. Conversely, open the stream in desktop **VLC Media Player** and press **`Ctrl+J` / `Cmd+I`** to check live `Input Bitrate` versus `Lost Frames` ([source bandwidth inspection guide](/blog/how-to-check-bandwidth-of-iptv-provider-source)).

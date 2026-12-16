@@ -68,5 +68,14 @@ Allow 30 to 60 seconds for channels and your Electronic Program Guide to finish 
 
 ## Common Firestick Setup Errors & Fixes
 
-- **"App not installed" or parsing error:** Confirm at least 500 MB of free space under *Settings &rarr; Applications &rarr; Manage Installed Applications* and verify you downloaded an Android TV / ARMv7 APK compatible with Fire OS.
-- **Playback freezes on 4K channels:** Move from 2.4 GHz to 5 GHz Wi-Fi or attach an Amazon Ethernet adapter, and consult our [buffering troubleshooting guide](/blog/how-to-fix-iptv-buffering).
+- **"App not installed" or parsing error:** Confirm at least 500 MB–1 GB of free internal flash storage under *Settings &rarr; Applications &rarr; Manage Installed Applications* (Fire TV Stick Lite/HD ships with tight 8 GB total flash) and verify you downloaded an Android TV / `armeabi-v7a` APK compatible with Fire OS rather than a phone-only arm64 build.
+- **Downloader fails to write storage or doesn't prompt Install:** Return cleanly to *My Fire TV &rarr; Developer Options &rarr; Install Unknown Apps* and verify **Downloader** sits explicitly toggled **ON** (Fire OS 8 asks you per individual installer app rather than one global switch).
+- **Playback freezes on 4K or 60fps Sunday NFL channels:** Move off crowded 2.4 GHz onto 5 GHz/6 GHz Wi-Fi, connect via a $15 USB OTG Gigabit Ethernet adapter, and consult our [10-step buffering troubleshooting guide](/blog/how-to-fix-iptv-buffering).
+- **Avoid Random APK Mirrors:** Always verify installer sources rather than blindly installing third-party `"Free Unlocked TV"` clones—check our [Firestick app safety checklist](/blog/how-safe-are-subscription-iptv-apps-on-firestick).
+
+## Bonus Optimization Tips After First Login
+
+1. **Hide Unused Foreign Folders Immediately:** Inside TiviMate, long-press any non-English region &rarr; *Manage Groups &rarr; Hide group*, speeding up guide syncing 3x and freeing cache memory.
+2. **Back Out Cleanly Instead of Only Pressing TV Power:** Tapping **Home** stops active video sockets on a Firestick powered from a wall brick so bedroom TVs never collide on 1-device accounts ([multi-device rules](/blog/how-many-devices-one-iptv-subscription)).
+3. **Never Power 4K Sticks Off Low-Amp TV USB Ports:** Always plug into the included Amazon AC wall adapter so power dips don't drop Wi-Fi radios mid-game or cause sudden boot loops during 4K sports.
+4. **Upgrade Your Clicker With HDMI-CEC:** Enable HDMI-CEC inside Fire TV *Display & Sounds* if family members want to type 0–9 channel digits straight from their existing TV remote ([universal remote guide](/blog/universal-remote-for-iptv)).

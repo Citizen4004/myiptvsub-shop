@@ -72,4 +72,10 @@ Resolution alone does not guarantee smooth live television. Fast-moving basketba
 
 ## 6. Compare Against Your Current Cable Statement
 
-Before deciding, pull your most recent cable statement and add up the base package, Broadcast TV Fee, Regional Sports Surcharge, and monthly set-top box rentals. Our [12-month IPTV vs. cable cost breakdown](/compare/iptv-vs-cable) shows why a 2-TV US household frequently saves over $1,300 per year by switching.
+Before deciding, pull your most recent cable statement and add up the base package, Broadcast TV Fee (`$15–$25/mo`), Regional Sports Surcharge (`$8–$18/mo`), and monthly set-top box rentals (`$10–$15/mo`). Extensive bill research by Consumer Reports shows hidden fees alone average **$450 per year**. Our [12-month IPTV vs. cable cost breakdown](/compare/iptv-vs-cable) shows why a 2-TV US household frequently saves over $1,300 per year by switching.
+
+## 7. Test Support Responsiveness & Local Metro Channels First
+
+Before choosing a 1-month or 12-month tier, send one real pre-purchase question via email (`contact@truwavetv.com`) or WhatsApp Live Chat ([+1 (209) 755-9199](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%0Ai%20would%20like%20to%20enquire%20about%20the%20service)) asking specifically about your hometown CBS/NBC/ABC/FOX affiliates or exact TV model (Samsung IBO Player vs. Firestick TiviMate). A quick, knowledgeable human response beats generic automated chat widgets every time—and if you run a hybrid rural home, check our [HDHomeRun OTA antenna guide](/blog/hdhomerun-iptv) alongside our [IPTV scam checklist](/blog/iptv-scams) to stay completely protected.
+
+Ready to run all seven checks on your own hardware tonight? Browse full [US & sports channel categories](/channels), compare transparent [1–5 device plans](/pricing), or request a no-card [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).
