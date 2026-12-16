@@ -19,6 +19,13 @@ ctaLabel: "Explore 100K–120K+ VOD Titles"
 ctaHref: "/channels"
 ctaNote: "See what live channels and on-demand movie libraries come bundled with My IPTV Sub."
 imageAlt: "iptv video on demand movie library on living room smart TV"
+quickSummary: "IPTV Video on Demand (VOD) delivers large MP4/MKV movie and TV series catalogs via file-based HTTP playback with pause, resume, and subtitles—and using Xtream Codes or setting VLC as an external VOD player fixes silent DTS/Atmos codec errors on older TVs."
+whoThisIsFor: "This guide is for US subscribers browsing 100K+ VOD catalogs or fixing silent audio tracks inside TiviMate on budget TV boxes."
+faqs:
+  - question: "Why do some 4K VOD movies play picture with silent audio on older TV sticks?"
+    answer: "Many cinema VOD files carry Dolby TrueHD or DTS-HD audio tracks that budget boxes lack hardware licenses to decode—setting VLC as TiviMate's external VOD player fixes this immediately."
+  - question: "Should I browse VOD libraries using M3U or Xtream Codes?"
+    answer: "Use Xtream Codes API whenever supported because `get_vod_categories` loads organized posters, summaries, and episode folders cleanly instead of one giant M3U list."
 ---
 
 **IPTV Video on Demand (VOD)** lets you browse and stream tens of thousands of movies and full television series episodes anytime—packaged inside your Xtream Codes login with TMDB posters, plot summaries, and season folders—and streams like standard on-demand MP4 or MKV files rather than continuous live TV broadcasts.

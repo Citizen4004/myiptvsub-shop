@@ -19,6 +19,13 @@ ctaLabel: "Get M3U & XMLTV Credentials"
 ctaHref: "https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial."
 ctaNote: "Every My IPTV Sub trial and plan includes an M3U Plus URL and XMLTV guide compatible with Threadfin."
 imageAlt: "plex for iptv live tv and dvr interface using Threadfin tuner"
+quickSummary: "Because Plex cannot load M3U links natively, install Threadfin (port 34400) as a virtual HDHomeRun tuner, trim your M3U playlist below Plex's ~450–480 channel limit, map your XMLTV guide, and connect it inside Plex Live TV & DVR (Plex Pass required)."
+whoThisIsFor: "This server walkthrough is for Plex Media Server owners with Plex Pass who want unified live TV and DVR inside Roku, Apple TV, Smart TV, and mobile Plex apps."
+faqs:
+  - question: "Do I need Plex Pass to watch M3U IPTV inside Plex?"
+    answer: "Yes. Plex's Live TV & DVR tuner feature requires an active Plex Pass subscription alongside your Threadfin (or legacy xTeVe) virtual tuner proxy."
+  - question: "How many channels should I keep in Threadfin for Plex Live TV?"
+    answer: "Keep your filtered M3U under 450 active channels (Plex struggles above ~480 mapped channels) and enable Threadfin's FFmpeg/VLC stream buffer for smoother playback."
 ---
 
 **Plex does not accept M3U links directly**, so using **Plex for IPTV** requires running a lightweight virtual tuner proxy—**Threadfin** (the actively maintained fork of xTeVe)—which ingests your M3U playlist and XMLTV EPG and presents itself to Plex Live TV &amp; DVR like a physical HDHomeRun tuner.

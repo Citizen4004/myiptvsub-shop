@@ -19,6 +19,13 @@ ctaLabel: "See Multi-Device Travel Plans"
 ctaHref: "/pricing"
 ctaNote: "Add extra connections so family at home and your travel stick never clash."
 imageAlt: "on the go iptv setup on laptop and travel streaming stick"
+quickSummary: "Stream IPTV reliably in US hotels, Airbnbs, and RVs on a pocket Firestick, iPad, or laptop by keeping connections under your screen limit (upgrading to 2+ devices if family watches at home), clearing captive portals via Silk/travel router, and verifying no home IP lock."
+whoThisIsFor: "This travel setup guide is for frequent US travelers packing a streaming stick or tablet who want smooth playback on restricted hotel Wi-Fi or mobile hotspots."
+faqs:
+  - question: "How do I log into Marriott or Hilton Wi-Fi captive portals on a Firestick?"
+    answer: "Fire OS opens a mini Silk browser login screen automatically 10–20 seconds after joining hotel Wi-Fi, or you can use a pocket GL.iNet travel router to create a private 5 GHz room Wi-Fi network."
+  - question: "What happens if I stream on the road on a 1-device plan while family watches at home?"
+    answer: "Both streams clash and buffer—upgrade to 2+ connections and confirm multi-IP roaming is allowed if another person watches from home simultaneously."
 ---
 
 Using **IPTV on the go** while traveling across the United States works seamlessly on a pocket Firestick, iPad, or laptop—provided you **avoid exceeding your simultaneous screen limit while someone watches at home, handle hotel Wi-Fi captive portals properly, and confirm your account isn't locked to a single home IP**.

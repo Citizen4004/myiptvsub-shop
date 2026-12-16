@@ -19,6 +19,8 @@ ctaLabel: "Read Our Service Disclaimer"
 ctaHref: "/disclaimer"
 ctaNote: "Review My IPTV Sub's player compatibility and service terms."
 imageAlt: "is iptv legal in us guide for American streaming households"
+quickSummary: "IPTV transport itself is 100% legal in the US and powers YouTube TV, Sling, Pluto TV, and hotel networks; copyright compliance depends on whether the provider licenses its channels, while federal 18 U.S.C. § 2319C targets commercial illicit operators."
+whoThisIsFor: "This explainer is for US viewers checking federal copyright boundaries, empty player app legality, and safe hardware hygiene in 2026."
 faqs:
   - question: "Is IPTV technology itself illegal in the United States?"
     answer: "No. IPTV is a neutral network transport method used legally by YouTube TV, Hulu + Live TV, Pluto TV, and hotel/campus television systems."

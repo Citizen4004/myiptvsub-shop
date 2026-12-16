@@ -19,6 +19,13 @@ ctaLabel: "See Recommended Streaming Boxes"
 ctaHref: "/blog/best-android-tv-box-for-iptv"
 ctaNote: "Compare inexpensive $20–$50 Android/Google TV devices that run TiviMate natively on any Roku TV."
 imageAlt: "iptv service for roku casting and streaming stick setup"
+quickSummary: "Roku OS bans third-party APK sideloading and regularly removes M3U/Xtream players from the Roku Channel Store—so running IPTV on a Roku TV requires phone casting (Web Video Caster/AirPlay), Plex + Threadfin, or plugging a $20–$40 Firestick or Onn 4K stick into HDMI."
+whoThisIsFor: "This guide is for US Roku TV and Roku stick owners wondering why TiviMate won't appear in the Roku store and looking for working 2026 workarounds."
+faqs:
+  - question: "Can I install TiviMate or IPTV Smarters Pro directly on a Roku TV?"
+    answer: "No. Roku restricts Channel Store apps and blocks sideloading, so TiviMate and Smarters do not run natively on Roku OS."
+  - question: "What is the best workaround for watching IPTV on a Roku TV?"
+    answer: "Plugging an inexpensive $20–$40 Walmart Onn 4K or Fire TV Stick into a spare HDMI port on your Roku TV gives native TiviMate EPG grids without replacing your screen."
 ---
 
 **Roku does not support native IPTV apps like TiviMate or IPTV Smarters Pro**, because Roku OS blocks third-party APK sideloading and regularly purges M3U/Xtream players under [Roku Channel Store policies](https://developer.roku.com/docs/developer-program/certification/certification.md). To watch IPTV on a Roku TV or stick, you must **cast from a phone/iPad, bridge M3U through Plex + Threadfin, or plug a $20–$40 Firestick or Onn 4K box into an HDMI port**.

@@ -21,6 +21,8 @@ ctaLabel: "Try Xtream Codes Free (24h)"
 ctaHref: "https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial."
 ctaNote: "Every My IPTV Sub trial and plan includes both Xtream Codes API and M3U Plus credentials."
 imageAlt: "m3u vs xtream codes setup on smart TV media player"
+quickSummary: "Use Xtream Codes API (`player_api.php`) on modern TV apps like TiviMate, UHF, Chillio, and Smarters for faster loading, structured VOD artwork, and automatic EPG sync; use flat M3U URLs only for VLC desktop, Plex proxies, or playlist editors."
+whoThisIsFor: "This technical comparison is for US subscribers looking at welcome credentials and wondering which login format to enter into their TV or laptop app."
 faqs:
   - question: "Is Xtream Codes an IPTV service or a login format?"
     answer: "Xtream Codes refers to an API authentication format (Server URL, Username, and Password) used by IPTV players to fetch channels, VOD categories, and EPG schedules dynamically—it is not a channel provider itself."

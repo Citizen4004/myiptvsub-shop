@@ -19,6 +19,13 @@ ctaLabel: "Check 2-Device DVR Plans"
 ctaHref: "/pricing"
 ctaNote: "Recording one channel while watching another live requires 2+ simultaneous connections."
 imageAlt: "iptv service with dvr scheduled recording menu on smart TV"
+quickSummary: "Record live IPTV locally onto a USB/SMB drive using TiviMate Premium or Sparkle TV, centrally via Channels DVR or Plex Pass + Threadfin, or rely on server-side Catch-Up TV—keeping in mind every background DVR recording uses 1 active simultaneous connection."
+whoThisIsFor: "This guide is for US sports and news viewers planning local USB DVR setups on Firestick or Android TV and sizing their connection tier."
+faqs:
+  - question: "Does recording a show in TiviMate count against my simultaneous screen limit?"
+    answer: "Yes. Any active DVR recording opens a live download stream from the server, so watching one channel while recording another requires at least a 2-device plan."
+  - question: "How much USB storage does recording 1080p60 IPTV use per hour?"
+    answer: "Plan for roughly 4.5 GB of USB/NAS storage per hour of 1080p60 recording—or use server-side Catch-Up TV where available to save local drive space."
 ---
 
 **Yes—you can record live IPTV like a traditional DVR**, either locally onto a USB drive or network folder using **TiviMate Premium / Sparkle TV**, through a dedicated home server like **Channels DVR or Plex Pass + Threadfin**, or automatically on the server side via **Catch-Up TV**—provided your plan allows enough simultaneous connections.

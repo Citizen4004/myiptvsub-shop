@@ -21,6 +21,8 @@ ctaLabel: "Compare 1–5 Device USD Plans"
 ctaHref: "/pricing"
 ctaNote: "See exact 1, 3, 6, and 12-month USD rates for 1 to 5 simultaneous screens."
 imageAlt: "cable tv iptv living room comparison on 4K TV"
+quickSummary: "Switching a two-TV US home from traditional coax cable ($1,355–$1,920+/yr with hidden Broadcast, RSN, and box rental fees) to a 2-device annual prepaid IPTV plan ($95–$129.99/yr) typically saves $1,300 to $1,800 per year when you already pay for broadband."
+whoThisIsFor: "This itemized cost and trade-off comparison is for US cable households calculating 12-month savings alongside internet reliability and broadcast delay considerations."
 faqs:
   - question: "How much can a typical US household save by switching from cable TV to IPTV?"
     answer: "A two-TV US household paying $125 to $165/month for cable typically spends $1,500 to $1,980 per year. Switching to a 2-device annual IPTV plan ($95/year Standard or $129.99/year Premium) cuts television expenses by roughly $1,370 to $1,885 annually, assuming you already pay for home broadband."

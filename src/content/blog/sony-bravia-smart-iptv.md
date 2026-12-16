@@ -19,6 +19,13 @@ ctaLabel: "Follow Android / Google TV Steps"
 ctaHref: "/setup-guide/iptv-android"
 ctaNote: "Modern Sony Bravia sets run Google TV natively—sign into TiviMate or Sparkle TV in 8 minutes."
 imageAlt: "sony bravia smart iptv running Google TV player apps"
+quickSummary: "Every 2015–2026 Sony Bravia TV runs Android TV or Google TV natively, letting you install TiviMate, Sparkle TV, Televizo, or VLC straight from the built-in Google Play Store without sideloading—while older pre-2015 Linux sets just need an HDMI stick."
+whoThisIsFor: "This TV setup guide is for Sony Bravia owners activating IPTV directly through Google Play and maximizing 5 GHz Wi-Fi or Ethernet stability."
+faqs:
+  - question: "Do Sony Bravia TVs support TiviMate without Downloader sideloading?"
+    answer: "Yes. Unlike Samsung Tizen and LG webOS, 2015–2026 Sony Bravia models run Android TV / Google TV natively with TiviMate and Sparkle TV available right in Google Play."
+  - question: "Is Sony Bravia's 100 Mbps Ethernet port fast enough for 4K IPTV?"
+    answer: "Yes. Even though most Smart TV LAN ports top out at 100 Mbps instead of Gigabit, a single 25 Mbps 4K HEVC stream runs smoothly over wired Ethernet—though 5 GHz Wi-Fi or an Onn 4K Pro can speed up old 2015–2017 TV menus."
 ---
 
 Unlike Samsung (Tizen) and LG (webOS), **all 2015–2026 Sony Bravia smart TVs run Android TV or Google TV natively**—meaning you can open the built-in **Google Play Store directly on your Sony TV** and install **TiviMate, Sparkle TV, Televizo, or VLC** with zero sideloading or external hardware required.
