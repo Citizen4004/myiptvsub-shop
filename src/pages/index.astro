@@ -65,15 +65,19 @@ const homeFaqs = [
   },
 ];
 
-const productSchema = {
+const serviceSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Product',
+  '@type': 'Service',
+  serviceType: 'IPTV Streaming Subscription',
   name: 'My IPTV Sub USA 4K Subscription',
   description:
-    'Prepaid 4K IPTV streaming subscription for US households with 34,000+ live channels, 220,000+ VOD titles, EPG guide, and 1 to 5 device options.',
-  brand: {
-    '@type': 'Brand',
-    name: SITE.brandName,
+    'Prepaid Standard (+17K FHD/HD channels) and Premium (+33K 4K UHD channels) IPTV streaming plans for US households across 1 to 5 devices.',
+  provider: {
+    '@id': `${SITE.domain}/#organization`,
+  },
+  areaServed: {
+    '@type': 'Country',
+    name: SITE.country,
   },
   offers: {
     '@type': 'AggregateOffer',
@@ -104,7 +108,7 @@ const faqSchema = {
   description="Stream 33,000+ live channels and 120,000+ movies & series across 1 to 5 devices with Standard (from $13.99/mo) and Premium 4K (from $16.99/mo) plans."
   keywords="iptv usa subscription, 4k iptv usa, iptv service usa, iptv subscription plans"
   canonicalPath="/"
-  schemas={[productSchema, faqSchema]}
+  schemas={[serviceSchema, faqSchema]}
 >
   <!-- Hero Section -->
   <section class="wrap pt-8 pb-12 md:pt-12 md:pb-16">

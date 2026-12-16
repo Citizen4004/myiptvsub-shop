@@ -38,13 +38,15 @@ const pricingFaqs = [
 
 const serviceList: ServiceTierId[] = ['standard', 'premium'];
 
-const productSchema = {
+const serviceSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Product',
+  '@type': 'Service',
+  serviceType: 'IPTV Streaming Subscription',
   name: 'My IPTV Sub Standard & Premium Subscription Plans',
   description:
     'Prepaid 1 to 5 device Standard (+17K FHD/HD channels) and Premium (+33K 4K UHD channels) IPTV plans in USD for 1, 3, 6, or 12 months.',
-  brand: { '@type': 'Brand', name: SITE.brandName },
+  provider: { '@id': `${SITE.domain}/#organization` },
+  areaServed: { '@type': 'Country', name: SITE.country },
   offers: serviceList.flatMap((serviceId) =>
     DEVICE_COUNTS.flatMap((conn) =>
       PLAN_DURATIONS.map((dur) => ({
@@ -65,7 +67,7 @@ const productSchema = {
   description="Compare Standard (from $13.99) and Premium 4K (from $16.99) IPTV plans for 1 to 5 devices in USD. Direct WhatsApp activation, M3U/MAG support, and 7-day refund."
   keywords="standard iptv plan, premium 4k iptv plan, multi device iptv pricing, my iptv sub pricing"
   canonicalPath="/pricing"
-  schemas={[buildBreadcrumbSchema(crumbs), productSchema]}
+  schemas={[buildBreadcrumbSchema(crumbs), serviceSchema]}
 >
   <section class="wrap pt-8 pb-4">
     <Breadcrumbs items={crumbs} />
