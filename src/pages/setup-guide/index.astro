@@ -1,12 +1,93 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs, { buildBreadcrumbSchema } from '../../components/Breadcrumbs.astro';
+import FaqAccordion from '../../components/FaqAccordion.astro';
 import BottomCta from '../../components/BottomCta.astro';
 import { DEVICE_GUIDES, SITE } from '../../data/site';
 
 export const prerender = true;
 
 const crumbs = [{ name: 'Home', href: '/' }, { name: 'Setup Guides' }];
+
+const deviceComparison = [
+  {
+    platform: 'Firestick & Fire TV',
+    apps: 'TiviMate, IPTV Smarters Pro',
+    login: 'Xtream Codes API',
+    time: '10 minutes',
+    href: '/setup-guide/iptv-firestick',
+  },
+  {
+    platform: 'Samsung & LG Smart TV',
+    apps: 'IBO Player, SmartOne IPTV',
+    login: 'MAC Address Pairing + M3U',
+    time: '10 minutes',
+    href: '/setup-guide/iptv-smart-tv',
+  },
+  {
+    platform: 'Apple TV (tvOS)',
+    apps: 'UHF, Chillio, IPTVX',
+    login: 'Xtream Codes API',
+    time: '8 minutes',
+    href: '/setup-guide/iptv-apple-tv',
+  },
+  {
+    platform: 'Android TV & Phones',
+    apps: 'TiviMate, Sparkle TV, Televizo',
+    login: 'Xtream Codes API',
+    time: '8 minutes',
+    href: '/setup-guide/iptv-android',
+  },
+  {
+    platform: 'iPhone & iPad (iOS)',
+    apps: 'UHF, Smarters Player Lite, Chillio',
+    login: 'Xtream Codes + AirPlay',
+    time: '6 minutes',
+    href: '/setup-guide/iptv-iphone-ipad',
+  },
+  {
+    platform: 'Windows & Mac',
+    apps: 'VLC Media Player, Chillio',
+    login: 'M3U Plus URL / Xtream',
+    time: '6 minutes',
+    href: '/setup-guide/iptv-windows-mac',
+  },
+  {
+    platform: 'Infomir MAG Box',
+    apps: 'Built-in Stalker Portal',
+    login: '00:1A:79 MAC + Portal URL',
+    time: '5 minutes',
+    href: '/setup-guide/iptv-mag-box',
+  },
+];
+
+const setupFaqs = [
+  {
+    question: 'Do I have to pay separately for IPTV player apps?',
+    answer: 'VLC, Downloader, Smarters Player Lite, and core free versions of major players cost $0. Optional pro upgrades such as TiviMate Premium or Smart TV player MAC licenses (IBO Player, SmartOne) are one-time or low annual fees charged directly by the independent app developer.',
+  },
+  {
+    question: 'Should I choose Xtream Codes API or M3U Plus when logging in?',
+    answer: 'Choose Xtream Codes API on Firestick, Android TV, Apple TV, and iOS whenever supported—it splits Live TV, VOD movies, series, and EPG into structured folders faster than raw M3U playlists. Use M3U URLs for VLC desktop playback or Smart TV web portals.',
+  },
+  {
+    question: 'Can I install my login on multiple TVs at home?',
+    answer: 'Yes. You may install your player app on several TVs or phones, while your plan’s simultaneous connection limit (1 to 5 devices) determines how many screens can stream at the exact same moment.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: setupFaqs.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer,
+    },
+  })),
+};
 ---
 
 <BaseLayout
@@ -14,17 +95,20 @@ const crumbs = [{ name: 'Home', href: '/' }, { name: 'Setup Guides' }];
   description="Step-by-step IPTV setup guides for Amazon Firestick, Samsung and LG Smart TVs, Apple TV, Android TV, iPhone, Windows, Mac, and Infomir MAG boxes."
   keywords="iptv setup guide, firestick iptv setup, smart tv iptv setup, apple tv iptv"
   canonicalPath="/setup-guide"
-  schemas={[buildBreadcrumbSchema(crumbs)]}
+  schemas={[buildBreadcrumbSchema(crumbs), faqSchema]}
 >
   <section class="wrap pt-8 pb-12">
     <Breadcrumbs items={crumbs} />
     <div class="max-w-3xl">
       <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Step-by-Step Walkthroughs</span>
       <h1 class="font-display text-4xl md:text-5xl font-extrabold text-[var(--color-ink)] mt-1">
-        IPTV Setup Guides for Every Device
+        IPTV Setup Guides for Smart TVs, Firestick &amp; Mobile Apps
       </h1>
       <p class="mt-3 text-base md:text-lg text-[var(--color-muted)] leading-relaxed">
-        Most devices take between 5 and 10 minutes from install to live playback. Pick your screen below for exact app recommendations, login steps, and troubleshooting tips.
+        These 7 device guides walk through app installation, Xtream Codes or M3U/MAC login entry, EPG loading, and buffer tuning in 5 to 10 minutes across Firestick, Samsung and LG Smart TVs, Apple TV, Android TV, iOS, Windows/Mac, and Infomir MAG boxes.
+      </p>
+      <p class="mt-3 text-sm sm:text-base text-[var(--color-ink)] bg-white border border-[var(--color-edge)] rounded-xl px-4 py-3 leading-relaxed">
+        <strong class="font-bold text-[var(--color-blue)]">Who this is for:</strong> New US IPTV subscribers setting up a 24-hour free trial or paid 1&ndash;5 device subscription on living-room TVs, streaming sticks, laptops, or phones without rented cable hardware.
       </p>
       <div class="mt-6 flex flex-wrap gap-3">
         <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="btn-coral px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
@@ -51,22 +135,73 @@ const crumbs = [{ name: 'Home', href: '/' }, { name: 'Setup Guides' }];
       ))}
     </div>
 
+    <!-- Device Compatibility Table -->
     <div class="card-surface p-6 md:p-8 bg-white mt-10">
-      <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-3">What you need before starting on any device</h2>
-      <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-[var(--color-muted)]">
-        <li class="rounded-xl bg-[var(--color-surface-2)] p-4">
-          <strong class="block text-[var(--color-ink)] mb-1">1. Activation email</strong>
-          Your Xtream Codes username, password, and server URL (or M3U / MAC portal).
-        </li>
-        <li class="rounded-xl bg-[var(--color-surface-2)] p-4">
-          <strong class="block text-[var(--color-ink)] mb-1">2. Steady broadband</strong>
-          10 Mbps for Full HD or 25 Mbps for 4K UHD over Ethernet or 5 GHz Wi-Fi.
-        </li>
-        <li class="rounded-xl bg-[var(--color-surface-2)] p-4">
-          <strong class="block text-[var(--color-ink)] mb-1">3. A compatible player app</strong>
-          TiviMate, IPTV Smarters Pro, UHF, IBO Player, or VLC depending on your OS.
-        </li>
-      </ul>
+      <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-2">
+        Device Compatibility &amp; Player Apps at a Glance
+      </h2>
+      <p class="text-sm text-[var(--color-muted)] mb-5">
+        Compare recommended player apps, login formats, and setup duration across all 7 supported platforms. Check <a href="/4k-iptv" class="text-[var(--color-blue)] font-semibold hover:underline">4K streaming specs</a> before configuring a UHD screen.
+      </p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-[var(--color-edge)] text-[var(--color-ink)]">
+              <th class="py-3 pr-4 font-display">Device Platform</th>
+              <th class="py-3 px-4 font-display">Recommended Apps</th>
+              <th class="py-3 px-4 font-display">Login Method</th>
+              <th class="py-3 pl-4 font-display">Setup Time</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--color-edge)] text-[var(--color-muted)]">
+            {deviceComparison.map((row) => (
+              <tr>
+                <td class="py-3 pr-4 font-semibold text-[var(--color-blue)]">
+                  <a href={row.href} class="hover:underline">{row.platform}</a>
+                </td>
+                <td class="py-3 px-4">{row.apps}</td>
+                <td class="py-3 px-4">{row.login}</td>
+                <td class="py-3 pl-4 whitespace-nowrap">{row.time}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-10">
+      <div class="card-surface p-6 md:p-8 bg-white">
+        <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-3">What you need before starting on any device</h2>
+        <ul class="space-y-3 text-sm text-[var(--color-muted)]">
+          <li class="rounded-xl bg-[var(--color-surface-2)] p-4">
+            <strong class="block text-[var(--color-ink)] mb-1">1. Activation credentials</strong>
+            Your Xtream Codes username, password, and server URL (or M3U / MAC portal) delivered after WhatsApp request or checkout.
+          </li>
+          <li class="rounded-xl bg-[var(--color-surface-2)] p-4">
+            <strong class="block text-[var(--color-ink)] mb-1">2. Steady broadband</strong>
+            10 Mbps for Full HD (1080p) or 25+ Mbps for 4K UHD over Cat6 Ethernet or 5 GHz Wi-Fi.
+          </li>
+          <li class="rounded-xl bg-[var(--color-surface-2)] p-4">
+            <strong class="block text-[var(--color-ink)] mb-1">3. A compatible player app</strong>
+            TiviMate, IPTV Smarters Pro, UHF, IBO Player, or VLC depending on your operating system.
+          </li>
+        </ul>
+      </div>
+
+      <div class="card-surface p-6 md:p-8 bg-white">
+        <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-3">Post-install tuning checklist</h2>
+        <ul class="space-y-2.5 text-sm text-[var(--color-muted)] list-disc pl-5">
+          <li>Allow 30&ndash;60 seconds on first launch for the full channel lineup and EPG TV guide to sync.</li>
+          <li>Set playback buffer size to Normal or Medium inside player settings for live sports stability.</li>
+          <li>Keep concurrent streams within your tier limit (1 to 5 screens) to prevent stream drops.</li>
+          <li>Message <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] font-semibold hover:underline">WhatsApp live chat ({SITE.phoneDisplay})</a> or visit our <a href="/contact" class="text-[var(--color-blue)] font-semibold hover:underline">Contact page</a> if your TV needs portal troubleshooting.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-12 max-w-4xl">
+      <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-4">Device Setup FAQ</h2>
+      <FaqAccordion items={setupFaqs} idPrefix="setup-index-faq" />
     </div>
   </section>
   <BottomCta />

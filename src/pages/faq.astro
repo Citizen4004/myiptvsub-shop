@@ -76,7 +76,7 @@ const sections = [
     items: [
       {
         question: 'How do I reach customer support?',
-        answer: `You can call or text ${SITE.phoneDisplay}, email ${SITE.email}, or open a ticket on our Contact page 24 hours a day.`,
+        answer: `You can reach our 24/7 WhatsApp live chat at ${SITE.phoneDisplay} from our Contact page anytime for device setup, trial requests, channel checks, or billing questions.`,
       },
     ],
   },
@@ -111,10 +111,13 @@ const faqSchema = {
     <Breadcrumbs items={crumbs} />
     <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Help Center</span>
     <h1 class="font-display text-4xl md:text-5xl font-extrabold text-[var(--color-ink)] mt-1">
-      IPTV USA Frequently Asked Questions
+      IPTV USA FAQ: Plans, Setup, Streaming &amp; Support
     </h1>
-    <p class="mt-3 text-base md:text-lg text-[var(--color-muted)]">
-      Straight answers about pricing in USD, our 24-hour trial, device compatibility, and troubleshooting. Still need a hand? <a href="/contact" class="text-[var(--color-blue)] font-semibold hover:underline">Contact our team</a> or live chat on WhatsApp at <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] font-semibold hover:underline">{SITE.phoneDisplay}</a>.
+    <p class="mt-3 text-base md:text-lg text-[var(--color-muted)] leading-relaxed">
+      This FAQ answers common questions about My IPTV Sub&rsquo;s prepaid USD pricing ($13.99&ndash;$224.99), 24-hour WhatsApp free trials, supported TV and mobile apps, 5&ndash;25 Mbps internet speed requirements, and the 7-day refund policy. Still need a hand? <a href="/contact" class="text-[var(--color-blue)] font-semibold hover:underline">Contact our WhatsApp team</a> or live chat at <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] font-semibold hover:underline">{SITE.phoneDisplay}</a>.
+    </p>
+    <p class="mt-3 text-sm sm:text-base text-[var(--color-ink)] bg-white border border-[var(--color-edge)] rounded-xl px-4 py-3 leading-relaxed">
+      <strong class="font-bold text-[var(--color-blue)]">Who this is for:</strong> First-time US IPTV buyers checking device limits and billing rules before requesting a free trial, as well as current subscribers tuning playback settings.
     </p>
 
     <div class="mt-6 flex flex-wrap gap-2">

@@ -85,7 +85,27 @@ const websiteSchema = {
   },
 };
 
-const allSchemas = [orgSchema, websiteSchema, ...schemas];
+const webPageSchema =
+  ogType !== 'article'
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        '@id': canonicalUrl,
+        url: canonicalUrl,
+        name: title,
+        isPartOf: { '@id': `${SITE.domain}/#website` },
+        about: { '@id': `${SITE.domain}/#organization` },
+        dateModified: dateModified || '2026-12-16',
+        publisher: { '@id': `${SITE.domain}/#organization` },
+      }
+    : null;
+
+const allSchemas = [
+  orgSchema,
+  websiteSchema,
+  ...(webPageSchema ? [webPageSchema] : []),
+  ...schemas,
+];
 const gaId = import.meta.env.PUBLIC_GA_ID || 'G-YT159MDMMN';
 const gscVerification =
   import.meta.env.PUBLIC_GSC_VERIFICATION || 'FmwG5ianFki2gLuraJjGT3V5eaY1SaQO9XNwidNxaPA';

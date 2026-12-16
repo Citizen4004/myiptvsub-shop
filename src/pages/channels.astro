@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs, { buildBreadcrumbSchema } from '../components/Breadcrumbs.astro';
+import FaqAccordion from '../components/FaqAccordion.astro';
 import BottomCta from '../components/BottomCta.astro';
 import { SITE } from '../data/site';
 
@@ -34,6 +35,34 @@ const categories = [
     desc: '100,000+ (Standard) to 120,000+ (Premium) on-demand movies and series plus dedicated Spanish, South Asian, UK, Canadian, European, and Arabic feeds.',
   },
 ];
+
+const channelFaqs = [
+  {
+    question: 'What is the difference between the Standard and Premium channel lineups?',
+    answer: 'Standard plans ($13.99–$64.99 for 1 device) include +17K live channels and +100K VOD titles in FHD and HD. Premium plans ($16.99–$79.99 for 1 device) expand the library to +33K live channels and +120K VOD movies and series including 4K UHD streams.',
+  },
+  {
+    question: 'Can I check if a specific local station or sports network is active before buying?',
+    answer: 'Yes. Start a free 24-hour single-screen trial via WhatsApp to browse the live EPG inside your own player app, or message +1 (209) 755-9199 on WhatsApp to ask support about a specific regional feed.',
+  },
+  {
+    question: 'Does the service include an electronic program guide (EPG) and Catch-Up?',
+    answer: 'Both Standard and Premium subscriptions include a built-in EPG TV guide for upcoming showtimes and sports schedules, plus Catch-Up replay on supported live channels inside compatible players such as TiviMate.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: channelFaqs.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer,
+    },
+  })),
+};
 ---
 
 <BaseLayout
@@ -41,17 +70,20 @@ const categories = [
   description="Explore US local broadcast networks, live sports, news, kids TV, 100,000+ Standard to 120,000+ Premium VOD titles, and global feeds on My IPTV Sub."
   keywords="iptv usa channels, iptv channel categories, iptv sports channels, us local iptv"
   canonicalPath="/channels"
-  schemas={[buildBreadcrumbSchema(crumbs)]}
+  schemas={[buildBreadcrumbSchema(crumbs), faqSchema]}
 >
   <section class="wrap pt-8 pb-12">
     <Breadcrumbs items={crumbs} />
     <div class="max-w-3xl">
       <span class="text-xs font-bold uppercase tracking-widest text-[var(--color-coral-ink)]">Channel Lineup Overview</span>
       <h1 class="font-display text-4xl md:text-5xl font-extrabold text-[var(--color-ink)] mt-1">
-        IPTV USA Channel Categories &amp; On-Demand Library
+        IPTV USA Channels, Categories &amp; VOD Library Guide
       </h1>
       <p class="mt-3 text-base md:text-lg text-[var(--color-muted)] leading-relaxed">
-        Standard plans include 17,000+ live channels and 100,000+ VOD titles (FHD &amp; HD), while Premium plans include 33,000+ live channels and 120,000+ VOD movies and TV series (4K UHD) organized by country and genre.
+        My IPTV Sub organizes live US broadcast networks, 60fps sports, cable news, kids programming, international feeds, and on-demand cinema by country and genre. Standard plans include 17,000+ live channels and 100,000+ VOD titles (FHD &amp; HD), while Premium plans include 33,000+ live channels and 120,000+ VOD titles (4K UHD).
+      </p>
+      <p class="mt-3 text-sm sm:text-base text-[var(--color-ink)] bg-white border border-[var(--color-edge)] rounded-xl px-4 py-3 leading-relaxed">
+        <strong class="font-bold text-[var(--color-blue)]">Who this is for:</strong> US households replacing cable TV who want East/West local affiliates (ABC, CBS, NBC, FOX, CW, PBS), major sports, family channels, and on-demand movies organized in a clean EPG.
       </p>
       <div class="mt-6 flex flex-wrap gap-3">
         <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="btn-coral px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
@@ -72,6 +104,54 @@ const categories = [
       ))}
     </div>
 
+    <!-- Standard vs Premium Channel Comparison Table -->
+    <div class="card-surface p-6 md:p-8 bg-white mt-10">
+      <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-2">
+        Standard vs. Premium Channel &amp; VOD Library Comparison
+      </h2>
+      <p class="text-sm text-[var(--color-muted)] mb-5">
+        Both tiers work on 1 to 5 simultaneous devices with full EPG TV guide support and M3U/Xtream/MAG login formats. Check our <a href="/4k-iptv" class="text-[var(--color-blue)] font-semibold hover:underline">4K streaming specs</a> or <a href="/pricing" class="text-[var(--color-blue)] font-semibold hover:underline">full USD pricing</a> to compare terms.
+      </p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-[var(--color-edge)] text-[var(--color-ink)]">
+              <th class="py-3 pr-4 font-display">Library Feature</th>
+              <th class="py-3 px-4 font-display text-[var(--color-blue)]">Standard Plan</th>
+              <th class="py-3 pl-4 font-display text-[var(--color-coral-ink)]">Premium Plan</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--color-edge)] text-[var(--color-muted)]">
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">Live Channels</td>
+              <td class="py-3 px-4">+17K Worldwide Channels</td>
+              <td class="py-3 pl-4 font-semibold text-[var(--color-ink)]">+33K Worldwide Channels</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">Movies &amp; Series (VOD)</td>
+              <td class="py-3 px-4">+100K Titles</td>
+              <td class="py-3 pl-4 font-semibold text-[var(--color-ink)]">+120K Titles</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">Stream Resolution</td>
+              <td class="py-3 px-4">FHD &amp; HD</td>
+              <td class="py-3 pl-4 font-semibold text-[var(--color-ink)]">4K UHD, FHD &amp; HD</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">Starting Price (1 Device)</td>
+              <td class="py-3 px-4">$13.99 / 1 month ($64.99 / yr)</td>
+              <td class="py-3 pl-4 font-semibold text-[var(--color-ink)]">$16.99 / 1 month ($79.99 / yr)</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[var(--color-ink)]">TV Guide (EPG) &amp; Formats</td>
+              <td class="py-3 px-4">Included (M3U, Xtream, MAG)</td>
+              <td class="py-3 pl-4">Included (M3U, Xtream, MAG)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
     <div class="card-surface p-6 md:p-8 bg-white mt-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
       <div class="max-w-2xl">
         <h2 class="font-display text-2xl font-bold text-[var(--color-ink)]">Looking for a specific local affiliate or sports feed?</h2>
@@ -80,6 +160,11 @@ const categories = [
         </p>
       </div>
       <a href="/contact" class="btn-primary px-5 py-3 text-sm shrink-0">Ask About a Channel</a>
+    </div>
+
+    <div class="mt-12 max-w-4xl">
+      <h2 class="font-display text-2xl font-extrabold text-[var(--color-ink)] mb-4">Channels &amp; Library FAQ</h2>
+      <FaqAccordion items={channelFaqs} idPrefix="channels-faq" />
     </div>
   </section>
   <BottomCta />
