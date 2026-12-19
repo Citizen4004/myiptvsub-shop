@@ -51,20 +51,20 @@ Mainstream financial networks (Visa/Mastercard acquirers, Stripe, PayPal) prohib
 
 ## 3. Upstream Source & Reseller Chain Failures
 
-Many storefront websites do not operate encoding servers, satellite IRDs, or CDN clusters at all—they simply purchase bulk wholesale panel credits from one larger upstream distributor. The day that upstream panel shutters, gets blocked at the data center, or cuts off a delinquent sub-reseller, **twenty or thirty unrelated-looking retail websites go completely dark at the exact same second** ([reseller panel risk breakdown](/blog/is-it-bad-to-buy-iptv-subscription-from-a-reseller)).
+Many storefront websites do not operate encoding servers, satellite IRDs, or CDN clusters at all—they simply purchase bulk wholesale panel credits from one larger upstream distributor. The day that upstream panel shutters, gets blocked at the data center, or cuts off a delinquent sub-reseller, **twenty or thirty unrelated-looking retail websites go completely dark at the exact same second** ([reseller panel risk breakdown](/blog/is-it-bad-to-buy-iptv-subscription-from-a-reseller/)).
 
 ## 4. Intentional Cash-Grab Exit Cycles
 
-Some ephemeral sellers intentionally price multi-year or ["lifetime" subscriptions](/blog/iptv-lifetime-subscription) aggressively for 90–120 days—collecting high-margin upfront payments right up until US card-dispute chargeback windows lapse—then cleanly abandon the URL and relaunch under a fresh brand name next season ([FTC scam avoidance guidance](https://consumer.ftc.gov/articles/how-avoid-scam)).
+Some ephemeral sellers intentionally price multi-year or ["lifetime" subscriptions](/blog/iptv-lifetime-subscription/) aggressively for 90–120 days—collecting high-margin upfront payments right up until US card-dispute chargeback windows lapse—then cleanly abandon the URL and relaunch under a fresh brand name next season ([FTC scam avoidance guidance](https://consumer.ftc.gov/articles/how-avoid-scam)).
 
 ## 5 Smart Habits to Minimize Financial & Viewing Disruption
 
 You cannot control third-party server owners' business decisions, yet five disciplined buyer habits shrink your downside risk almost to zero:
 
-1. **Never Prepay "Lifetime" or Multi-Year Promises:** Limit upfront exposure to **1-month (`$13.99–$16.99`) or 3-month (`$28.99–$34.99`)** terms until an operator proves month-after-month stability—stepping to 12 months (`$64.99–$79.99`) only once confidence is earned ([check our transparent USD plans](/pricing)).
-2. **Always Test Peak Sports Live With a 24-Hour Free Trial First:** Never buy blind off hype comments or Telegram screenshots ([test checklist](/blog/iptv-testing)).
-3. **Read Written Refund & Renewal Policies Before Buying:** Confirm a genuine [7-day refund window](/refund-policy) and verify that accounts run **non-recurring prepaid billing** so closed storefronts cannot silently keep charging expired cards ([cancellation & billing protection](/blog/how-to-cancel-iptv-subscription)).
+1. **Never Prepay "Lifetime" or Multi-Year Promises:** Limit upfront exposure to **1-month (`$13.99–$16.99`) or 3-month (`$28.99–$34.99`)** terms until an operator proves month-after-month stability—stepping to 12 months (`$64.99–$79.99`) only once confidence is earned ([check our transparent USD plans](/pricing/)).
+2. **Always Test Peak Sports Live With a 24-Hour Free Trial First:** Never buy blind off hype comments or Telegram screenshots ([test checklist](/blog/iptv-testing/)).
+3. **Read Written Refund & Renewal Policies Before Buying:** Confirm a genuine [7-day refund window](/refund-policy/) and verify that accounts run **non-recurring prepaid billing** so closed storefronts cannot silently keep charging expired cards ([cancellation & billing protection](/blog/how-to-cancel-iptv-subscription/)).
 4. **Export Your TiviMate Favorites Backup Locally:** Inside **TiviMate &rarr; Settings &rarr; General &rarr; Backup data**, save your channel sorting and layout cleanly onto storage—migrating a saved setup onto a new login takes two minutes without re-hiding 40 groups.
-5. **Keep an Inexpensive Backup Option Optional:** During big playoff months, serious sports fans either keep a secondary line ready inside TiviMate ([two-provider failover setup](/blog/can-i-have-2-providers-for-iptv)) or pair an indoor antenna for local CBS/FOX ([HDHomeRun OTA guide](/blog/hdhomerun-iptv)).
+5. **Keep an Inexpensive Backup Option Optional:** During big playoff months, serious sports fans either keep a secondary line ready inside TiviMate ([two-provider failover setup](/blog/can-i-have-2-providers-for-iptv/)) or pair an indoor antenna for local CBS/FOX ([HDHomeRun OTA guide](/blog/hdhomerun-iptv/)).
 
-Check our full [US IPTV legal breakdown](/blog/is-iptv-legal-in-us), test responsiveness beforehand on WhatsApp ([+1 (209) 755-9199](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%0Ai%20would%20like%20to%20enquire%20about%20the%20service)), or start risk-free with a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).
+Check our full [US IPTV legal breakdown](/blog/is-iptv-legal-in-us/), test responsiveness beforehand on WhatsApp ([+1 (209) 755-9199](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%0Ai%20would%20like%20to%20enquire%20about%20the%20service)), or start risk-free with a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).

@@ -30,7 +30,7 @@ faqs:
 
 To edit an IPTV provider's M3U playlist without breaking your credentials, **route your M3U URL through a cloud or local playlist manager (such as M3U4U, IPTVEditor, IPTVBoss, or Threadfin)** to hide unused international bouquets, rename US channels, assign custom channel numbers, and output a lean custom M3U link for your TV app.
 
-Trimming a massive 30,000-line global M3U file down to 300–500 favorite US and sports stations cuts Smart TV startup load times from 45 seconds to under 2 seconds and is mandatory for [Plex Live TV & DVR](/blog/plex-for-iptv), which enforces a strict 480-channel guide ceiling.
+Trimming a massive 30,000-line global M3U file down to 300–500 favorite US and sports stations cuts Smart TV startup load times from 45 seconds to under 2 seconds and is mandatory for [Plex Live TV & DVR](/blog/plex-for-iptv/), which enforces a strict 480-channel guide ceiling.
 
 ## What Lives Inside an `#EXTM3U` File
 
@@ -38,7 +38,7 @@ Per the [RFC 8216 M3U8 playlist structure](https://datatracker.ietf.org/doc/html
 - `#EXTINF:-1 tvg-id="ESPN.us" tvg-logo="https://..." group-title="US Sports",ESPN HD`
 - `http://server.example:8080/user/pass/12345`
 
-Editing or filtering the playlist **never alters the remote video stream itself**—editors simply omit unwanted two-line blocks, modify the display name (`ESPN HD`), reorganize `group-title`, or remap the `tvg-id` tag so your player's XMLTV guide locks onto the right schedule grid ([XMLTV mapping guide](/blog/how-to-convert-my-iptv-provider-epg-to-xmltv)).
+Editing or filtering the playlist **never alters the remote video stream itself**—editors simply omit unwanted two-line blocks, modify the display name (`ESPN HD`), reorganize `group-title`, or remap the `tvg-id` tag so your player's XMLTV guide locks onto the right schedule grid ([XMLTV mapping guide](/blog/how-to-convert-my-iptv-provider-epg-to-xmltv/)).
 
 ## Comparing Top M3U Playlist Editors (2026)
 
@@ -58,14 +58,14 @@ Editing or filtering the playlist **never alters the remote video stream itself*
 
 ## Essential Security & Hygiene Rules When Editing Playlists
 
-- **Never Paste Live Logins Into Random Online "M3U Checkers":** Anonymous free websites claiming to test stream status store your embedded `username/password` plaintext inside server logs and let third parties hijack your single-screen connection slot ([public M3U security risks](/blog/iptv-filetype-m3u)).
+- **Never Paste Live Logins Into Random Online "M3U Checkers":** Anonymous free websites claiming to test stream status store your embedded `username/password` plaintext inside server logs and let third parties hijack your single-screen connection slot ([public M3U security risks](/blog/iptv-filetype-m3u/)).
 - **Always Keep Two Backups:** Bookmark your untouched provider Xtream/M3U link inside a password manager before rewriting anything, so if an editor proxy lags or expires you can fall back in 30 seconds.
-- **Keep VOD Out of Smart TV M3Us:** Separating Live TV into a clean 400-channel Smart TV playlist while browsing 100,000+ VOD titles on an Apple TV or Firestick keeps legacy Smart TV apps snappy—see our [M3U vs. Xtream Codes comparison](/blog/m3u-vs-xtream-codes) for full technical differences.
+- **Keep VOD Out of Smart TV M3Us:** Separating Live TV into a clean 400-channel Smart TV playlist while browsing 100,000+ VOD titles on an Apple TV or Firestick keeps legacy Smart TV apps snappy—see our [M3U vs. Xtream Codes comparison](/blog/m3u-vs-xtream-codes/) for full technical differences.
 
 ## Advanced Quick Cleanup Tricks (Logos, Channel Numbers & Multi-Provider Merging)
 
 Once basic country hiding is complete, two power-user edits turn a messy raw list into a polished family guide:
 
-1. **Assign Predictable Custom Channel Numbers:** Editors like **IPTVBoss** and **M3U4U** let you start your local ABC/CBS/NBC/FOX channels on numbers `2–13`, major sports networks at `100–140`, and kids shows at `200+`, matching long-time Comcast or DirecTV remote muscle memory cleanly ([universal remote setup guide](/blog/universal-remote-for-iptv)).
+1. **Assign Predictable Custom Channel Numbers:** Editors like **IPTVBoss** and **M3U4U** let you start your local ABC/CBS/NBC/FOX channels on numbers `2–13`, major sports networks at `100–140`, and kids shows at `200+`, matching long-time Comcast or DirecTV remote muscle memory cleanly ([universal remote setup guide](/blog/universal-remote-for-iptv/)).
 2. **Swap Broken Logos & Auto-Remap Missing `tvg-id` Tags:** Instead of editing thousands of stations one by one, use built-in fuzzy-name matching (`US | ESPN HD` &rarr; `ESPN.us`) inside IPTVBoss or IPTVEditor to snap schedule descriptions cleanly across 95%+ of channels before loading them into TiviMate or Plex.
-3. **Merge Backup Lines Without Duplicating Favorites:** If you maintain a secondary backup playlist for live PPV or Sunday football redundancy ([two-providers guide](/blog/can-i-have-2-providers-for-iptv)), Threadfin and IPTVEditor let you stack backup channels right next to primaries inside one unified TV guide.
+3. **Merge Backup Lines Without Duplicating Favorites:** If you maintain a secondary backup playlist for live PPV or Sunday football redundancy ([two-providers guide](/blog/can-i-have-2-providers-for-iptv/)), Threadfin and IPTVEditor let you stack backup channels right next to primaries inside one unified TV guide.

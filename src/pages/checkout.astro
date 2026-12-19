@@ -13,7 +13,7 @@ import {
 
 export const prerender = true;
 
-const crumbs = [{ name: 'Home', href: '/' }, { name: 'Pricing', href: '/pricing' }, { name: 'Checkout' }];
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Pricing', href: '/pricing/' }, { name: 'Checkout' }];
 const initialHref = buildPlanWhatsAppHref('premium', '12m', 1);
 const initialMessage = buildPlanWhatsAppMessage('premium', '12m', 1);
 ---
@@ -22,7 +22,7 @@ const initialMessage = buildPlanWhatsAppMessage('premium', '12m', 1);
   title="Choose Your Plan & Subscribe on WhatsApp | My IPTV Sub"
   description="Select Standard or Premium (4K), 1 to 5 simultaneous devices, and 1, 3, 6, or 12 months in USD. Subscribe directly on WhatsApp for fast activation."
   keywords="iptv checkout, subscribe iptv whatsapp, standard premium iptv plans"
-  canonicalPath="/checkout"
+  canonicalPath="/checkout/"
   noindex={true}
   schemas={[buildBreadcrumbSchema(crumbs)]}
 >

@@ -16,7 +16,7 @@ datePublished: "2026-11-07"
 dateModified: "2026-12-05"
 readTime: "5 min read"
 ctaLabel: "Need General IPTV Cancel Steps?"
-ctaHref: "/blog/how-to-cancel-iptv-subscription"
+ctaHref: "/blog/how-to-cancel-iptv-subscription/"
 ctaNote: "Check our main IPTV cancellation guide or explore non-recurring plans on My IPTV Sub."
 imageAlt: "how to cancel tfc iptv subscription on web and mobile app stores"
 quickSummary: "Canceling TFC / iWantTFC in the US requires canceling inside the exact platform that processes your payment—either iwanttfc.com under Upcoming Payments or via Apple, Google Play, Roku, or Amazon subscription settings."
@@ -88,4 +88,4 @@ If you open iWantTFC or Apple Subscriptions and no active plan shows up even tho
 - Confirm whether TFC is being billed through a **US cable/satellite add-on** (Xfinity, Spectrum, Cox, or DirecTV) rather than streaming—those require calling your cable provider's retention desk directly.
 - Never submit a blind credit card chargeback before contacting the billing merchant (Apple's `reportaproblem.apple.com`, Google Play refund form, or iWantTFC Support), because sudden chargebacks automatically lock your broader Apple or Google payment profile.
 
-For canceling other streaming providers or moving to prepaid non-recurring US & Filipino channel bundles without auto-renewal surprises, read our [general IPTV cancellation guide](/blog/how-to-cancel-iptv-subscription) or explore [My IPTV Sub's prepaid USD plans](/pricing).
+For canceling other streaming providers or moving to prepaid non-recurring US & Filipino channel bundles without auto-renewal surprises, read our [general IPTV cancellation guide](/blog/how-to-cancel-iptv-subscription/) or explore [My IPTV Sub's prepaid USD plans](/pricing/).

@@ -16,7 +16,7 @@ datePublished: "2026-10-21"
 dateModified: "2026-12-06"
 readTime: "6 min read"
 ctaLabel: "Read Main EPG Guide"
-ctaHref: "/blog/how-to-use-epg-tv-guide"
+ctaHref: "/blog/how-to-use-epg-tv-guide/"
 ctaNote: "Get quick step-by-step instructions for loading built-in EPGs in Smarters and TiviMate."
 imageAlt: "how to convert my iptv provider epg to xmltv code structure"
 quickSummary: "Most IPTV guides already run on standard XMLTV (`xmltv.php`), so fixing blank 'No Information' TV schedules usually means mapping each M3U channel's `tvg-id` to the exact `<channel id>` inside your XMLTV guide or using gzipped `.xml.gz` files."
@@ -65,10 +65,10 @@ If the M3U line reads `tvg-id=""` (empty) or `ESPN East`, while the XMLTV declar
 
 ## When Format Conversion or Remapping Is Actually Needed
 
-1. **Fixing Unmatched `tvg-id` Tags:** In **TiviMate**, long-press the blank channel &rarr; **Assign EPG** and search for the station name manually—or clean up dozens of mismatched IDs once using a cloud [M3U playlist editor](/blog/how-to-edit-my-iptv-provider-m3u-playlist) like M3U4U, IPTVEditor, or Threadfin.
+1. **Fixing Unmatched `tvg-id` Tags:** In **TiviMate**, long-press the blank channel &rarr; **Assign EPG** and search for the station name manually—or clean up dozens of mismatched IDs once using a cloud [M3U playlist editor](/blog/how-to-edit-my-iptv-provider-m3u-playlist/) like M3U4U, IPTVEditor, or Threadfin.
 2. **Compressing Oversized `.xml` Feeds (`.xml.gz`):** Uncompressed 7-day multi-country XMLTV schedules routinely exceed 80–150 MB, causing timeouts on low-RAM Firesticks. Compressing with `gzip` (`guide.xml.gz`) shrinks download payload by ~85% and is decoded natively by TiviMate, Kodi, and Threadfin.
-3. **Pulling Supplementary Local Channel Guides:** If a niche local subchannel or regional feed lacks schedule data in your provider's `xmltv.php`, generate a lean secondary guide via the open-source [`iptv-org/epg` Node.js grabber](/blog/iptv-org-epg) using a filtered `custom.channels.xml` target list and attach it as EPG Source #2 in your player.
-4. **Fixing Timezone Shifts (UTC vs. EST/PST):** When schedule blocks appear 1 or 5 hours early or late (especially around US Daylight Saving shifts), verify whether the XML timestamps carry explicit `-0500` / `+0000` offsets, or adjust **EPG Time Offset** inside your player settings per our [main EPG troubleshooting guide](/blog/how-to-use-epg-tv-guide).
+3. **Pulling Supplementary Local Channel Guides:** If a niche local subchannel or regional feed lacks schedule data in your provider's `xmltv.php`, generate a lean secondary guide via the open-source [`iptv-org/epg` Node.js grabber](/blog/iptv-org-epg/) using a filtered `custom.channels.xml` target list and attach it as EPG Source #2 in your player.
+4. **Fixing Timezone Shifts (UTC vs. EST/PST):** When schedule blocks appear 1 or 5 hours early or late (especially around US Daylight Saving shifts), verify whether the XML timestamps carry explicit `-0500` / `+0000` offsets, or adjust **EPG Time Offset** inside your player settings per our [main EPG troubleshooting guide](/blog/how-to-use-epg-tv-guide/).
 
 ## Quick Diagnostic Checklist Before Converting Files
 

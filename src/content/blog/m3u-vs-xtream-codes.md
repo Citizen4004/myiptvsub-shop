@@ -49,7 +49,7 @@ Instead of dumping a 60 MB playlist over Wi-Fi every boot, **Xtream Codes API** 
 
 - **Instant Authentication & Metadata Check:** Calls `http://server:port/player_api.php?username=USER&password=PASS` in milliseconds—returning exact account expiration dates (`exp_date`) and allowed max connections (`max_connections`) so apps warn you cleanly before expiration.
 - **On-Demand Category Browsing (`get_live_categories`, `get_vod_categories`, `get_series_info`):** Downloads only lightweight folder labels at startup; movie posters, TMDB summaries, cast lists, and season episodes load smoothly on demand strictly when you scroll into a shelf.
-- **Zero-Effort Guide & Catch-Up Syncing:** Automatically attaches `xmltv.php` plus per-channel `tv_archive=1` Catch-Up flags without requiring you to copy second URLs ([complete EPG TV guide walkthrough](/blog/how-to-use-epg-tv-guide)).
+- **Zero-Effort Guide & Catch-Up Syncing:** Automatically attaches `xmltv.php` plus per-channel `tv_archive=1` Catch-Up flags without requiring you to copy second URLs ([complete EPG TV guide walkthrough](/blog/how-to-use-epg-tv-guide/)).
 
 ## Side-by-Side Technical Comparison Matrix
 
@@ -58,7 +58,7 @@ Instead of dumping a 60 MB playlist over Wi-Fi every boot, **Xtream Codes API** 
 | **Login Input Required** | One giant 100+ character URL containing raw password | Three compact fields (`Server URL`, `Username`, `Password`) |
 | **TV Startup & RAM Footprint** | Slow on 20k+ channels & 100k+ VOD | **Fast** — paginated JSON category fetching |
 | **VOD Posters & TV Seasons** | Clunky flat folders without episode grouping | Rich TMDB artwork, multi-season trees, & *Continue Watching* |
-| **7-Day Catch-Up TV Replay** | Requires custom attributes; often breaks | Built-in native support ([Catch-Up guide](/blog/catchup-iptv)) |
+| **7-Day Catch-Up TV Replay** | Requires custom attributes; often breaks | Built-in native support ([Catch-Up guide](/blog/catchup-iptv/)) |
 | **Best Supported Players** | **VLC**, Kodi PVR Simple, Plex **Threadfin**, older SIPTV | **TiviMate**, **UHF**, **Chillio**, **IBO Player**, IPTV Smarters |
 
 ## Handy Trick: Converting Between Xtream & M3U Yourself
@@ -72,8 +72,8 @@ Need an M3U link for VLC on Windows or Threadfin on Plex when your welcome note 
 ## Wait: When Should You Still Choose M3U Over Xtream Codes?
 
 While Xtream Codes wins 95% of living-room TV installs, four practical workflows still require plain M3U playlists:
-- **Plex Live TV & DVR (`Threadfin` / `xTeVe`):** Virtual tuners require an M3U URL + filtered XMLTV feed ([Plex 480-channel guide](/blog/plex-for-iptv)).
-- **Desktop Inspection & Quick Bitrate Audits in VLC:** Pasting one M3U URL opens lists cleanly on macOS or Linux for `Ctrl+J` bitrate checks ([source bandwidth inspection](/blog/how-to-check-bandwidth-of-iptv-provider-source)).
-- **Heavily Customized M3U4U / IPTVBoss Lineups:** Once trimmed down to <500 favorite US channels, outputting a lean custom `.m3u` URL lets older pre-2019 Samsung Smart TVs parse guides rapidly ([M3U editing guide](/blog/how-to-edit-my-iptv-provider-m3u-playlist))—just never paste private credential links into public web "M3U checkers" ([public M3U privacy warning](/blog/iptv-filetype-m3u)). Note too that hardware Linux [MAG boxes (`00:1A:79`)](/blog/how-iptv-providers-send-authorization-to-mac) use a third option—Stalker portal MAC binding—rather than M3U or Xtream credentials.
+- **Plex Live TV & DVR (`Threadfin` / `xTeVe`):** Virtual tuners require an M3U URL + filtered XMLTV feed ([Plex 480-channel guide](/blog/plex-for-iptv/)).
+- **Desktop Inspection & Quick Bitrate Audits in VLC:** Pasting one M3U URL opens lists cleanly on macOS or Linux for `Ctrl+J` bitrate checks ([source bandwidth inspection](/blog/how-to-check-bandwidth-of-iptv-provider-source/)).
+- **Heavily Customized M3U4U / IPTVBoss Lineups:** Once trimmed down to <500 favorite US channels, outputting a lean custom `.m3u` URL lets older pre-2019 Samsung Smart TVs parse guides rapidly ([M3U editing guide](/blog/how-to-edit-my-iptv-provider-m3u-playlist/))—just never paste private credential links into public web "M3U checkers" ([public M3U privacy warning](/blog/iptv-filetype-m3u/)). Note too that hardware Linux [MAG boxes (`00:1A:79`)](/blog/how-iptv-providers-send-authorization-to-mac/) use a third option—Stalker portal MAC binding—rather than M3U or Xtream credentials.
 
-For step-by-step [VLC desktop setup](/setup-guide/iptv-windows-mac), [player app comparisons](/blog/best-iptv-player-apps), or flexible credentials supporting both formats simultaneously, test our setup via a [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).
+For step-by-step [VLC desktop setup](/setup-guide/iptv-windows-mac/), [player app comparisons](/blog/best-iptv-player-apps/), or flexible credentials supporting both formats simultaneously, test our setup via a [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).

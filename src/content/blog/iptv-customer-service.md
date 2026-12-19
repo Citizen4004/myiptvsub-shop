@@ -36,9 +36,9 @@ Because setting up IPTV involves pairing third-party player apps (`TiviMate`, `U
 
 1. **Direct WhatsApp Live Chat & Monitored Email:** Look for instant two-way live chat support on WhatsApp ([+1 (209) 755-9199](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%0Ai%20would%20like%20to%20enquire%20about%20the%20service)) alongside a verifiable support inbox (`contact@truwavetv.com`), rather than unmonitored "Submit a Ticket" contact forms that sit unanswered for four days.
 2. **Real Hardware-Specific Setup Fluency:** Support staff should immediately recognize platform differences—like why a Firestick requires Downloader codes and *Install Unknown Apps*, why Samsung/LG TVs pair via a MAC + Device Key in IBO Player, or why switching TiviMate from MPEG-TS to HLS resolves cellular/ISP hiccups.
-3. **Explicit Written Refund Policy:** Read the service's published [7-day refund policy](/refund-policy) before ordering, checking whether exclusions or annual-plan terms are stated plainly upfront rather than buried in fine print.
-4. **Proactive Pre-Purchase Verification:** Ask a targeted question on the [contact page](/contact) or via WhatsApp *before* paying—for instance, asking whether your local hometown DMA sports network carries Catch-Up or how 2-device pricing handles smart TVs. Slow or evasive answers before a sale mean far worse service after checkout.
-5. **Transparent Non-Recurring Prepaid Terms:** Honest providers let your 1, 3, 6, or 12-month term expire cleanly unless you ask to extend it ([renewal guide](/blog/how-to-renew-iptv-subscription)), sparing you from chasing billing desks to stop surprise auto-renewals.
+3. **Explicit Written Refund Policy:** Read the service's published [7-day refund policy](/refund-policy/) before ordering, checking whether exclusions or annual-plan terms are stated plainly upfront rather than buried in fine print.
+4. **Proactive Pre-Purchase Verification:** Ask a targeted question on the [contact page](/contact/) or via WhatsApp *before* paying—for instance, asking whether your local hometown DMA sports network carries Catch-Up or how 2-device pricing handles smart TVs. Slow or evasive answers before a sale mean far worse service after checkout.
+5. **Transparent Non-Recurring Prepaid Terms:** Honest providers let your 1, 3, 6, or 12-month term expire cleanly unless you ask to extend it ([renewal guide](/blog/how-to-renew-iptv-subscription/)), sparing you from chasing billing desks to stop surprise auto-renewals.
 
 ## What Support Can Fix vs. Local Home Network Issues
 
@@ -53,7 +53,7 @@ Understanding what sits inside a provider's control versus your own living room 
 
 ## Red Flags That Predict Vanishing Support
 
-Walk away immediately if a website exhibits any of these warning patterns ([full scam checklist](/blog/iptv-scams)):
+Walk away immediately if a website exhibits any of these warning patterns ([full scam checklist](/blog/iptv-scams/)):
 - No real email address, live WhatsApp/support channel, or physical jurisdiction cues anywhere on `/contact` or `/about`.
 - Pushy sales agents pressuring you into a $200 "Lifetime Unlimited" bundle without offering a clean 24-hour test line on your own hardware first.
 - Agents asking for remote desktop control (`AnyDesk` or `TeamViewer`) over your home Windows/Mac computer to "configure your TV stick"—legitimate troubleshooting only ever needs screenshots or plain Xtream instructions you enter yourself.
@@ -64,7 +64,7 @@ Whenever contacting support—whether on WhatsApp or via email—skipping generi
 
 1. **Device & App Name:** e.g., `Firestick 4K Max running TiviMate 5.x` or `Samsung QLED running IBO Player`.
 2. **Exact Symptom or Error String:** `Authorization failed (403)`, `Spinning wheel every 20 seconds on ESPN HD`, or `Blank guide across US Locals`.
-3. **Internet Connection & Quick Cellular A/B Result:** Confirm whether you wired Ethernet or Wi-Fi and whether the same channel stalls on a phone hotspot ([ISP block diagnostic](/blog/can-internet-provider-block-iptv)).
+3. **Internet Connection & Quick Cellular A/B Result:** Confirm whether you wired Ethernet or Wi-Fi and whether the same channel stalls on a phone hotspot ([ISP block diagnostic](/blog/can-internet-provider-block-iptv/)).
 4. **Your Account Email or WhatsApp Number Used at Checkout:** Lets agents check server expiry and active connection slots (`1/1` vs `2/2`) within seconds without waiting for follow-ups.
 
 Test both our stream quality and WhatsApp live response speed firsthand before spending a dollar by requesting a [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).

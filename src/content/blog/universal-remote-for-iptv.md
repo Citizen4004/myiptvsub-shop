@@ -16,7 +16,7 @@ datePublished: "2026-11-22"
 dateModified: "2026-12-06"
 readTime: "5 min read"
 ctaLabel: "Tune TiviMate Button Controls"
-ctaHref: "/blog/iptv-provider-for-tivimate"
+ctaHref: "/blog/iptv-provider-for-tivimate/"
 ctaNote: "Pair a responsive remote with TiviMate's customizable key mapping on Firestick or Android TV."
 imageAlt: "universal remote for iptv controlling smart TV EPG guide"
 quickSummary: "Give Firestick, NVIDIA Shield, or Google TV IPTV apps real cable-style channel zapping and number keys by turning on TV HDMI-CEC, pairing a Bluetooth/IR universal remote like SofaBaton U2, or remapping long-press keys inside TiviMate."
@@ -60,11 +60,11 @@ Physical remotes become twice as comfortable once your player maps familiar cabl
 
 1. **Map `Channel Up / Down` (or Left/Right while full-screen):** Instant one-click live channel surfing (`Previous / Next Channel`) matching traditional DirecTV/Comcast boxes, or set **Left** inside full-screen video to jump back to *Last Watched Channel* cleanly during commercial breaks.
 2. **Assign Long-Press `Select / OK` to Multiview:** Watch two Sunday NFL or NBA broadcasts side by side on 2+ device accounts without backing out into the main guide menu.
-3. **Assign Colored or Fast-Forward Keys to Show Information / Catch-Up:** Lets parents check show synopses or jump into the start of a missed live broadcast immediately ([Catch-Up guide](/blog/catchup-iptv)).
-4. **Simplify Groups First:** Remapping keys still feels clunky if parents have to swipe past 40 international groups—hide unused categories under *Manage Groups* and pin a single 25-channel **Family Favorites** list ([TiviMate optimization guide](/blog/iptv-provider-for-tivimate)).
+3. **Assign Colored or Fast-Forward Keys to Show Information / Catch-Up:** Lets parents check show synopses or jump into the start of a missed live broadcast immediately ([Catch-Up guide](/blog/catchup-iptv/)).
+4. **Simplify Groups First:** Remapping keys still feels clunky if parents have to swipe past 40 international groups—hide unused categories under *Manage Groups* and pin a single 25-channel **Family Favorites** list ([TiviMate optimization guide](/blog/iptv-provider-for-tivimate/)).
 
 ## 4. Apple TV Remote & Fire TV Accessibility Tips
 
 If small touchpad swipes on an older Apple TV Siri Remote frustrate household members, switch **Touchpad Click Only** inside *Settings &rarr; Remotes and Devices &rarr; Clickpad* so accidental thumb brushes never jump live shows forward, or turn on *Learn Remote* to teach Apple TV any spare cable remote's IR codes in 60 seconds ([Apple TV remote pairing support](https://support.apple.com/en-us/102569)). On Firestick, hold **Home** for 3 seconds to jump straight between Profiles and Sleep Timer without backing out of playlists.
 
-Combine your tuned remote with reliable living-room hardware from our [IPTV home equipment checklist](/blog/iptv-equipment) or start setting up your favorite channels risk-free with a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).
+Combine your tuned remote with reliable living-room hardware from our [IPTV home equipment checklist](/blog/iptv-equipment/) or start setting up your favorite channels risk-free with a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).

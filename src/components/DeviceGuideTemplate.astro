@@ -48,10 +48,10 @@ const {
   tips,
   faqs,
 } = Astro.props;
-const canonicalPath = `/setup-guide/${slug}`;
+const canonicalPath = `/setup-guide/${slug}/`;
 const crumbs = [
   { name: 'Home', href: '/' },
-  { name: 'Setup Guides', href: '/setup-guide' },
+  { name: 'Setup Guides', href: '/setup-guide/' },
   { name: DEVICE_GUIDES.find((d) => d.slug === slug)?.shortName || 'Device Guide' },
 ];
 const otherGuides = DEVICE_GUIDES.filter((d) => d.slug !== slug);
@@ -106,7 +106,7 @@ const schemas = [buildBreadcrumbSchema(crumbs), ...(faqSchema ? [faqSchema] : []
       <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="btn-coral px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
         Start Free 24h Trial
       </a>
-      <a href="/pricing" class="btn-primary px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
+      <a href="/pricing/" class="btn-primary px-6 py-3.5 text-sm font-bold min-h-[46px] inline-flex items-center">
         View Plans &rarr;
       </a>
     </div>
@@ -169,7 +169,7 @@ const schemas = [buildBreadcrumbSchema(crumbs), ...(faqSchema ? [faqSchema] : []
         ))}
       </ul>
       <p class="mt-4 text-sm text-[var(--color-muted)]">
-        Stuck on setup? Live chat on WhatsApp at <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] font-semibold hover:underline">{SITE.phoneDisplay}</a> or visit our <a href="/contact" class="text-[var(--color-blue)] font-semibold hover:underline">Contact page</a> for 24/7 help.
+        Stuck on setup? Live chat on WhatsApp at <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" class="text-[var(--color-blue)] font-semibold hover:underline">{SITE.phoneDisplay}</a> or visit our <a href="/contact/" class="text-[var(--color-blue)] font-semibold hover:underline">Contact page</a> for 24/7 help.
       </p>
     </div>
 

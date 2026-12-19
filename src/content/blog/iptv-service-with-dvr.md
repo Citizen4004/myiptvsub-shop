@@ -16,7 +16,7 @@ datePublished: "2026-10-27"
 dateModified: "2026-12-08"
 readTime: "6 min read"
 ctaLabel: "Check 2-Device DVR Plans"
-ctaHref: "/pricing"
+ctaHref: "/pricing/"
 ctaNote: "Recording one channel while watching another live requires 2+ simultaneous connections."
 imageAlt: "iptv service with dvr scheduled recording menu on smart TV"
 quickSummary: "Record live IPTV locally onto a USB/SMB drive using TiviMate Premium or Sparkle TV, centrally via Channels DVR or Plex Pass + Threadfin, or rely on server-side Catch-Up TV—keeping in mind every background DVR recording uses 1 active simultaneous connection."
@@ -42,7 +42,7 @@ Knowing the difference between local DVR filesystems, SMB network shares, and pr
 
 ## Critical Rule #1: Every Recording Uses 1 Active Stream Slot
 
-When TiviMate or Sparkle TV records an NFL game in the background, your box opens a live HTTP/TS download socket to the IPTV backend—counting identically to **1 active simultaneous device connection**. If you try watching ESPN live on your TV while recording FOX on a **1-device subscription**, server security detects two concurrent sessions and freezes or kicks both streams immediately. Always match scheduled DVR setups with at least a [2-device or 3-device plan](/pricing).
+When TiviMate or Sparkle TV records an NFL game in the background, your box opens a live HTTP/TS download socket to the IPTV backend—counting identically to **1 active simultaneous device connection**. If you try watching ESPN live on your TV while recording FOX on a **1-device subscription**, server security detects two concurrent sessions and freezes or kicks both streams immediately. Always match scheduled DVR setups with at least a [2-device or 3-device plan](/pricing/).
 
 ## Critical Rule #2: Avoid the 4 GB FAT32 Recording Crash (Use SMB or exFAT)
 
@@ -66,8 +66,8 @@ If you simply hate missing prime-time cable dramas, news debates, or late-night 
 
 Power users who want Apple TV, Roku, iPad, and bedroom Smart TVs to share **one central commercial-skipping DVR library** often outgrow local Firestick USB sticks completely:
 
-- **Plex Pass + Threadfin:** Runs on any Windows, macOS, or Synology NAS server inside your house, caps filtered live playlists under Plex's 480-channel tuner limit via Threadfin, and saves `.ts` recordings directly into organized Plex Movies & TV libraries accessible everywhere ([Plex IPTV setup walkthrough](/blog/plex-for-iptv)).
+- **Plex Pass + Threadfin:** Runs on any Windows, macOS, or Synology NAS server inside your house, caps filtered live playlists under Plex's 480-channel tuner limit via Threadfin, and saves `.ts` recordings directly into organized Plex Movies & TV libraries accessible everywhere ([Plex IPTV setup walkthrough](/blog/plex-for-iptv/)).
 - **Channels DVR ($8/mo or $80/yr software):** Supports M3U/XMLTV sources natively with automatic commercial indexing, Series Passes, and custom virtual channels across Apple TV and Android TV without extra proxy wrappers ([Channels DVR docs](https://getchannels.com/)).
 - **Important Concurrent Rule:** Just like TiviMate recording, scheduling overlapping shows on two channels through Plex or Channels DVR consumes **2 simultaneous connections** from your IPTV backend—upgrade accordingly if recording multiple Sunday afternoon NFL kickoffs at once.
 
-Confirm Catch-Up clock icons on your favorite channels in our [Catch-Up TV guide](/blog/catchup-iptv), compare [Plex Live TV & DVR setups](/blog/plex-for-iptv), or test both live and Catch-Up channels on a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).
+Confirm Catch-Up clock icons on your favorite channels in our [Catch-Up TV guide](/blog/catchup-iptv/), compare [Plex Live TV & DVR setups](/blog/plex-for-iptv/), or test both live and Catch-Up channels on a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).

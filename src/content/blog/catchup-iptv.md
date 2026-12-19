@@ -40,7 +40,7 @@ Whenever you click an already-aired program block inside your EPG timeline, your
 
 ## Catch-Up TV vs. Local USB / SMB DVR Recording
 
-| Comparison Factor | Server-Side Catch-Up TV | Local USB / SMB DVR ([TiviMate](/blog/iptv-service-with-dvr)) |
+| Comparison Factor | Server-Side Catch-Up TV | Local USB / SMB DVR ([TiviMate](/blog/iptv-service-with-dvr/)) |
 |---|---|---|
 | **Setup Hardware Needed** | None (built into compatible channels) | External NTFS/exFAT USB SSD or awake PC/NAS SMB share |
 | **Must You Remember to Schedule?** | **No** — archived automatically 24/7 | **Yes** — must schedule before kickoff/airtime |
@@ -50,15 +50,15 @@ Whenever you click an already-aired program block inside your EPG timeline, your
 ## Using Catch-Up Inside Top US Player Apps
 
 1. **TiviMate (Firestick / NVIDIA Shield / Onn 4K Pro):** Look for the small **circular clock/rewind icon** beside a channel name inside your guide ([TiviMate on Google Play](https://play.google.com/store/apps/details?id=ar.tvplayer.tv)). Hold **Left** on your remote to scroll backward across yesterday or earlier in the week, highlight any missed show, and tap **Select** to start watching—fast-forwarding effortlessly past commercials.
-2. **UHF & Chillio (Apple TV / iPhone / iPad):** Past EPG schedule slots remain visually clickable directly inside the horizontal guide timeline with smooth seek-bar scrubbing ([Apple TV setup guide](/setup-guide/iptv-apple-tv)).
+2. **UHF & Chillio (Apple TV / iPhone / iPad):** Past EPG schedule slots remain visually clickable directly inside the horizontal guide timeline with smooth seek-bar scrubbing ([Apple TV setup guide](/setup-guide/iptv-apple-tv/)).
 3. **IPTV Smarters Pro / SmartOne / IBO:** Open the dedicated **Catch Up** tile on the app home dashboard to filter strictly down to archived networks so you don't guess which feeds support rewind.
-4. **Raw M3U Playlist Setup Warning:** Note that generic `.m3u` URLs occasionally drop `catchup="default"` or `catchup-days="7"` attributes unless generated properly—signing in via **Xtream Codes API** guarantees Catch-Up metadata works automatically ([M3U vs. Xtream comparison](/blog/m3u-vs-xtream-codes)).
+4. **Raw M3U Playlist Setup Warning:** Note that generic `.m3u` URLs occasionally drop `catchup="default"` or `catchup-days="7"` attributes unless generated properly—signing in via **Xtream Codes API** guarantees Catch-Up metadata works automatically ([M3U vs. Xtream comparison](/blog/m3u-vs-xtream-codes/)).
 
 ## Fixing Common Catch-Up Errors & Sync Offset Bugs
 
 If you click an archived show from yesterday evening and get an error message, broken seek scrubbing, or completely the wrong television program:
 
-- **Fix #1 — Check EPG Timezone Offset:** Because `timeshift.php` requests rely on exact timestamp math against the EPG grid, a **+1 or -5 hour timezone error** asks the server for shows that either haven't aired yet or shifted off the edge of the rolling window. Align your guide inside *Settings &rarr; EPG* per our [EPG TV guide troubleshooting manual](/blog/how-to-use-epg-tv-guide).
+- **Fix #1 — Check EPG Timezone Offset:** Because `timeshift.php` requests rely on exact timestamp math against the EPG grid, a **+1 or -5 hour timezone error** asks the server for shows that either haven't aired yet or shifted off the edge of the rolling window. Align your guide inside *Settings &rarr; EPG* per our [EPG TV guide troubleshooting manual](/blog/how-to-use-epg-tv-guide/).
 - **Fix #2 — Remember Live Sports Overtime:** Because Catch-Up slices files straight off EPG guide start/stop blocks, an NFL overtime thriller or 11-inning MLB game often carries into the *next* program block (`Local News` or `SportsCenter`). Simply open the following slot in the guide to catch the final minutes!
 - **Fix #3 — Switch to Local DVR for Keep-Forever Archives:** Because rolling Catch-Up deletes content automatically after 3–7 days, combine Catch-Up for daily serials/news with local USB/SMB DVR when archiving keepsake playoff runs.
 
@@ -66,7 +66,7 @@ If you click an archived show from yesterday evening and get an error message, b
 
 Rather than recording every evening show proactively, Catch-Up shines across three everyday household scenarios:
 
-- **International Time-Zone Gaps (India, UK, Europe):** Premier League morning kickoffs (`7:30 AM ET`) and evening Mumbai or Kerala broadcasts air while US viewers commute or sleep—rolling 7-day Catch-Up puts them on screen after dinner with one click ([Indian channels guide](/blog/iptv-indian-channels-in-usa)).
+- **International Time-Zone Gaps (India, UK, Europe):** Premier League morning kickoffs (`7:30 AM ET`) and evening Mumbai or Kerala broadcasts air while US viewers commute or sleep—rolling 7-day Catch-Up puts them on screen after dinner with one click ([Indian channels guide](/blog/iptv-indian-channels-in-usa/)).
 - **Dual-Screen Live News Comparison:** Missed a live 6:00 PM local weather segment or late-night monologue? Scroll three slots left in the TV guide instead of chasing chopped-up YouTube clips.
 - **Commercial-Skip Replays:** When jumping back two hours into an NFL doubleheader or NBA showcase via Catch-Up, press **Fast-Forward** right past halftime breaks inside TiviMate or UHF.
 

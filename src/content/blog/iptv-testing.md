@@ -45,29 +45,29 @@ Treat your 24-hour test window like a structured home inspection using this six-
 
 ## 1. Test Live Sports Frame Rates (60fps vs. 30fps)
 
-Turn on a fast-paced live NBA, NHL, college football, or Premier League match and focus closely on the **scrolling bottom-line ESPN/FS1 ticker** and player jerseys during wide camera pans. Razor-sharp text confirms genuine **59.94/60fps** broadcasting, whereas smeared letters expose cheap 30fps re-encoding. On Firestick or Android TV, tap **Select** in **TiviMate** to view the live telemetry pill; on Windows or Mac, open one stream in [VLC Media Player](https://www.videolan.org/vlc/) and press **`Ctrl+J` / `Cmd+I`** to check real-time pixel height, codec (`H.264` vs `HEVC`), input Kbps bitrate, and `Lost Frames` ([source bandwidth guide](/blog/how-to-check-bandwidth-of-iptv-provider-source)).
+Turn on a fast-paced live NBA, NHL, college football, or Premier League match and focus closely on the **scrolling bottom-line ESPN/FS1 ticker** and player jerseys during wide camera pans. Razor-sharp text confirms genuine **59.94/60fps** broadcasting, whereas smeared letters expose cheap 30fps re-encoding. On Firestick or Android TV, tap **Select** in **TiviMate** to view the live telemetry pill; on Windows or Mac, open one stream in [VLC Media Player](https://www.videolan.org/vlc/) and press **`Ctrl+J` / `Cmd+I`** to check real-time pixel height, codec (`H.264` vs `HEVC`), input Kbps bitrate, and `Lost Frames` ([source bandwidth guide](/blog/how-to-check-bandwidth-of-iptv-provider-source/)).
 
 ## 2. Measure Channel Zapping Speed & EPG Accuracy
 
-Flip rapidly across ten flagship US stations (ABC, CBS, NBC, FOX, ESPN, TNT, CNN, MSNBC, Disney, Discovery) during prime evening hours. Healthy edge CDN servers open feeds in **1 to 3 seconds** with immediate audio-video lock. At the same time, scroll forward 48 hours inside your [EPG TV guide](/blog/how-to-use-epg-tv-guide) and click yesterday's evening news on a Catch-Up enabled channel to confirm instant rewind playback ([Catch-Up guide](/blog/catchup-iptv)).
+Flip rapidly across ten flagship US stations (ABC, CBS, NBC, FOX, ESPN, TNT, CNN, MSNBC, Disney, Discovery) during prime evening hours. Healthy edge CDN servers open feeds in **1 to 3 seconds** with immediate audio-video lock. At the same time, scroll forward 48 hours inside your [EPG TV guide](/blog/how-to-use-epg-tv-guide/) and click yesterday's evening news on a Catch-Up enabled channel to confirm instant rewind playback ([Catch-Up guide](/blog/catchup-iptv/)).
 
 ## 3. Stress-Test Your Home Network & Isolate ISP Throttling
 
 Run a throughput check right on your living-room TV or via [Fast.com](https://fast.com/) matching [FCC broadband speed standards](https://www.fcc.gov/consumers/guides/broadband-speed-guide) (`>=10–15 Mbps` for 1080p60, `>=25–35 Mbps` per active 4K stream). If one channel buffers strictly between 7 PM and 10 PM:
 
-- Switch your streaming stick briefly onto your **phone's 5G hotspot**. If the channel immediately plays rock-solid on cellular data, your **home Wi-Fi interference or ISP DNS/routing** caused the drop—not the IPTV provider ([ISP block & DNS diagnostic](/blog/can-internet-provider-block-iptv)).
+- Switch your streaming stick briefly onto your **phone's 5G hotspot**. If the channel immediately plays rock-solid on cellular data, your **home Wi-Fi interference or ISP DNS/routing** caused the drop—not the IPTV provider ([ISP block & DNS diagnostic](/blog/can-internet-provider-block-iptv/)).
 - Toggle TiviMate's Xtream output format temporarily between `MPEG-TS` and `HLS (.m3u8)` to test which handles your router cleaner.
 
 ## 4. Verify VOD Subtitles, Multi-Audio & Seek Scrubbing
 
-Open two 4K UHD releases and one multi-season TV episode inside your Video on Demand catalog. Test English captions (`CC`), scrub forward cleanly to minute `45:00` and `1:20:00` without hanging, and verify your smart TV or soundbar plays spoken dialogue audibly without silent TrueHD/DTS drops ([VOD audio fixes](/blog/iptv-video-on-demand)).
+Open two 4K UHD releases and one multi-season TV episode inside your Video on Demand catalog. Test English captions (`CC`), scrub forward cleanly to minute `45:00` and `1:20:00` without hanging, and verify your smart TV or soundbar plays spoken dialogue audibly without silent TrueHD/DTS drops ([VOD audio fixes](/blog/iptv-video-on-demand/)).
 
 ## 5. Check Simultaneous Screen Behavior Before Upgrading
 
-Remember that most 24-hour trial credentials issue **1 active connection slot** unless arranged otherwise. Make sure you force-close the stream cleanly on your phone before testing on your living-room TV—never open both concurrently during a single-screen test or intentional anti-sharing blocks will pause both displays ([multi-device plan rules](/blog/how-many-devices-one-iptv-subscription)).
+Remember that most 24-hour trial credentials issue **1 active connection slot** unless arranged otherwise. Make sure you force-close the stream cleanly on your phone before testing on your living-room TV—never open both concurrently during a single-screen test or intentional anti-sharing blocks will pause both displays ([multi-device plan rules](/blog/how-many-devices-one-iptv-subscription/)).
 
 ## 6. Send One Real Support Test Question
 
-Before paying for a month or year, send a genuine question about your setup—for example asking how to clean international categories on Samsung IBO Player or set SMB DVR paths in TiviMate. Confirming responsive live help via WhatsApp ([+1 (209) 755-9199](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%0Ai%20would%20like%20to%20enquire%20about%20the%20service)) proves real technicians stand behind the service ([customer support standards](/blog/iptv-customer-service)).
+Before paying for a month or year, send a genuine question about your setup—for example asking how to clean international categories on Samsung IBO Player or set SMB DVR paths in TiviMate. Confirming responsive live help via WhatsApp ([+1 (209) 755-9199](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%0Ai%20would%20like%20to%20enquire%20about%20the%20service)) proves real technicians stand behind the service ([customer support standards](/blog/iptv-customer-service/)).
 
-Ready to run all six checks on your own hardware tonight? Inspect our [4K streaming specs](/4k-iptv), compare **Standard ($13.99/mo)** and **Premium 4K ($16.99/mo)** plans on our [pricing page](/pricing), or request a no-obligation [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.) via WhatsApp now.
+Ready to run all six checks on your own hardware tonight? Inspect our [4K streaming specs](/4k-iptv/), compare **Standard ($13.99/mo)** and **Premium 4K ($16.99/mo)** plans on our [pricing page](/pricing/), or request a no-obligation [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.) via WhatsApp now.

@@ -40,7 +40,7 @@ Before installing anything, note Plex's critical architectural rule: per [Plex L
 
 1. **Plex Media Server + Active Plex Pass:** Live TV tuning, hardware transcoding, and DVR recording require an active paid Plex Pass linked to your home server.
 2. **Threadfin Proxy (`port 34400`):** Open-source binary or Docker container ([Threadfin on GitHub](https://github.com/Threadfin/Threadfin)) replacing outdated unmaintained xTeVe builds with cleaner cron refreshes and web UI filtering.
-3. **Stream Connection Headroom:** Every person watching live via Plex or triggering a scheduled Plex DVR recording opens an active stream through your proxy—pair whole-home Plex sharing with at least a [2-to-5 device plan](/pricing).
+3. **Stream Connection Headroom:** Every person watching live via Plex or triggering a scheduled Plex DVR recording opens an active stream through your proxy—pair whole-home Plex sharing with at least a [2-to-5 device plan](/pricing/).
 
 ## Step-by-Step Setup: Threadfin + Plex Live TV
 
@@ -61,13 +61,13 @@ Spin up Threadfin locally via Windows/macOS executable or Docker Compose (`ports
 ## 2 Solutions If You Want More Than 480 Channels
 
 - **Spin Up Multiple Threadfin Docker Containers:** Run Container A on `:34400` (`US Entertainment + Locals`, 400 ch) and Container B on `:34401` (`US Sports + International`, 400 ch) and add both as separate tuners inside Plex.
-- **Try Jellyfin or Dedicated Apps Instead:** Neither **Jellyfin** nor dedicated players (**TiviMate** on Onn/Firestick, **UHF** on Apple TV) impose a 480-channel ceiling—meaning Firestick/Apple TV owners skip Docker/Threadfin completely in favor of 3-minute native setups ([best IPTV player apps](/blog/best-iptv-player-apps)).
+- **Try Jellyfin or Dedicated Apps Instead:** Neither **Jellyfin** nor dedicated players (**TiviMate** on Onn/Firestick, **UHF** on Apple TV) impose a 480-channel ceiling—meaning Firestick/Apple TV owners skip Docker/Threadfin completely in favor of 3-minute native setups ([best IPTV player apps](/blog/best-iptv-player-apps/)).
 
 ## Troubleshooting Common Plex Live TV Playback Stalls
 
 If channels load smoothly in VLC yet drop out inside Plex after 30 seconds:
 - **Avoid Client Direct-Play `.ts` Failures on Roku & Web:** Set Threadfin's **Buffer** dropdown cleanly to **`FFmpeg`** (or `VLC`) and verify Threadfin allocates 2 MB–4 MB buffer memory so HLS playlists repackage reliably before Plex grabs chunks.
 - **Check Disk Space for Live Timeshift Scratch:** Plex writes pause/rewind live TV buffers to your server transcode SSD; leaving under 20 GB free on an OS SSD causes sudden mid-game stalls!
-- **Watch Out for Concurrency Clashes on 1-Device Plans:** Recording one live game while a living-room Apple TV watches another channel opens **2 simultaneous upstream sockets** via Threadfin ([simultaneous slot math](/blog/how-many-devices-one-iptv-subscription)).
+- **Watch Out for Concurrency Clashes on 1-Device Plans:** Recording one live game while a living-room Apple TV watches another channel opens **2 simultaneous upstream sockets** via Threadfin ([simultaneous slot math](/blog/how-many-devices-one-iptv-subscription/)).
 
-Need tips pre-filtering bloated M3U files beforehand? Read our [M3U editing guide](/blog/how-to-edit-my-iptv-provider-m3u-playlist), explore Roku and PS5 streaming options in our [Roku IPTV guide](/blog/iptv-service-for-roku), or test clean M3U+XMLTV delivery first on a [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).
+Need tips pre-filtering bloated M3U files beforehand? Read our [M3U editing guide](/blog/how-to-edit-my-iptv-provider-m3u-playlist/), explore Roku and PS5 streaming options in our [Roku IPTV guide](/blog/iptv-service-for-roku/), or test clean M3U+XMLTV delivery first on a [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).

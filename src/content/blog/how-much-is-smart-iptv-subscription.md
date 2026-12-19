@@ -36,7 +36,7 @@ Because Smart TV users frequently confuse paying SIPTV's €5.49 software licens
 
 - **7-Day Software Trial:** Installing Smart IPTV on a compatible [Samsung Tizen](https://developer.samsung.com/smarttv) or [LG webOS](https://webostv.developer.lge.com/) television gives you seven full days to test uploaded playlists before activation locks.
 - **One-Time Hardware MAC Activation:** Paying **€5.49** at the official activation portal ([siptv.app/activation](https://siptv.app/activation)) unlocks that specific television's displayed MAC address permanently (no monthly app subscription). If you install Smart IPTV on a second bedroom TV, that second MAC address requires its own €5.49 activation.
-- **Separate Channel Plan:** Because SIPTV is a pure player shell with zero built-in content, you upload an M3U playlist link from a separate provider via [siptv.app/mylist](https://siptv.app/mylist)—check our [Standard ($13.99/mo) & Premium ($16.99/mo) USD plans](/pricing) or test playback free for 24 hours first.
+- **Separate Channel Plan:** Because SIPTV is a pure player shell with zero built-in content, you upload an M3U playlist link from a separate provider via [siptv.app/mylist](https://siptv.app/mylist)—check our [Standard ($13.99/mo) & Premium ($16.99/mo) USD plans](/pricing/) or test playback free for 24 hours first.
 
 ## Step-by-Step: Uploading Your Playlist & Activating SIPTV
 
@@ -59,8 +59,8 @@ Because Smart TV users frequently confuse paying SIPTV's €5.49 software licens
 
 Before typing your Visa or PayPal details on any Smart TV activation website, verify three details to save money and prevent black screens:
 
-- **Watch Out for Lookalike Clone Domains:** Search results frequently contain copycat sites trying to collect $15–$25 "activation fees" on non-official domains. Always type the exact web address printed inside the settings screen of your television (`siptv.app/activation`) and compare your bank confirmation ([scam prevention checklist](/blog/iptv-scams)).
-- **Trim Oversized Playlists First on Older TVs:** Smart TV processors built before 2019 run tight RAM caps compared with modern external boxes. Trying to push a 30 MB, 30,000+ entry M3U URL straight into `siptv.app/mylist` often stalls at `"Playlist loading..."` or drops logos—trimming unused international groups in an [M3U editor](/blog/how-to-edit-my-iptv-provider-m3u-playlist) or switching to a $20–$40 Firestick 4K / Onn 4K Pro solves that permanently.
+- **Watch Out for Lookalike Clone Domains:** Search results frequently contain copycat sites trying to collect $15–$25 "activation fees" on non-official domains. Always type the exact web address printed inside the settings screen of your television (`siptv.app/activation`) and compare your bank confirmation ([scam prevention checklist](/blog/iptv-scams/)).
+- **Trim Oversized Playlists First on Older TVs:** Smart TV processors built before 2019 run tight RAM caps compared with modern external boxes. Trying to push a 30 MB, 30,000+ entry M3U URL straight into `siptv.app/mylist` often stalls at `"Playlist loading..."` or drops logos—trimming unused international groups in an [M3U editor](/blog/how-to-edit-my-iptv-provider-m3u-playlist/) or switching to a $20–$40 Firestick 4K / Onn 4K Pro solves that permanently.
 - **Test Your Subscription First Before Buying the Player License:** Always request a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.) during SIPTV's built-in 7-day trial window first so you confirm smooth US local channels, 60fps sports playback, and EPG loading on your exact Smart TV panel *before* activating the €5.49 MAC license.
 
-Compare native TV apps step by step in our [Samsung & LG Smart TV setup guide](/setup-guide/iptv-smart-tv) and [IBO Player compatibility article](/blog/what-iptv-providers-are-supported-in-ibplayer).
+Compare native TV apps step by step in our [Samsung & LG Smart TV setup guide](/setup-guide/iptv-smart-tv/) and [IBO Player compatibility article](/blog/what-iptv-providers-are-supported-in-ibplayer/).

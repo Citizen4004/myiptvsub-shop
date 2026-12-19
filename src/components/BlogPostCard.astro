@@ -13,7 +13,7 @@ const catSlug = categoryToSlug(post.data.category);
   <div>
     <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
       <a
-        href={`/blog/category/${catSlug}`}
+        href={`/blog/category/${catSlug}/`}
         class="rounded-full bg-[var(--color-blue-soft)] px-3 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[var(--color-blue)] hover:underline"
       >
         {post.data.category}
@@ -22,7 +22,7 @@ const catSlug = categoryToSlug(post.data.category);
     </div>
 
     <h2 class="font-display text-xl font-bold text-[var(--color-ink)] leading-snug mb-2">
-      <a href={`/blog/${post.id}`} class="hover:text-[var(--color-blue)] transition-colors">
+      <a href={`/blog/${post.id}/`} class="hover:text-[var(--color-blue)] transition-colors">
         {post.data.h1}
       </a>
     </h2>
@@ -34,7 +34,7 @@ const catSlug = categoryToSlug(post.data.category);
 
   <div class="mt-5 pt-4 border-t border-[var(--color-edge)] flex items-center justify-between text-xs text-[var(--color-muted)]">
     <time datetime={post.data.dateModified}>Updated {formatReadableDate(post.data.dateModified)}</time>
-    <a href={`/blog/${post.id}`} class="font-semibold text-[var(--color-blue)] hover:underline">
+    <a href={`/blog/${post.id}/`} class="font-semibold text-[var(--color-blue)] hover:underline">
       Read guide &rarr;
     </a>
   </div>

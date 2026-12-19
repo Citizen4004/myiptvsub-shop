@@ -27,7 +27,7 @@ export async function getStaticPaths() {
 const { pagePosts, pageNum, totalPages } = Astro.props;
 const crumbs = [
   { name: 'Home', href: '/' },
-  { name: 'Blog', href: '/blog' },
+  { name: 'Blog', href: '/blog/' },
   { name: `Page ${pageNum}` },
 ];
 ---
@@ -36,7 +36,7 @@ const crumbs = [
   title={`IPTV Blog: US Guides & Tutorials — Page ${pageNum} | My IPTV Sub`}
   description={`Browse page ${pageNum} of My IPTV Sub's plain-English US IPTV guides covering Firestick setup, Smart TV apps, buffering fixes, and IPTV plan comparisons.`}
   keywords={`iptv blog page ${pageNum}, iptv guides usa, iptv tutorials`}
-  canonicalPath={`/blog/page/${pageNum}`}
+  canonicalPath={`/blog/page/${pageNum}/`}
   schemas={[buildBreadcrumbSchema(crumbs)]}
 >
   <section class="wrap pt-8 pb-12">
@@ -45,7 +45,7 @@ const crumbs = [
       IPTV Guides &amp; Advice &mdash; Page {pageNum}
     </h1>
     <p class="mt-2 text-sm text-[var(--color-muted)]">
-      Showing page {pageNum} of {totalPages}. <a href="/blog" class="text-[var(--color-blue)] font-semibold hover:underline">Back to Blog Home</a>
+      Showing page {pageNum} of {totalPages}. <a href="/blog/" class="text-[var(--color-blue)] font-semibold hover:underline">Back to Blog Home</a>
     </p>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-8">
@@ -56,14 +56,14 @@ const crumbs = [
 
     <nav aria-label="Blog pagination" class="mt-10 flex flex-wrap items-center justify-center gap-2">
       <a
-        href="/blog"
+        href="/blog/"
         class="rounded-xl border border-[var(--color-edge)] bg-white px-4 py-2.5 text-sm font-semibold text-[var(--color-fg)] hover:border-[var(--color-blue)]"
       >
         1
       </a>
       {Array.from({ length: totalPages - 1 }, (_, i) => i + 2).map((num) => (
         <a
-          href={`/blog/page/${num}`}
+          href={`/blog/page/${num}/`}
           class:list={[
             'rounded-xl px-4 py-2.5 text-sm font-semibold',
             num === pageNum

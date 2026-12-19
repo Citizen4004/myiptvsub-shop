@@ -26,7 +26,7 @@ const searchData = allPosts.map((p) => ({
   title="IPTV Blog: US Setup, App & Cost Guides | My IPTV Sub"
   description="Practical plain-English IPTV guides for US viewers covering player apps, Firestick and Smart TV setup, buffering fixes, speeds, costs, and legality."
   keywords="iptv blog, iptv guides usa, iptv setup tutorials, iptv troubleshooting"
-  canonicalPath="/blog"
+  canonicalPath="/blog/"
   schemas={[buildBreadcrumbSchema(crumbs)]}
 >
   <section class="wrap pt-8 pb-12">
@@ -61,7 +61,7 @@ const searchData = allPosts.map((p) => ({
     <!-- Category Hubs Navigation -->
     <nav aria-label="Blog categories" class="mt-7 flex flex-wrap gap-2">
       <a
-        href="/blog"
+        href="/blog/"
         class="rounded-full bg-[var(--color-navy)] px-4 py-2 text-xs font-bold text-white"
       >
         All ({allPosts.length})
@@ -70,7 +70,7 @@ const searchData = allPosts.map((p) => ({
         const count = allPosts.filter((p) => p.data.category === cat.name).length;
         return (
           <a
-            href={`/blog/category/${cat.slug}`}
+            href={`/blog/category/${cat.slug}/`}
             class="rounded-full border border-[var(--color-edge)] bg-white px-4 py-2 text-xs font-semibold text-[var(--color-fg)] hover:border-[var(--color-blue)] hover:text-[var(--color-blue)]"
           >
             {cat.name} ({count})
@@ -103,7 +103,7 @@ const searchData = allPosts.map((p) => ({
           <span class="rounded-xl bg-[var(--color-navy)] px-4 py-2.5 text-sm font-bold text-white">Page 1</span>
           {Array.from({ length: totalPages - 1 }, (_, i) => i + 2).map((pNum) => (
             <a
-              href={`/blog/page/${pNum}`}
+              href={`/blog/page/${pNum}/`}
               class="rounded-xl border border-[var(--color-edge)] bg-white px-4 py-2.5 text-sm font-semibold text-[var(--color-fg)] hover:border-[var(--color-blue)]"
             >
               {pNum}
@@ -151,12 +151,12 @@ const searchData = allPosts.map((p) => ({
             <div>
               <span class="rounded-full bg-[var(--color-blue-soft)] px-3 py-0.5 text-[11px] font-bold uppercase text-[var(--color-blue)]">${p.cat}</span>
               <h3 class="font-display text-xl font-bold text-[var(--color-ink)] mt-3 mb-2">
-                <a href="/blog/${p.id}" class="hover:text-[var(--color-blue)]">${p.h1}</a>
+                <a href="/blog/${p.id}/" class="hover:text-[var(--color-blue)]">${p.h1}</a>
               </h3>
               <p class="text-sm text-[var(--color-muted)]">${p.desc}</p>
             </div>
             <div class="mt-4 pt-3 border-t border-[var(--color-edge)]">
-              <a href="/blog/${p.id}" class="text-xs font-semibold text-[var(--color-blue)] hover:underline">Read guide &rarr;</a>
+              <a href="/blog/${p.id}/" class="text-xs font-semibold text-[var(--color-blue)] hover:underline">Read guide &rarr;</a>
             </div>
           </article>`
           )

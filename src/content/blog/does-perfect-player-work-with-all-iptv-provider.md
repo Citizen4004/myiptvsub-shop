@@ -16,7 +16,7 @@ datePublished: "2026-11-21"
 dateModified: "2026-12-07"
 readTime: "5 min read"
 ctaLabel: "See Best Modern Players (2026)"
-ctaHref: "/blog/best-iptv-player-apps"
+ctaHref: "/blog/best-iptv-player-apps/"
 ctaNote: "Compare actively maintained replacements like TiviMate and Sparkle TV."
 imageAlt: "does perfect player work with all iptv provider 2026 guide"
 quickSummary: "Although legacy Perfect Player still opens basic M3U + XMLTV links, it was removed from Google Play and lacks active maintenance or native Xtream Codes support in 2026—making TiviMate, Sparkle TV, and Televizo safer replacements."
@@ -64,7 +64,7 @@ Switching to a current Play Store client keeps your login encrypted, unlocks Cat
 - **For Living-Room Android TV, Google TV Streamer & Firestick:** Choose **TiviMate**. Its optional transparent guide overlay, fast `Up/Down` channel surfing, custom group hiding, and SMB DVR recording deliver everything Perfect Player pioneered without 2018-era crashes.
 - **For Phones, Tablets & Touchscreens:** Choose **Televizo**, which keeps portrait scrolling and touchscreen playback controls fast alongside desktop/TV support.
 - **For Over-the-Air + IPTV Hybrids:** Choose **Sparkle TV**, especially if you combine an HDHomeRun antenna tuner with an internet playlist in one EPG grid.
-- **For Apple TV 4K, iPhone & iPad:** Skip Android-derived apps completely and install **UHF** or **Chillio**, both optimized natively for Apple Silicon hardware decoding and iCloud playlist syncing ([Apple TV setup walkthrough](/setup-guide/iptv-apple-tv)).
+- **For Apple TV 4K, iPhone & iPad:** Skip Android-derived apps completely and install **UHF** or **Chillio**, both optimized natively for Apple Silicon hardware decoding and iCloud playlist syncing ([Apple TV setup walkthrough](/setup-guide/iptv-apple-tv/)).
 
 ## Step-by-Step Transition: Moving Your Setup Off Perfect Player
 
@@ -74,4 +74,4 @@ Switching to TiviMate takes under five minutes without losing any channels:
 2. Install TiviMate on your Firestick, Onn 4K Pro, or Google TV box and choose **Add Playlist &rarr; Xtream Codes** (never re-enter flat M3U unless your provider genuinely lacks Xtream endpoints).
 3. Under **Settings &rarr; Appearance &rarr; TV Guide**, enable *Show channel numbers* and *Two-line program titles* to recreate Perfect Player's familiar grid instantly while gaining modern 60fps smoothness and Catch-Up icons.
 
-Compare every streaming client side by side in our [2026 player app comparison](/blog/best-iptv-player-apps) or follow the step-by-step [Android TV & Firestick setup guide](/setup-guide/iptv-android) to move off Perfect Player in under five minutes.
+Compare every streaming client side by side in our [2026 player app comparison](/blog/best-iptv-player-apps/) or follow the step-by-step [Android TV & Firestick setup guide](/setup-guide/iptv-android/) to move off Perfect Player in under five minutes.

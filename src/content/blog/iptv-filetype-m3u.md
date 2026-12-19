@@ -56,18 +56,18 @@ If you want genuinely free, non-pirated public M3U playlists strictly for testin
 
 1. Use the community-vetted [iptv-org/iptv GitHub repository](https://github.com/iptv-org/iptv), which indexes **legal, publicly broadcast over-the-air, local public-access, news, and official FAST streams** worldwide—explicitly excluding leaked private logins.
 2. Pick a filtered regional file (such as `https://iptv-org.github.io/iptv/countries/us.m3u`) rather than loading the entire global list, so low-RAM TVs stay responsive.
-3. Pair it with matching free schedule guides covered in our dedicated [`iptv-org/epg` guide](/blog/iptv-org-epg) or legitimate zero-cost FAST apps in our [free IPTV services breakdown](/blog/free-iptv-service).
+3. Pair it with matching free schedule guides covered in our dedicated [`iptv-org/epg` guide](/blog/iptv-org-epg/) or legitimate zero-cost FAST apps in our [free IPTV services breakdown](/blog/free-iptv-service/).
 
 ## Private Playlists vs. Public Searches
 
-Remember also never to upload your own paid M3U URL to untrusted public web validators or anonymous online "M3U checkers"—any server that logs your pasted URL holds your private username and password. When trimming groups, stick to trusted tools like TiviMate's built-in *Manage Groups* or private local proxies covered in our [M3U playlist editing guide](/blog/how-to-edit-my-iptv-provider-m3u-playlist).
+Remember also never to upload your own paid M3U URL to untrusted public web validators or anonymous online "M3U checkers"—any server that logs your pasted URL holds your private username and password. When trimming groups, stick to trusted tools like TiviMate's built-in *Manage Groups* or private local proxies covered in our [M3U playlist editing guide](/blog/how-to-edit-my-iptv-provider-m3u-playlist/).
 
 ## Safer Legal Ways to Test Apps Without Risky M3U Dumps
 
 If your only goal right now is learning how VLC, TiviMate, UHF, or Kodi organize live feeds and EPG tiles before spending any money:
 
 1. **Load Open-Source Public Feeds:** Point VLC at `iptv-org`'s official US or news playlists to check local Wi-Fi bandwidth and aspect scaling risk-free.
-2. **Try Built-In US FAST Platforms:** Install Tubi, Pluto TV, or Sling Freestream natively on Firestick, Roku, or Apple TV for hundreds of legal live channels ([free IPTV options](/blog/free-iptv-service)).
+2. **Try Built-In US FAST Platforms:** Install Tubi, Pluto TV, or Sling Freestream natively on Firestick, Roku, or Apple TV for hundreds of legal live channels ([free IPTV options](/blog/free-iptv-service/)).
 3. **Use a Dedicated 24-Hour Private Test Account:** When you actually want to evaluate paid US local affiliates, 60fps NFL/NBA streams, and structured VOD without sharing slots with 500 strangers from a Google `.m3u` search, request a single-user 24-hour trial line instead.
 
-Need reliable US locals (CBS, NBC, ABC, FOX), 60fps live sports, and 4K VOD on your own private login? Compare our [Standard ($13.99/mo) & Premium ($16.99/mo) USD plans](/pricing), read our [M3U vs. Xtream Codes comparison](/blog/m3u-vs-xtream-codes), or test your setup with a private [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).
+Need reliable US locals (CBS, NBC, ABC, FOX), 60fps live sports, and 4K VOD on your own private login? Compare our [Standard ($13.99/mo) & Premium ($16.99/mo) USD plans](/pricing/), read our [M3U vs. Xtream Codes comparison](/blog/m3u-vs-xtream-codes/), or test your setup with a private [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).

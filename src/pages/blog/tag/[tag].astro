@@ -46,7 +46,7 @@ const tagDescription =
   tagDescCandidates[tagDescCandidates.length - 1];
 const crumbs = [
   { name: 'Home', href: '/' },
-  { name: 'Blog', href: '/blog' },
+  { name: 'Blog', href: '/blog/' },
   { name: `Tag: ${tagLabel}` },
 ];
 ---
@@ -55,7 +55,7 @@ const crumbs = [
   title={tagTitle}
   description={tagDescription}
   keywords={`${tagLabel} iptv, my iptv sub ${tagLabel}`}
-  canonicalPath={`/blog/tag/${tagSlug}`}
+  canonicalPath={`/blog/tag/${tagSlug}/`}
   noindex={posts.length < 2}
   schemas={[buildBreadcrumbSchema(crumbs)]}
 >
@@ -66,7 +66,7 @@ const crumbs = [
       Articles Tagged: {tagLabel}
     </h1>
     <p class="mt-2 text-sm text-[var(--color-muted)]">
-      {posts.length} {posts.length === 1 ? 'article' : 'articles'} in this tag cluster. <a href="/blog" class="text-[var(--color-blue)] font-semibold hover:underline">Browse all categories</a>.
+      {posts.length} {posts.length === 1 ? 'article' : 'articles'} in this tag cluster. <a href="/blog/" class="text-[var(--color-blue)] font-semibold hover:underline">Browse all categories</a>.
     </p>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-8">

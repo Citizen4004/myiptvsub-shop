@@ -4,6 +4,19 @@ export const FREE_TRIAL_HREF = `https://wa.me/12097559199?text=${encodeURICompon
 export const WHATSAPP_ENQUIRY_MESSAGE = 'Hello My IPTV Sub\ni would like to enquire about the service';
 export const WHATSAPP_ENQUIRY_HREF = `https://wa.me/12097559199?text=${encodeURIComponent(WHATSAPP_ENQUIRY_MESSAGE)}`;
 
+/** Normalize an internal path (preserving query/hash) to always end with '/'. */
+export function withTrailingSlash(path: string): string {
+  if (!path) return '/';
+  const [beforeHash, hash] = path.split('#');
+  const [pathname, query] = beforeHash.split('?');
+  const normalizedPath =
+    pathname === '/' || /\.[a-z0-9]+$/i.test(pathname)
+      ? pathname
+      : `${pathname.replace(/\/+$/, '')}/`;
+  const withQuery = query !== undefined ? `${normalizedPath}?${query}` : normalizedPath;
+  return hash !== undefined ? `${withQuery}#${hash}` : withQuery;
+}
+
 export const SITE = {
   brandName: 'My IPTV Sub',
   domain: 'https://myiptvsub.shop',
@@ -220,7 +233,7 @@ export const DEVICE_GUIDES = [
     shortName: 'Firestick',
     time: '10 minutes',
     summary: 'Sideload TiviMate or IPTV Smarters Pro using the Amazon Downloader app.',
-    href: '/setup-guide/iptv-firestick',
+    href: '/setup-guide/iptv-firestick/',
   },
   {
     slug: 'iptv-smart-tv',
@@ -228,7 +241,7 @@ export const DEVICE_GUIDES = [
     shortName: 'Smart TV',
     time: '10 minutes',
     summary: 'Activate IBO Player or SmartOne on Tizen and webOS TVs with MAC pairing.',
-    href: '/setup-guide/iptv-smart-tv',
+    href: '/setup-guide/iptv-smart-tv/',
   },
   {
     slug: 'iptv-apple-tv',
@@ -236,7 +249,7 @@ export const DEVICE_GUIDES = [
     shortName: 'Apple TV',
     time: '8 minutes',
     summary: 'Sign in with Xtream Codes using UHF, Chillio, or IPTVX from the App Store.',
-    href: '/setup-guide/iptv-apple-tv',
+    href: '/setup-guide/iptv-apple-tv/',
   },
   {
     slug: 'iptv-android',
@@ -244,7 +257,7 @@ export const DEVICE_GUIDES = [
     shortName: 'Android',
     time: '8 minutes',
     summary: 'Install TiviMate or Sparkle TV directly from Google Play on Shield, Onn, or phones.',
-    href: '/setup-guide/iptv-android',
+    href: '/setup-guide/iptv-android/',
   },
   {
     slug: 'iptv-iphone-ipad',
@@ -252,7 +265,7 @@ export const DEVICE_GUIDES = [
     shortName: 'iPhone & iPad',
     time: '6 minutes',
     summary: 'Stream on iOS with Smarters Player Lite, UHF, or GSE and cast via AirPlay.',
-    href: '/setup-guide/iptv-iphone-ipad',
+    href: '/setup-guide/iptv-iphone-ipad/',
   },
   {
     slug: 'iptv-windows-mac',
@@ -260,7 +273,7 @@ export const DEVICE_GUIDES = [
     shortName: 'Windows & Mac',
     time: '6 minutes',
     summary: 'Watch on desktop using VLC Media Player, M3U playlists, or native desktop apps.',
-    href: '/setup-guide/iptv-windows-mac',
+    href: '/setup-guide/iptv-windows-mac/',
   },
   {
     slug: 'iptv-mag-box',
@@ -268,7 +281,7 @@ export const DEVICE_GUIDES = [
     shortName: 'MAG Box',
     time: '5 minutes',
     summary: 'Pair your Infomir MAG portal using your 00:1A:79 hardware MAC address.',
-    href: '/setup-guide/iptv-mag-box',
+    href: '/setup-guide/iptv-mag-box/',
   },
 ];
 
@@ -332,10 +345,10 @@ export const BLOG_CATEGORIES: BlogCategoryInfo[] = [
 
 export const NAV_LINKS = [
   { label: 'Home', href: '/' },
-  { label: 'Pricing', href: '/pricing' },
-  { label: '4K IPTV', href: '/4k-iptv' },
-  { label: 'Setup Guides', href: '/setup-guide', hasDropdown: true },
-  { label: 'Channels', href: '/channels' },
-  { label: 'FAQ', href: '/faq' },
-  { label: 'Contact', href: '/contact' },
+  { label: 'Pricing', href: '/pricing/' },
+  { label: '4K IPTV', href: '/4k-iptv/' },
+  { label: 'Setup Guides', href: '/setup-guide/', hasDropdown: true },
+  { label: 'Channels', href: '/channels/' },
+  { label: 'FAQ', href: '/faq/' },
+  { label: 'Contact', href: '/contact/' },
 ];

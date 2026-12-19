@@ -90,7 +90,7 @@ const { currentPath } = Astro.props;
         Free Trial
       </a>
       <a
-        href="/pricing"
+        href="/pricing/"
         class="btn-primary hidden sm:inline-flex items-center justify-center px-4 py-2.5 text-sm min-h-[42px]"
       >
         Subscribe Now
@@ -124,12 +124,12 @@ const { currentPath } = Astro.props;
           {item.label}
         </a>
       ))}
-      <a href="/blog" class="rounded-xl px-3 py-2.5 text-base font-medium text-[var(--color-fg)]">
+      <a href="/blog/" class="rounded-xl px-3 py-2.5 text-base font-medium text-[var(--color-fg)]">
         Blog & Guides
       </a>
       <div class="pt-2 grid grid-cols-2 gap-2">
         <a href={SITE.freeTrialHref} target="_blank" rel="noopener noreferrer" class="btn-coral py-3 text-center text-sm">Free Trial</a>
-        <a href="/pricing" class="btn-primary py-3 text-center text-sm">Subscribe Now</a>
+        <a href="/pricing/" class="btn-primary py-3 text-center text-sm">Subscribe Now</a>
       </div>
     </nav>
   </div>

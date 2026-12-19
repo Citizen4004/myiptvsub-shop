@@ -16,7 +16,7 @@ datePublished: "2026-11-21"
 dateModified: "2026-12-09"
 readTime: "6 min read"
 ctaLabel: "See US Local & Sports Lineups"
-ctaHref: "/channels"
+ctaHref: "/channels/"
 ctaNote: "Pair your OTA setup with 17,000+ (Standard) to 33,000+ (Premium) live channels and 100,000+–120,000+ VOD titles on My IPTV Sub."
 imageAlt: "hdhomerun iptv hybrid setup combining antenna locals with streaming"
 quickSummary: "Pairing a SiliconDust HDHomeRun antenna tuner with an IPTV M3U playlist inside Channels DVR or Plex gives US households zero-delay OTA local CBS, NBC, ABC, and FOX alongside cable and sports networks in one TV guide."
@@ -35,7 +35,7 @@ Because network software accepts both physical HDHomeRun LAN tuners and custom M
 ## Why US Cord-Cutters Combine HDHomeRun + IPTV
 
 - **Zero Broadcast Delay on Hometown NFL & Weather Emergencies:** An indoor or attic UHF/VHF antenna plugged into a Gigabit [HDHomeRun FLEX 4K](https://www.silicondust.com/hdhomerun/) decodes real-time ATSC broadcasts directly over your home LAN—cutting out the 15-to-45 second internet encoding lag that triggers group-chat touchdown spoilers.
-- **Zero Monthly Internet Bandwidth Used for Locals:** Watching morning local news and prime-time CBS/NBC over an antenna consumes **0 GB** against legacy monthly ISP quotas ([Xfinity/Cox data cap breakdown](/blog/will-my-internet-provider-charge-me-for-using-iptv)) and stays running even if city street fiber drops in a storm.
+- **Zero Monthly Internet Bandwidth Used for Locals:** Watching morning local news and prime-time CBS/NBC over an antenna consumes **0 GB** against legacy monthly ISP quotas ([Xfinity/Cox data cap breakdown](/blog/will-my-internet-provider-charge-me-for-using-iptv/)) and stays running even if city street fiber drops in a storm.
 - **Complete Cable, Out-of-Market Sports & VOD Coverage:** Your IPTV subscription effortlessly fills in ESPN, TNT, NBA/NFL out-of-market stations, RSNs, and 100K+–120K+ on-demand movies missing from local radio towers.
 
 ## Option A: Channels DVR (Easiest Native Hardware + M3U Merge)
@@ -50,7 +50,7 @@ If you hate keeping a desktop PC or NAS powered on 24/7 just to run Plex or Chan
 
 ## Option C: Plex Live TV & DVR (+ Threadfin Proxy)
 
-Plex natively auto-discovers physical HDHomeRun hardware ([Plex Live TV & DVR docs](https://support.plex.tv/articles/225877347-live-tv-dvr/)), making OTA locals trivial to record with commercial skip. To stack live IPTV channels right next to your antenna inside Plex, deploy **Threadfin** (`port 34400`), keep your IPTV M3U filtered cleanly under Plex's **480-channel ceiling** ([step-by-step Plex + Threadfin setup guide](/blog/plex-for-iptv)), and add Threadfin as Tuner #2.
+Plex natively auto-discovers physical HDHomeRun hardware ([Plex Live TV & DVR docs](https://support.plex.tv/articles/225877347-live-tv-dvr/)), making OTA locals trivial to record with commercial skip. To stack live IPTV channels right next to your antenna inside Plex, deploy **Threadfin** (`port 34400`), keep your IPTV M3U filtered cleanly under Plex's **480-channel ceiling** ([step-by-step Plex + Threadfin setup guide](/blog/plex-for-iptv/)), and add Threadfin as Tuner #2.
 
 ## Important Caveat in 2026: ATSC 3.0 (`NEXTGEN TV`) DRM Encryption
 
@@ -63,4 +63,4 @@ Before spending $200 on a **HDHomeRun FLEX 4K** expecting 4K DRM locals in every
 
 Remember one nice bonus of splitting locals onto HDHomeRun: watching a raw 15 Mbps OTA ATSC 1.0 channel consumes **local LAN Wi-Fi/Ethernet only** (`0 bytes` of your internet ISP speed!), keeping full broadband bandwidth wide open for kids' gaming or 4K IPTV VOD. If scheduling Plex or Channels DVR recordings onto a NAS drive, budget roughly **5–7 GB/hour** for uncompressed MPEG-2 OTA recordings compared with **~4.5 GB/hour** for `H.264/HEVC` IPTV streams—and use commercial-skip detection inside Channels DVR or Plex Pass to trim local football breaks seamlessly.
 
-Verify your hometown market affiliates in our [US local channels IPTV guide](/blog/iptv-with-local-channels), compare [household equipment upgrades](/blog/iptv-equipment), or test how smoothly IPTV pairs beside an antenna on a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).
+Verify your hometown market affiliates in our [US local channels IPTV guide](/blog/iptv-with-local-channels/), compare [household equipment upgrades](/blog/iptv-equipment/), or test how smoothly IPTV pairs beside an antenna on a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).

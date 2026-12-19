@@ -39,7 +39,7 @@ Under the NBA's 2025–26+ US media-rights structure, live national games split 
 | **[NBA League Pass](https://www.nba.com/watch/league-pass-stream) (Standard / Premium)** | ~$16.99/mo (~$99–$100/yr) or ~$24.99/mo | Out-of-market regular season games | Blocks all in-market hometown RSN games (72h delay) + all ESPN/ABC/NBC/Peacock/Prime games |
 | **RSN Direct App (e.g., FanDuel Sports Network / MSG+)** | ~$19.99–$29.99/mo per territory | Local hometown NBA team only | Misses all national games & other 29 out-of-market franchises |
 | **YouTube TV / Hulu Live + Prime + Peacock** | ~$100–$120+/mo combined | ABC, ESPN, NBC, Peacock, Prime | Still lacks several Regional Sports Networks (FanDuel/MSG/YES gaps) |
-| **Unified Live IPTV (My IPTV Sub)** | **$13.99/mo+ USD** *(1–5 devices)* | Local RSNs + ESPN/ABC + NBC + League Pass team channels | Combines hometown + out-of-market feeds inside one TV interface ([pricing](/pricing)) |
+| **Unified Live IPTV (My IPTV Sub)** | **$13.99/mo+ USD** *(1–5 devices)* | Local RSNs + ESPN/ABC + NBC + League Pass team channels | Combines hometown + out-of-market feeds inside one TV interface ([pricing](/pricing/)) |
 
 ## Why NBA League Pass Blackouts Frustrate Cord-Cutters
 
@@ -53,7 +53,7 @@ Passing a fast break cleanly from corner to corner requires matching source fram
 
 1. **Enable Frame-Rate Matching (`59.94Hz`):** On Apple TV 4K (*Settings &rarr; Video and Audio &rarr; Match Content*), toggle **Match Frame Rate** ON ([Apple TV display settings](https://support.apple.com/en-us/102277)), or enable *Auto frame rate (AFR)* inside **TiviMate** (*Settings &rarr; Playback &rarr; Auto frame rate*) on NVIDIA Shield and Firestick 4K Max. Without AFR, 60fps ESPN/NBC basketball judders visibly on 24Hz/120Hz panels during full-court camera pans.
 2. **Verify Native 60fps Over High Bitrate 30fps:** Tap *Select* in TiviMate during pre-game tip-off to check `60fps` inside the stream telemetry bar. A clean `720p60` ABC/ESPN broadcast (native ATSC broadcast standard) or `1080p60` RSN feed tracks shooting arcs and shot clocks far crisper than an upscaled `30fps` stream.
-3. **Wire Ethernet for Multi-Game Nights & Catch-Up:** When flipping between East Coast 7:00 PM tip-offs and West Coast 10:30 PM games—or watching two games side by side in TiviMate **Multiview** (requires a [2+ device plan](/pricing))—wired Gigabit Ethernet or clean 5 GHz Wi-Fi prevents audio drift and quarter-break buffering ([buffering guide](/blog/how-to-fix-iptv-buffering)).
+3. **Wire Ethernet for Multi-Game Nights & Catch-Up:** When flipping between East Coast 7:00 PM tip-offs and West Coast 10:30 PM games—or watching two games side by side in TiviMate **Multiview** (requires a [2+ device plan](/pricing/))—wired Gigabit Ethernet or clean 5 GHz Wi-Fi prevents audio drift and quarter-break buffering ([buffering guide](/blog/how-to-fix-iptv-buffering/)).
 
 ## Organizing a Custom NBA Group for Playoff & Regular-Season Nights
 
@@ -61,6 +61,6 @@ Because scrolling through 20,000+ global channels during a tight fourth quarter 
 
 - Pin your hometown **Regional Sports Network** alongside **ESPN, ESPN2, ABC, NBC, NBA TV**, and top out-of-market **NBA League Pass team channels** into one dedicated Favorites tab inside TiviMate or UHF.
 - Add alternate Canadian/UK international sports relays (like **TSN** or **Sportsnet**, which often broadcast overlapping marquee NBA matchups in clean 60fps) right underneath your primary US feeds as instant one-click backups during high-traffic playoff tip-offs.
-- Confirm Catch-Up clock icons appear on your favorite US sports networks so East Coast viewers can catch midnight Pacific games cleanly at breakfast without hunting spoiler-filled highlight reels ([Catch-Up TV guide](/blog/catchup-iptv)).
+- Confirm Catch-Up clock icons appear on your favorite US sports networks so East Coast viewers can catch midnight Pacific games cleanly at breakfast without hunting spoiler-filled highlight reels ([Catch-Up TV guide](/blog/catchup-iptv/)).
 
-Test your favorite NBA team's local RSN plus ESPN, ABC, and NBC feeds live during an evening slate using a [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.), or dive deeper into broadcast codecs in our [best IPTV for sports guide](/blog/best-iptv-for-sports) and [US channels overview](/channels).
+Test your favorite NBA team's local RSN plus ESPN, ABC, and NBC feeds live during an evening slate using a [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.), or dive deeper into broadcast codecs in our [best IPTV for sports guide](/blog/best-iptv-for-sports/) and [US channels overview](/channels/).

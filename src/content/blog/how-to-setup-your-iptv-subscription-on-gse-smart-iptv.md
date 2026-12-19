@@ -49,13 +49,13 @@ If you only have a flat M3U link or customized your channel list with an editor 
 
 1. Open **Menu (&equiv;) &rarr; Remote Playlists &rarr; `+` &rarr; Add M3U URL**, paste your full playlist URL, and save.
 2. Next, open **Menu (&equiv;) &rarr; EPG Program Guide &rarr; `+` &rarr; Add Remote EPG Source**, paste your companion `.xml` or `.xml.gz` XMLTV schedule URL, and let GSE parse guide listings for 30–60 seconds.
-3. *Performance Tip:* Older iPads or Android phones can stall parsing unedited 30,000-line M3U playlists—trim unused international groups beforehand using our [M3U playlist editing guide](/blog/how-to-edit-my-iptv-provider-m3u-playlist).
+3. *Performance Tip:* Older iPads or Android phones can stall parsing unedited 30,000-line M3U playlists—trim unused international groups beforehand using our [M3U playlist editing guide](/blog/how-to-edit-my-iptv-provider-m3u-playlist/).
 
 ## Fixing Common GSE Smart IPTV Playback & Casting Issues
 
 | Issue in GSE | Likely Cause | Quick Fix |
 |---|---|---|
-| **"Invalid Server URL" or Timeout** | Extra trailing space, HTTP vs. HTTPS typo, or ISP DNS block | Re-paste URL carefully without spaces; test cellular hotspot vs. home Wi-Fi ([ISP block guide](/blog/can-internet-provider-block-iptv)) |
+| **"Invalid Server URL" or Timeout** | Extra trailing space, HTTP vs. HTTPS typo, or ISP DNS block | Re-paste URL carefully without spaces; test cellular hotspot vs. home Wi-Fi ([ISP block guide](/blog/can-internet-provider-block-iptv/)) |
 | **Blank Guide / "No EPG Data"** | Added flat M3U without a companion XMLTV source, or wrong offset | Add Remote EPG link or switch login method to Xtream Codes API |
 | **Picture Plays With Silent VOD Audio** | Cinema file uses DTS / TrueHD audio unsupported by default decoder | Open GSE player controls &rarr; swap built-in decoder (`FFmpeg` / hardware vs. software) or open in [VLC](https://www.videolan.org/vlc/) |
 | **AirPlay / Chromecast Drops Video** | Casting incompatible `.ts` format directly to TV | Change stream output format from `MPEG-TS` to `HLS (.m3u8)` in GSE settings before AirPlay |
@@ -64,7 +64,7 @@ If you only have a flat M3U link or customized your channel list with an editor 
 
 While GSE Smart IPTV was a pioneer for mobile M3U playback (check store listings carefully on the [Apple App Store](https://apps.apple.com/) and [Google Play Store](https://play.google.com/store) to avoid similarly named paid clones), newer players outperform GSE significantly on modern 4K hardware:
 
-- **iPhone, iPad, Mac & Apple TV:** **UHF** and **Chillio** leverage Apple's native AVFoundation / Metal decoder ([Apple AVFoundation docs](https://developer.apple.com/documentation/avfoundation)), add smooth iCloud favorite syncing across all your Apple devices, and support Picture-in-Picture cleanly—see our [Chillio player review](/blog/chillio-iptv-player) and [iPhone/iPad setup guide](/setup-guide/iptv-iphone-ipad).
+- **iPhone, iPad, Mac & Apple TV:** **UHF** and **Chillio** leverage Apple's native AVFoundation / Metal decoder ([Apple AVFoundation docs](https://developer.apple.com/documentation/avfoundation)), add smooth iCloud favorite syncing across all your Apple devices, and support Picture-in-Picture cleanly—see our [Chillio player review](/blog/chillio-iptv-player/) and [iPhone/iPad setup guide](/setup-guide/iptv-iphone-ipad/).
 - **Android Phones, Tablets & Google TV:** **Televizo** (built for touchscreens) and **TiviMate** (built for living-room TVs) offer noticeably cleaner grid EPG navigation, easier group hiding, and stronger 60fps sports buffering controls.
 
 ## Essential Safety & Backup Habits Inside GSE
@@ -73,6 +73,6 @@ Before committing favorites and custom folders on an iPhone or iPad, protect you
 
 - **Verify the Publisher Name Before Paying Pro Fees:** Dozens of similarly named "GSE Player" utilities exist on mobile app stores. Confirm developer ratings and recent changelog activity before purchasing in-app "Pro" upgrades—and never buy credentials directly inside an app banner.
 - **Keep Xtream Credentials Backed Up:** Always store your Server URL, Username, and Password inside a password manager so migrating from GSE to UHF, Chillio, or TiviMate takes less than 60 seconds without opening support tickets.
-- **Mind Concurrent Device Caps When Casting:** Watching live TV on an iPad while mirroring AirPlay counts as one connection, whereas opening the same login simultaneously on both your iPhone and your living-room TV uses two simultaneous slots ([multi-device plan math](/blog/how-many-devices-one-iptv-subscription)).
+- **Mind Concurrent Device Caps When Casting:** Watching live TV on an iPad while mirroring AirPlay counts as one connection, whereas opening the same login simultaneously on both your iPhone and your living-room TV uses two simultaneous slots ([multi-device plan math](/blog/how-many-devices-one-iptv-subscription/)).
 
-Compare every platform option in our [2026 best IPTV player apps matrix](/blog/best-iptv-player-apps), or grab Xtream Codes credentials ready for any app with a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).
+Compare every platform option in our [2026 best IPTV player apps matrix](/blog/best-iptv-player-apps/), or grab Xtream Codes credentials ready for any app with a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).

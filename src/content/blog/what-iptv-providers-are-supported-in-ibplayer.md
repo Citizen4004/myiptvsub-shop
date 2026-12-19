@@ -39,7 +39,7 @@ Understanding the split between **app software licensing** and your **TV channel
 | Layer | Who Manages It? | Typical Cost | What It Unlocks |
 |---|---|---|---|
 | **IBO Player Software** | IBO Player app developers ([iboplayer.com](https://iboplayer.com/)) | **7-day free trial**, then ~€7–€10 one-time per TV MAC | Opens the interface on that specific TV forever (zero channels built in) |
-| **Live TV & VOD Playlist** | Your IPTV provider ([My IPTV Sub Plans](/pricing)) | From **$13.99/mo** Standard or **$16.99/mo** Premium | Supplies US locals, 60fps sports, EPG guide schedules, and VOD cinema |
+| **Live TV & VOD Playlist** | Your IPTV provider ([My IPTV Sub Plans](/pricing/)) | From **$13.99/mo** Standard or **$16.99/mo** Premium | Supplies US locals, 60fps sports, EPG guide schedules, and VOD cinema |
 
 - **Supported Input Protocols:** Both flat **M3U / M3U8** links and **Xtream Codes API** (`Server URL + Username + Password`) work seamlessly inside the IBO portal—choose Xtream Codes whenever provided because it splits Live TV, Movies, Series, and Catch-Up into fast category tiles.
 - **Supported Operating Systems:** [Samsung Tizen Smart TVs](https://developer.samsung.com/smarttv) (`Tizen 4.0+` / 2018 and newer), [LG webOS Smart TVs](https://webostv.developer.lge.com/), Android TV / Google TV, Apple TV, and Amazon Fire TV.
@@ -53,19 +53,19 @@ Understanding the split between **app software licensing** and your **TV channel
 
 ## Fixing Common IBO Player Errors on Samsung & LG Smart TVs
 
-- **"Playlist Loading Timeout" on Large 30,000+ Lists:** Older 2018–2020 Smart TVs carry only 1.5–2 GB of RAM. When loading giant international playlists, toggle unused foreign groups off inside your portal account or pre-trim the list with our [M3U playlist editor workflow](/blog/how-to-edit-my-iptv-provider-m3u-playlist) so your TV caches only 400–1,000 stations.
+- **"Playlist Loading Timeout" on Large 30,000+ Lists:** Older 2018–2020 Smart TVs carry only 1.5–2 GB of RAM. When loading giant international playlists, toggle unused foreign groups off inside your portal account or pre-trim the list with our [M3U playlist editor workflow](/blog/how-to-edit-my-iptv-provider-m3u-playlist/) so your TV caches only 400–1,000 stations.
 - **Channel Plays With No Sound or Wrong Track:** During live playback, tap the **Audio / Settings gear** inside IBO Player's OSD bar and switch the built-in decoder (`VLC / AV / Exo` toggle depending on IBO Player version) or toggle *AAC/AC3 stereo mix*.
 - **"Playlist Expired" After 7 Days Even Though Subscription Is Active:** That warning almost always means IBO Player's own **7-day software trial** ended, not your TV plan. Confirm whether you paid IBO's developer app license on `iboplayer.com`—or plug in an inexpensive $20–$40 Onn 4K / Firestick running free TiviMate basic mode if you plan to replace the TV soon.
 
 ## Alternative Players Supporting Multi-Provider Switching
 
-Many users appreciate IBO Player because its portal lets one household save **multiple playlists** on the same Smart TV—making failover backups ([keeping 2 providers](/blog/can-i-have-2-providers-for-iptv)) simple with one remote tap.
+Many users appreciate IBO Player because its portal lets one household save **multiple playlists** on the same Smart TV—making failover backups ([keeping 2 providers](/blog/can-i-have-2-providers-for-iptv/)) simple with one remote tap.
 
 ## Quick Security Check Before Paying IBO Developer Fees
 
 Because dozens of copycat Smart TV apps impersonate IBO Player inside search results and app stores:
-- Double-check that your browser bar matches **`iboplayer.com`** exactly—never pay €20–€35 on third-party reseller lookalikes that promise "channels included" alongside software activation ([IPTV scam checklist](/blog/iptv-scams)).
+- Double-check that your browser bar matches **`iboplayer.com`** exactly—never pay €20–€35 on third-party reseller lookalikes that promise "channels included" alongside software activation ([IPTV scam checklist](/blog/iptv-scams/)).
 - Never post photos showing both your **MAC Address** and **Device Key** in public Facebook/Reddit support threads; anyone reading those two numbers can overwrite or delete playlists from your Smart TV remotely.
 - Note that upgrading TVs later means activating the new television's distinct hardware MAC—so if you swap living-room TVs every couple of years, plugging a $30 Firestick or $50 Onn 4K Pro running portable TiviMate moves effortlessly between televisions.
 
-For full Samsung and LG screen tips, check our [Smart TV setup guide](/setup-guide/iptv-smart-tv), compare [Smart IPTV (SIPTV) app fees](/blog/how-much-is-smart-iptv-subscription), or grab live test credentials via a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).
+For full Samsung and LG screen tips, check our [Smart TV setup guide](/setup-guide/iptv-smart-tv/), compare [Smart IPTV (SIPTV) app fees](/blog/how-much-is-smart-iptv-subscription/), or grab live test credentials via a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).

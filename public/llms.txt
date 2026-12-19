@@ -16,23 +16,23 @@
 
 ## Key Pages
 - [Home](https://myiptvsub.shop/): Overview of US 4K IPTV plans, features, device compatibility, and FAQs
-- [Pricing](https://myiptvsub.shop/pricing): Full 1–5 device × 1/3/6/12-month USD pricing matrix
+- [Pricing](https://myiptvsub.shop/pricing/): Full 1–5 device × 1/3/6/12-month USD pricing matrix
 - [Free 24-Hour Trial (WhatsApp)](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%20%F0%9F%91%8B%0AI%20would%20like%20to%20get%20a%20free%20trial%21): Request a 24-hour test line directly via WhatsApp without entering a credit card or email form
-- [4K IPTV](https://myiptvsub.shop/4k-iptv): Ultra HD bitrate specs (25 Mbps), HEVC requirements, and hardware guidance
-- [Channel Categories](https://myiptvsub.shop/channels): US News, Sports, Entertainment, Kids & Family, Movies/VOD, and International feeds
-- [IPTV vs Cable](https://myiptvsub.shop/compare/iptv-vs-cable): 12-month itemized household cost comparison against US cable TV
-- [Setup Guides](https://myiptvsub.shop/setup-guide): Walkthroughs for Firestick, Samsung/LG Smart TV, Apple TV, Android TV, iOS, Windows/Mac, and MAG boxes
-- [FAQ](https://myiptvsub.shop/faq): Answers on billing, trials, setup, streaming speeds, and support
-- [About](https://myiptvsub.shop/about): Operations, US routing standards, and support workflow
-- [Contact](https://myiptvsub.shop/contact): Direct WhatsApp live chat support and email
+- [4K IPTV](https://myiptvsub.shop/4k-iptv/): Ultra HD bitrate specs (25 Mbps), HEVC requirements, and hardware guidance
+- [Channel Categories](https://myiptvsub.shop/channels/): US News, Sports, Entertainment, Kids & Family, Movies/VOD, and International feeds
+- [IPTV vs Cable](https://myiptvsub.shop/compare/iptv-vs-cable/): 12-month itemized household cost comparison against US cable TV
+- [Setup Guides](https://myiptvsub.shop/setup-guide/): Walkthroughs for Firestick, Samsung/LG Smart TV, Apple TV, Android TV, iOS, Windows/Mac, and MAG boxes
+- [FAQ](https://myiptvsub.shop/faq/): Answers on billing, trials, setup, streaming speeds, and support
+- [About](https://myiptvsub.shop/about/): Operations, US routing standards, and support workflow
+- [Contact](https://myiptvsub.shop/contact/): Direct WhatsApp live chat support and email
 
 ## Blog & Guides
-- [All IPTV Guides](https://myiptvsub.shop/blog): Paginated index of US IPTV buyer guides, setup tutorials, troubleshooting, and technical explainers
-- [Buying](https://myiptvsub.shop/blog/category/buying)
-- [Basics](https://myiptvsub.shop/blog/category/basics)
-- [Setup](https://myiptvsub.shop/blog/category/setup)
-- [Apps](https://myiptvsub.shop/blog/category/apps)
-- [Fixes](https://myiptvsub.shop/blog/category/fixes)
-- [Costs](https://myiptvsub.shop/blog/category/costs)
-- [Channels & Sports](https://myiptvsub.shop/blog/category/channels-and-sports)
-- [Legal & Infrastructure](https://myiptvsub.shop/blog/category/legal-and-infrastructure)
+- [All IPTV Guides](https://myiptvsub.shop/blog/): Paginated index of US IPTV buyer guides, setup tutorials, troubleshooting, and technical explainers
+- [Buying](https://myiptvsub.shop/blog/category/buying/)
+- [Basics](https://myiptvsub.shop/blog/category/basics/)
+- [Setup](https://myiptvsub.shop/blog/category/setup/)
+- [Apps](https://myiptvsub.shop/blog/category/apps/)
+- [Fixes](https://myiptvsub.shop/blog/category/fixes/)
+- [Costs](https://myiptvsub.shop/blog/category/costs/)
+- [Channels & Sports](https://myiptvsub.shop/blog/category/channels-and-sports/)
+- [Legal & Infrastructure](https://myiptvsub.shop/blog/category/legal-and-infrastructure/)

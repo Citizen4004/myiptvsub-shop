@@ -1,5 +1,5 @@
 ---
-import { SITE } from '../data/site';
+import { SITE, withTrailingSlash } from '../data/site';
 
 export interface BreadcrumbItem {
   name: string;
@@ -20,7 +20,7 @@ export function buildBreadcrumbSchema(items: BreadcrumbItem[]) {
       '@type': 'ListItem',
       position: idx + 1,
       name: item.name,
-      ...(item.href ? { item: `${SITE.domain}${item.href}` } : {}),
+      ...(item.href ? { item: `${SITE.domain}${withTrailingSlash(item.href)}` } : {}),
     })),
   };
 }
@@ -32,7 +32,7 @@ export function buildBreadcrumbSchema(items: BreadcrumbItem[]) {
       <li class="inline-flex items-center gap-1.5">
         {idx > 0 && <span aria-hidden="true" class="text-[var(--color-muted)]">&rsaquo;</span>}
         {item.href && idx < items.length - 1 ? (
-          <a href={item.href} class="hover:text-[var(--color-blue)] hover:underline">
+          <a href={withTrailingSlash(item.href)} class="hover:text-[var(--color-blue)] hover:underline">
             {item.name}
           </a>
         ) : (

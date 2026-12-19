@@ -16,7 +16,7 @@ datePublished: "2026-11-22"
 dateModified: "2026-12-09"
 readTime: "6 min read"
 ctaLabel: "See 4K Consumer Speed Specs"
-ctaHref: "/4k-iptv"
+ctaHref: "/4k-iptv/"
 ctaNote: "Learn what broadband speeds viewers need at home to decode these 1080p60 and 4K HEVC bitrates."
 imageAlt: "h 264 iptv encoder hardware unit converting HDMI to SRT and HLS"
 quickSummary: "Hardware HDMI/SDI IPTV encoders reliably convert live feeds 24/7 into H.264 or H.265 (HEVC), with H.265 halving bitrate needs (3–4 Mbps for 1080p60) and SRT handling resilient public-internet contribution before HLS delivery."
@@ -61,10 +61,10 @@ Always separate **contribution transport** (encoder to cloud origin server) from
 ## Hardware Selection Checklist Before Ordering an Encoder
 
 1. **Dual-Stream Output Support:** Verify the encoder outputs simultaneous **High Profile (1080p60/4K)** + **Low Profile (480p/720p)** feeds, or feeds an adaptive cloud transcoder cleanly.
-2. **Closed Caption Pass-Through (`CEA-608 / CEA-708`):** For US broadcast compliance, corporate campuses, and [Section 508 government deployments](/blog/iptv-solutions-for-government), confirm the SDI/HDMI chip preserves embedded line-21 / SEI caption packets instead of stripping accessibility data during H.265 compression.
+2. **Closed Caption Pass-Through (`CEA-608 / CEA-708`):** For US broadcast compliance, corporate campuses, and [Section 508 government deployments](/blog/iptv-solutions-for-government/), confirm the SDI/HDMI chip preserves embedded line-21 / SEI caption packets instead of stripping accessibility data during H.265 compression.
 3. **Interlace Handling (1080i60 Inputs):** US cable boxes and satellite receivers frequently output `1080i60`. Ensure your encoder supports hardware **motion-adaptive de-interlacing to `1080p60`** rather than halving frame rate to 30fps or blending fields into jagged combing lines.
 4. **Watchdog & Dual Power/NIC Resilience:** Production rack units (1RU multichannel encoders or ruggedized single-channel appliances) should auto-reconnect dropped SRT handshakes within 3 seconds and run dual Gigabit Ethernet interfaces so local management stays separate from public WAN streaming.
 5. **Latency Budget & Decode Verification:** Always test your live output end-to-end inside a reference player such as VLC or an enterprise Amino decoder for at least four consecutive hours before racking an appliance permanently, checking CPU temperature, SRT retransmission percentage (`<1%` target on clean circuits), color space flags (`Rec. 709` vs `Rec. 2020`), and mouth-to-mic lip sync across silent/loud transitions.
 6. **Hardware Escalation vs. Software OBS Flexibility:** While OBS Studio on a dedicated GPU workstation works well for church services and school events needing lower-third graphics overlays, feeding that workstation's HDMI program out directly into a standalone SRT/HLS hardware encoder prevents Windows updates from killing mid-event streams.
 
-Pair encoder selection with our [IPTV hosting and 10Gbps edge server overview](/blog/iptv-hosting), inspect consumer broadband requirements on our [4K IPTV specs page](/4k-iptv), or review our [commercial multicast LAN architecture guide](/blog/iptv-business-solution).
+Pair encoder selection with our [IPTV hosting and 10Gbps edge server overview](/blog/iptv-hosting/), inspect consumer broadband requirements on our [4K IPTV specs page](/4k-iptv/), or review our [commercial multicast LAN architecture guide](/blog/iptv-business-solution/).

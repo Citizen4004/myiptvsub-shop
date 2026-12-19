@@ -11,7 +11,7 @@ export const GET: APIRoute = async () => {
   const urls = sorted
     .map(
       (post) => `  <url>
-    <loc>${SITE.domain}/blog/${post.id}</loc>
+    <loc>${SITE.domain}/blog/${post.id}/</loc>
     <lastmod>${post.data.dateModified}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

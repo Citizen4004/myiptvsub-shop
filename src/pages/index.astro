@@ -142,7 +142,7 @@ const faqSchema = {
             Start Free 24h Trial
           </a>
           <a
-            href="/pricing"
+            href="/pricing/"
             class="btn-primary px-6 py-3.5 text-sm sm:text-base font-bold min-h-[48px] inline-flex items-center justify-center shadow-sm"
           >
             View Plans &amp; Prices &rarr;
@@ -208,8 +208,8 @@ const faqSchema = {
           Every subscription runs on prepaid USD billing: pick 1 to 5 simultaneous screens for 1, 3, 6, or 12 months, sign in with standard Xtream Codes or M3U credentials, and reach real US-hours technicians whenever you need help tuning a player app.
         </p>
         <div class="pt-2 flex flex-wrap gap-4 text-sm font-semibold">
-          <a href="/4k-iptv" class="text-[var(--color-blue)] hover:underline">Check 4K streaming requirements &rarr;</a>
-          <a href="/channels" class="text-[var(--color-blue)] hover:underline">Browse US channel categories &rarr;</a>
+          <a href="/4k-iptv/" class="text-[var(--color-blue)] hover:underline">Check 4K streaming requirements &rarr;</a>
+          <a href="/channels/" class="text-[var(--color-blue)] hover:underline">Browse US channel categories &rarr;</a>
         </div>
       </div>
 
@@ -324,7 +324,7 @@ const faqSchema = {
           Works on the screens you already own
         </h2>
       </div>
-      <a href="/setup-guide" class="text-sm font-semibold text-[var(--color-blue)] hover:underline">
+      <a href="/setup-guide/" class="text-sm font-semibold text-[var(--color-blue)] hover:underline">
         View all setup guides &rarr;
       </a>
     </div>
@@ -353,7 +353,7 @@ const faqSchema = {
             My IPTV Sub vs. Typical US Cable TV
           </h2>
         </div>
-        <a href="/compare/iptv-vs-cable" class="btn-primary px-5 py-2.5 text-sm">
+        <a href="/compare/iptv-vs-cable/" class="btn-primary px-5 py-2.5 text-sm">
           Full 12-Month Breakdown &rarr;
         </a>
       </div>
@@ -404,19 +404,19 @@ const faqSchema = {
             Common questions before subscribing
           </h2>
           <p class="mt-2 text-sm text-[var(--color-muted)]">
-            Need help checking a device or channel? View our <a href="/faq" class="text-[var(--color-blue)] font-semibold hover:underline">full FAQ</a> or <a href="/contact" class="text-[var(--color-blue)] font-semibold hover:underline">contact support</a>.
+            Need help checking a device or channel? View our <a href="/faq/" class="text-[var(--color-blue)] font-semibold hover:underline">full FAQ</a> or <a href="/contact/" class="text-[var(--color-blue)] font-semibold hover:underline">contact support</a>.
           </p>
         </div>
 
         <div class="card-surface p-5 bg-white">
           <div class="flex items-center justify-between mb-3">
             <h3 class="font-display text-base font-bold text-[var(--color-ink)]">From the blog</h3>
-            <a href="/blog" class="text-xs font-semibold text-[var(--color-blue)] hover:underline">All guides &rarr;</a>
+            <a href="/blog/" class="text-xs font-semibold text-[var(--color-blue)] hover:underline">All guides &rarr;</a>
           </div>
           <ul class="space-y-3 text-sm">
             {allPosts.map((post) => (
               <li>
-                <a href={`/blog/${post.id}`} class="font-semibold text-[var(--color-ink)] hover:text-[var(--color-blue)] block leading-snug">
+                <a href={`/blog/${post.id}/`} class="font-semibold text-[var(--color-ink)] hover:text-[var(--color-blue)] block leading-snug">
                   {post.data.h1}
                 </a>
                 <span class="text-xs text-[var(--color-muted)]">{post.data.category} &middot; {post.data.readTime}</span>

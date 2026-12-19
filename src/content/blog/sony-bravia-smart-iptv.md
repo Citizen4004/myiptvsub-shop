@@ -16,7 +16,7 @@ datePublished: "2026-11-17"
 dateModified: "2026-12-07"
 readTime: "5 min read"
 ctaLabel: "Follow Android / Google TV Steps"
-ctaHref: "/setup-guide/iptv-android"
+ctaHref: "/setup-guide/iptv-android/"
 ctaNote: "Modern Sony Bravia sets run Google TV natively—sign into TiviMate or Sparkle TV in 8 minutes."
 imageAlt: "sony bravia smart iptv running Google TV player apps"
 quickSummary: "Every 2015–2026 Sony Bravia TV runs Android TV or Google TV natively, letting you install TiviMate, Sparkle TV, Televizo, or VLC straight from the built-in Google Play Store without sideloading—while older pre-2015 Linux sets just need an HDMI stick."
@@ -47,7 +47,7 @@ Per [Sony Bravia Google TV specifications](https://electronics.sony.com/tv-video
 1. Press the **Home** button on your Sony remote and navigate to **Apps &rarr; Search for apps** (or press the voice mic key and say *"Google Play Store"*).
 2. Search for **TiviMate IPTV Player** ([Google Play listing](https://play.google.com/store/apps/details?id=ar.tvplayer.tv)) or **Sparkle TV** ([Google Play listing](https://play.google.com/store/apps/details?id=se.hedekonsult.sparkle)) and click **Install**.
 3. Launch the player, choose **Add Playlist &rarr; Xtream Codes**, and paste your **Server URL, Username, and Password**. *(Tip: install the Google TV app on your iPhone or Android phone so you can copy-paste long Xtream URLs from your keyboard instead of typing character-by-character with the TV remote!)*
-4. In TiviMate, open **Manage Groups** immediately to hide unneeded international categories so your Sony TV's memory indexes your US locals, 60fps sports, and EPG schedules instantaneously ([M3U playlist cleanup guide](/blog/how-to-edit-my-iptv-provider-m3u-playlist)).
+4. In TiviMate, open **Manage Groups** immediately to hide unneeded international categories so your Sony TV's memory indexes your US locals, 60fps sports, and EPG schedules instantaneously ([M3U playlist cleanup guide](/blog/how-to-edit-my-iptv-provider-m3u-playlist/)).
 
 ## Sony Bravia's 100 Mbps Ethernet Port Quirk (and USB 3.0 Workaround)
 
@@ -61,6 +61,6 @@ Notice one well-documented hardware bottleneck on Sony televisions—including 2
 Three quick Sony TV adjustments sharpen live 60fps sports immediately inside TiviMate:
 - **Keep Motionflow Natural:** Turn *Cinemotion / Motionflow* down to *Custom (Clearness Min / True Cinema)* rather than aggressive Soap-Opera smoothing so 60fps hockey pucks, golf balls, and basketball passes stay crisp without artifact halos.
 - **Avoid Low Internal Sony Flash Saturation:** Older Bravia Google TV sets share ~4–8 GB usable app storage across Netflix, YouTube, Disney+, and Spotify—check *Settings &rarr; System &rarr; Storage* regularly and trim EPG retention to **3 days** inside TiviMate (`Past days to keep EPG`) so stale guide databases never stall Android storage!
-- **Fix Soundbar Optical/eARC Drops:** Inside TiviMate *Settings &rarr; Playback &rarr; Audio*, toggle *Audio passthrough* OFF if sound drops on non-eARC optical soundbars ([audio & buffering troubleshooting](/blog/how-to-fix-iptv-buffering)), or configure VLC externally for cinema DTS VOD tracks.
+- **Fix Soundbar Optical/eARC Drops:** Inside TiviMate *Settings &rarr; Playback &rarr; Audio*, toggle *Audio passthrough* OFF if sound drops on non-eARC optical soundbars ([audio & buffering troubleshooting](/blog/how-to-fix-iptv-buffering/)), or configure VLC externally for cinema DTS VOD tracks.
 
-And if a 2015–2018 Sony TV with 2 GB RAM ever feels sluggish jumping across 30,000 channels, adding a dedicated **$50 Walmart Onn 4K Pro or $99 Google TV Streamer** ([certified box comparison](/blog/best-android-tv-box-for-iptv)) gives instantaneous responsiveness while keeping your Sony OLED panel shining. Test native Bravia playback tonight with a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).
+And if a 2015–2018 Sony TV with 2 GB RAM ever feels sluggish jumping across 30,000 channels, adding a dedicated **$50 Walmart Onn 4K Pro or $99 Google TV Streamer** ([certified box comparison](/blog/best-android-tv-box-for-iptv/)) gives instantaneous responsiveness while keeping your Sony OLED panel shining. Test native Bravia playback tonight with a [24-hour free trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).

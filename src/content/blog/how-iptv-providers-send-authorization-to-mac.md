@@ -16,7 +16,7 @@ datePublished: "2026-11-08"
 dateModified: "2026-12-06"
 readTime: "5 min read"
 ctaLabel: "Read MAG Box Setup Guide"
-ctaHref: "/setup-guide/iptv-mag-box"
+ctaHref: "/setup-guide/iptv-mag-box/"
 ctaNote: "Pair your 00:1A:79 MAG box or pick portable Xtream Codes credentials for any screen."
 imageAlt: "how iptv providers send authorization to mac portal explained"
 quickSummary: "Provider MAC authorization binds a box's hardware `00:1A:79` MAC address to a Stalker Portal so no password is typed on TV, whereas Smart TV app MACs only license the independent player software separately from your playlist."
@@ -59,8 +59,8 @@ On modern Samsung and LG televisions running [IBO Player](https://iboplayer.com/
 
 ## Stalker MAC vs. Xtream Codes: Which Should You Choose in 2026?
 
-- **Pick Xtream Codes API (`Server URL + User + Pass`) on 95% of setups:** Runs natively on TiviMate, UHF, Chillio, IBO Player, and Sparkle TV with faster TMDB VOD artwork, rolling Catch-Up icons, multi-device flexibility (1 to 5 screens seamlessly), and instant travel portability ([M3U vs. Xtream comparison](/blog/m3u-vs-xtream-codes)).
-- **Pick Hardware MAC Portal ONLY if:** You already own an older physical Linux [MAG set-top box](/setup-guide/iptv-mag-box) or an elderly relative wants classic STB boot-straight-to-TV behavior without touching app icons.
+- **Pick Xtream Codes API (`Server URL + User + Pass`) on 95% of setups:** Runs natively on TiviMate, UHF, Chillio, IBO Player, and Sparkle TV with faster TMDB VOD artwork, rolling Catch-Up icons, multi-device flexibility (1 to 5 screens seamlessly), and instant travel portability ([M3U vs. Xtream comparison](/blog/m3u-vs-xtream-codes/)).
+- **Pick Hardware MAC Portal ONLY if:** You already own an older physical Linux [MAG set-top box](/setup-guide/iptv-mag-box/) or an elderly relative wants classic STB boot-straight-to-TV behavior without touching app icons.
 
 ## Troubleshooting Common `"Your STB Is Blocked"` MAC Errors
 

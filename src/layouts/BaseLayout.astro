@@ -9,7 +9,7 @@ import '@fontsource/dm-sans/700.css';
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { SITE } from '../data/site';
+import { SITE, withTrailingSlash } from '../data/site';
 
 interface Props {
   title: string;
@@ -38,7 +38,7 @@ const {
 } = Astro.props;
 
 const rawPath = canonicalPath ?? Astro.url.pathname;
-const cleanPath = rawPath === '/' ? '/' : rawPath.replace(/\/+$/, '');
+const cleanPath = withTrailingSlash(rawPath);
 const canonicalUrl = `${SITE.domain}${cleanPath}`;
 
 const orgSchema = {
@@ -79,7 +79,7 @@ const websiteSchema = {
     '@type': 'SearchAction',
     target: {
       '@type': 'EntryPoint',
-      urlTemplate: `${SITE.domain}/blog?q={search_term_string}`,
+      urlTemplate: `${SITE.domain}/blog/?q={search_term_string}`,
     },
     'query-input': 'required name=search_term_string',
   },

@@ -49,24 +49,24 @@ Built by WHMCS Smarters ([official IPTV Smarters site](https://www.iptvsmarters.
 | **Multi-Platform Same Look?** | **Yes** — nearly identical layout everywhere | No (Android/Fire only) | Apple ecosystem only |
 | **Channel Surfing Speed** | Moderate (tile menus take extra clicks) | **Instant** cable-style `Up/Down` zapping | Very fast native `AVFoundation` switching |
 
-If your household mixes Windows laptops, Android phones, iPads, and a Firestick and wants identical familiar buttons on every screen, Smarters Pro works reliably—whereas dedicated living-room TV viewers almost universally upgrade to **TiviMate** on Firestick/Android or **UHF/Chillio** on Apple TV ([full 2026 player app comparison](/blog/best-iptv-player-apps)).
+If your household mixes Windows laptops, Android phones, iPads, and a Firestick and wants identical familiar buttons on every screen, Smarters Pro works reliably—whereas dedicated living-room TV viewers almost universally upgrade to **TiviMate** on Firestick/Android or **UHF/Chillio** on Apple TV ([full 2026 player app comparison](/blog/best-iptv-player-apps/)).
 
 ## Avoiding Fake "IPTV Smarters" Impersonation Domains
 
 Because tens of thousands of people search `"IPTV Smarters"` monthly, unrelated reseller sites register lookalike domains containing `iptvsmarters` in their URL to sell channel lines or distribute modified APK installers loaded with ad trackers. Protect your home devices cleanly:
 
 1. Download Apple devices exclusively via the official **Apple App Store** (`Smarters Player Lite`) and desktop clients strictly from official WHMCS Smarters links.
-2. Never pay $50–$100 on random `"Smarters Official VIP"` landing pages pretending WHMCS Smarters itself operates TV servers ([scam red-flag checklist](/blog/iptv-scams)).
-3. On Firestick, keep Play Protect/APK verification tidy ([Firestick safety guide](/blog/how-safe-are-subscription-iptv-apps-on-firestick)).
+2. Never pay $50–$100 on random `"Smarters Official VIP"` landing pages pretending WHMCS Smarters itself operates TV servers ([scam red-flag checklist](/blog/iptv-scams/)).
+3. On Firestick, keep Play Protect/APK verification tidy ([Firestick safety guide](/blog/how-safe-are-subscription-iptv-apps-on-firestick/)).
 
 ## Step-by-Step: How to Sign Into IPTV Smarters Pro Correctly
 
-1. Open **IPTV Smarters Pro** (or *Smarters Player Lite*) and tap **Login With Xtream Codes API**—avoid older *"Load Your Playlist or File/URL"* flat M3U inputs whenever Xtream credentials are provided ([M3U vs. Xtream technical comparison](/blog/m3u-vs-xtream-codes)).
+1. Open **IPTV Smarters Pro** (or *Smarters Player Lite*) and tap **Login With Xtream Codes API**—avoid older *"Load Your Playlist or File/URL"* flat M3U inputs whenever Xtream credentials are provided ([M3U vs. Xtream technical comparison](/blog/m3u-vs-xtream-codes/)).
 2. Fill in the four boxes cleanly with zero trailing blank spaces:
    - **Any Name:** Any label you recognize (`My Home TV`).
    - **Username & Password:** Exact case-sensitive login characters.
    - **Server URL:** Complete `http://` or `https://` portal hostname including any port number (`:8080`).
-3. Tap **Add User**, wait 30–60 seconds for Live/VOD menus to build, then click **Install EPG** (or the circular Refresh icon) on the main home screen so program schedules populate across US local stations ([EPG troubleshooting manual](/blog/how-to-use-epg-tv-guide)).
+3. Tap **Add User**, wait 30–60 seconds for Live/VOD menus to build, then click **Install EPG** (or the circular Refresh icon) on the main home screen so program schedules populate across US local stations ([EPG troubleshooting manual](/blog/how-to-use-epg-tv-guide/)).
 4. **Fix Buffer / Decoder Hiccups:** Open *Settings &rarr; Stream Format* inside Smarters to toggle between **MPEGTS (`.ts`)** (fast local surfing) and **HLS (`.m3u8`)** (resilient cellular/hotel travel playback), or change Hardware vs. Software player decoding inside *Player Settings*.
 
 ## Best Settings Inside IPTV Smarters Pro for Faster Daily Surfing
@@ -74,8 +74,8 @@ Because tens of thousands of people search `"IPTV Smarters"` monthly, unrelated 
 Spend two minutes right after logging in adjusting four small built-in toggles so Smarters handles giant US playlists without lagging:
 
 - **Enable Automatic Live EPG Update (`Once Per Day`):** Under *Settings &rarr; EPG*, toggle auto-sync daily so NFL schedules stay fresh without slowing down every launch.
-- **Keep Multi-Screen Connections Under Plan Limit:** Using Smarters' 4-tile sports split screen opens **4 simultaneous server streams**; always match screen tiles to a **2-to-5 device plan** or streams lock out ([multi-screen connection rules](/blog/iptv-screen)).
-- **Assign Parental Controls Pin:** Lock adult/mature categories under *Settings &rarr; Parental Control* with a 4-digit code if living-room screens serve kids ([family control checklist](/blog/which-iptv-providers-offer-4k-and-family-friendly-content)).
+- **Keep Multi-Screen Connections Under Plan Limit:** Using Smarters' 4-tile sports split screen opens **4 simultaneous server streams**; always match screen tiles to a **2-to-5 device plan** or streams lock out ([multi-screen connection rules](/blog/iptv-screen/)).
+- **Assign Parental Controls Pin:** Lock adult/mature categories under *Settings &rarr; Parental Control* with a 4-digit code if living-room screens serve kids ([family control checklist](/blog/which-iptv-providers-offer-4k-and-family-friendly-content/)).
 - **Turn On External Player for Odd VOD Codecs:** Pair **VLC Media Player** for VOD only inside *Settings &rarr; External Players* if cinema files play without audio.
 
-Need clean device-by-device setup help? Check our [setup guides hub](/setup-guide), browse transparent [1–5 device USD pricing](/pricing), or grab Xtream Codes credentials ready to drop straight into Smarters with a [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).
+Need clean device-by-device setup help? Check our [setup guides hub](/setup-guide/), browse transparent [1–5 device USD pricing](/pricing/), or grab Xtream Codes credentials ready to drop straight into Smarters with a [free 24-hour trial](https://wa.me/12097559199?text=Hello%20My%20IPTV%20Sub%2C%0AI%20would%20like%20to%20get%20a%20free%20Trial.).

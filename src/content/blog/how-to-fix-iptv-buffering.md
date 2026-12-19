@@ -36,7 +36,7 @@ Live television is far less forgiving of micro-drops than pre-recorded Netflix s
 
 ## 1. Measure Real Throughput on the TV Device Itself
 
-Speed tests run on your phone next to the router do not reflect the signal reaching a Firestick tucked behind a wall-mounted TV. Install Speedtest or use Netflix's [Fast.com](https://fast.com/) inside your TV browser to check actual throughput and packet latency at the screen. Compare your reading against our [4K internet speed benchmarks](/blog/internet-speed-for-4k-iptv).
+Speed tests run on your phone next to the router do not reflect the signal reaching a Firestick tucked behind a wall-mounted TV. Install Speedtest or use Netflix's [Fast.com](https://fast.com/) inside your TV browser to check actual throughput and packet latency at the screen. Compare your reading against our [4K internet speed benchmarks](/blog/internet-speed-for-4k-iptv/).
 
 ## 2. Switch From 2.4 GHz Wi-Fi to Ethernet or 5 GHz
 
@@ -68,7 +68,7 @@ If buffering strikes exclusively between 7 PM and 11 PM while daytime 4K plays f
 
 ## 9. Verify Simultaneous Screen Limits
 
-If someone in another room opens your 1-device subscription while you are watching, both streams will loop, freeze, or drop with an authorization error. Check our [multi-device guide](/blog/how-many-devices-one-iptv-subscription) if you need 2 to 5 concurrent connections.
+If someone in another room opens your 1-device subscription while you are watching, both streams will loop, freeze, or drop with an authorization error. Check our [multi-device guide](/blog/how-many-devices-one-iptv-subscription/) if you need 2 to 5 concurrent connections.
 
 ## 10. Test a Backup Stream, Format Switch, or Resolution Step-Down
 
@@ -79,5 +79,5 @@ If one specific live PPV event buffers while every other HD channel runs smoothl
 ## How to Prove Immediately Whether Your Home ISP or the Server Is at Fault
 
 Before tearing apart router cables, spend 90 seconds isolating the culprit cleanly:
-1. Temporarily disconnect your TV box from home Wi-Fi and connect it to your smartphone's **5G / LTE cellular hotspot** (just for three minutes of testing). If the exact frozen channel immediately streams smoothly over cell data, you proved an **ISP route bottleneck, DNS block, or local Wi-Fi interference** inside your living room ([ISP throttling diagnostic](/blog/can-internet-provider-block-iptv)).
-2. Conversely, open the stream in desktop **VLC Media Player** and press **`Ctrl+J` / `Cmd+I`** to check live `Input Bitrate` versus `Lost Frames` ([source bandwidth inspection guide](/blog/how-to-check-bandwidth-of-iptv-provider-source)).
+1. Temporarily disconnect your TV box from home Wi-Fi and connect it to your smartphone's **5G / LTE cellular hotspot** (just for three minutes of testing). If the exact frozen channel immediately streams smoothly over cell data, you proved an **ISP route bottleneck, DNS block, or local Wi-Fi interference** inside your living room ([ISP throttling diagnostic](/blog/can-internet-provider-block-iptv/)).
+2. Conversely, open the stream in desktop **VLC Media Player** and press **`Ctrl+J` / `Cmd+I`** to check live `Input Bitrate` versus `Lost Frames` ([source bandwidth inspection guide](/blog/how-to-check-bandwidth-of-iptv-provider-source/)).
